@@ -1,0 +1,66 @@
+{
+    "uri": "substance/pt/107131",
+    "rn": "107-13-1",
+    "name": "Acrylonitrile",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 41\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"41\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"41\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"6\" width=\"88\" viewBox=\"0 0 88 41\" style=\"fill:black;\" height=\"41\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(45,22)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"15\" x2=\"-12.99\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"0\" y1=\"15\" x2=\"38.97\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-3.0311\" y1=\"10.9585\" x2=\"37.22\" x1=\"12.9899\" style=\"fill:none;\"/><line y2=\"-12.0649\" y1=\"0\" x2=\"-33.8864\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-9.0338\" y1=\"3.0311\" x2=\"-35.6364\" x1=\"-14.74\" style=\"fill:none;\"/><line y2=\"-15.096\" y1=\"-3.0311\" x2=\"-32.1364\" x1=\"-11.24\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 14.75 L12.99 15 L13.423 14.75\"/></g><g transform=\"translate(45,22)\" style=\"stroke-linecap:butt; fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-35.6184 -10.8438 L-36.7591 -10.8438 L-41.4466 -18.0312 L-41.4934 -18.0312 Q-41.3997 -16.7656 -41.3997 -15.7188 L-41.3997 -10.8438 L-42.3216 -10.8438 L-42.3216 -19.4062 L-41.1966 -19.4062 L-36.5247 -12.25 L-36.4778 -12.25 Q-36.4778 -12.4062 -36.5247 -13.2656 Q-36.5716 -14.125 -36.5559 -14.5 L-36.5559 -19.4062 L-35.6184 -19.4062 L-35.6184 -10.8438 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C3H3N/c1-2-3-4/h2H,1H2",
+    "inchiKey": "InChIKey=NLHHRLWOUZZQLW-UHFFFAOYSA-N",
+    "smile": "C(C#N)=C",
+    "canonicalSmile": "N#CC=C",
+    "molecularFormula": "C<sub>3</sub>H<sub>3</sub>N",
+    "molecularMass": "53.06",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "77.3 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-82 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.8004 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "2-Propenenitrile",
+        "Acrylonitrile",
+        "Acrylon",
+        "Carbacryl",
+        "Cyanoethylene",
+        "Fumigrain",
+        "Propenenitrile",
+        "VCN",
+        "Vinyl cyanide",
+        "Ventox",
+        "Cyanoethene",
+        "NSC 6362",
+        "MeSH ID: D000181"
+    ],
+    "replacedRns": [
+        "29754-21-0",
+        "63908-52-1",
+        "769126-92-3",
+        "769134-66-9",
+        "1006710-56-0",
+        "1197872-06-2",
+        "1221168-60-0",
+        "1309882-90-3",
+        "1538611-90-3",
+        "2015239-29-7"
+    ],
+    "hasMolfile": true
+}

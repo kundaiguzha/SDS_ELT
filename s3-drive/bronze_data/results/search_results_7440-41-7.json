@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "7440-41-7",
+            "name": "Beryllium",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"40\" width=\"19\" viewBox=\"0 0 19 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(9,7)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M-6.3564 -4.4062 L-3.9346 -4.4062 Q-2.2314 -4.4062 -1.4658 -3.8984 Q-0.7002 -3.3906 -0.7002 -2.2969 Q-0.7002 -1.5312 -1.1221 -1.0312 Q-1.5439 -0.5312 -2.3721 -0.3906 L-2.3721 -0.3281 Q-0.4189 0 -0.4189 1.7188 Q-0.4189 2.8594 -1.1924 3.5078 Q-1.9658 4.1562 -3.3564 4.1562 L-6.3564 4.1562 L-6.3564 -4.4062 ZM-5.3564 -0.75 L-3.7158 -0.75 Q-2.6533 -0.75 -2.1924 -1.0781 Q-1.7314 -1.4062 -1.7314 -2.1875 Q-1.7314 -2.9062 -2.2471 -3.2266 Q-2.7627 -3.5469 -3.8877 -3.5469 L-5.3564 -3.5469 L-5.3564 -0.75 ZM-5.3564 0.0938 L-5.3564 3.3125 L-3.5596 3.3125 Q-2.5283 3.3125 -2.0049 2.9062 Q-1.4814 2.5 -1.4814 1.6406 Q-1.4814 0.8438 -2.0205 0.4688 Q-2.5596 0.0938 -3.6533 0.0938 L-5.3564 0.0938 ZM3.9971 4.2812 Q2.5752 4.2812 1.7471 3.4062 Q0.9189 2.5312 0.9189 1 Q0.9189 -0.5625 1.6846 -1.4766 Q2.4502 -2.3906 3.7471 -2.3906 Q4.9502 -2.3906 5.6533 -1.5938 Q6.3564 -0.7969 6.3564 0.5 L6.3564 1.125 L1.9346 1.125 Q1.9658 2.25 2.5049 2.8359 Q3.0439 3.4219 4.0283 3.4219 Q5.0596 3.4219 6.0752 2.9844 L6.0752 3.8594 Q5.5596 4.0781 5.0986 4.1797 Q4.6377 4.2812 3.9971 4.2812 ZM3.7314 -1.5625 Q2.9502 -1.5625 2.4893 -1.0625 Q2.0283 -0.5625 1.9502 0.3281 L5.3096 0.3281 Q5.3096 -0.5938 4.9033 -1.0781 Q4.4971 -1.5625 3.7314 -1.5625 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

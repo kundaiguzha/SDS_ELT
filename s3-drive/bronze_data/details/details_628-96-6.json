@@ -1,0 +1,55 @@
+{
+    "uri": "substance/pt/628966",
+    "rn": "628-96-6",
+    "name": "Glycol dinitrate",
+    "images": [
+        "<svg width=\"196\" viewBox=\"0 0 196 90\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"90\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"196\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"90\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"196\" viewBox=\"0 0 196 90\" style=\"fill:black;\" height=\"90\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(98,45)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"7.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-4.3214\" y1=\"7.5\" x2=\"-33.4646\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"4.2586\" y1=\"-7.5\" x2=\"33.3559\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"4.5652\" y1=\"-4.3114\" x2=\"-59.8694\" x1=\"-44.4932\" style=\"fill:none;\"/><line y2=\"-4.5652\" y1=\"4.2742\" x2=\"59.8694\" x1=\"44.5577\" style=\"fill:none;\"/><line y2=\"-5.8369\" y1=\"3.0494\" x2=\"-84.5526\" x1=\"-69.1616\" style=\"fill:none;\"/><line y2=\"-2.8059\" y1=\"6.0804\" x2=\"-86.3027\" x1=\"-70.9116\" style=\"fill:none;\"/><line y2=\"31.0234\" y1=\"13.6562\" x2=\"-66.703\" x1=\"-66.703\" style=\"fill:none;\"/><line y2=\"31.0234\" y1=\"13.6562\" x2=\"-63.203\" x1=\"-63.203\" style=\"fill:none;\"/><line y2=\"5.7741\" y1=\"-3.0494\" x2=\"84.4438\" x1=\"69.1616\" style=\"fill:none;\"/><line y2=\"2.7431\" y1=\"-6.0804\" x2=\"86.1939\" x1=\"70.9116\" style=\"fill:none;\"/><line y2=\"-31.1484\" y1=\"-13.9062\" x2=\"66.703\" x1=\"66.703\" style=\"fill:none;\"/><line y2=\"-31.1484\" y1=\"-13.9062\" x2=\"63.203\" x1=\"63.203\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 7.25 L-12.99 7.5 L-13.423 7.25\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 -7.25 L12.99 -7.5 L13.423 -7.25\"/></g><g transform=\"translate(98,45)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-35.0325 -7.5703 Q-35.0325 -5.5078 -36.0716 -4.3281 Q-37.1106 -3.1484 -38.9544 -3.1484 Q-40.845 -3.1484 -41.8763 -4.3125 Q-42.9075 -5.4766 -42.9075 -7.5859 Q-42.9075 -9.6797 -41.8763 -10.8281 Q-40.845 -11.9766 -38.9544 -11.9766 Q-37.095 -11.9766 -36.0638 -10.8047 Q-35.0325 -9.6328 -35.0325 -7.5703 ZM-41.8606 -7.5703 Q-41.8606 -5.8359 -41.1184 -4.9297 Q-40.3763 -4.0234 -38.9544 -4.0234 Q-37.5325 -4.0234 -36.8059 -4.9219 Q-36.0794 -5.8203 -36.0794 -7.5703 Q-36.0794 -9.3047 -36.8059 -10.1953 Q-37.5325 -11.0859 -38.9544 -11.0859 Q-40.3763 -11.0859 -41.1184 -10.1875 Q-41.8606 -9.2891 -41.8606 -7.5703 Z\"/><path style=\"stroke:none;\" d=\"M42.9075 7.4297 Q42.9075 9.4922 41.8684 10.6719 Q40.8294 11.8516 38.9856 11.8516 Q37.095 11.8516 36.0638 10.6875 Q35.0325 9.5234 35.0325 7.4141 Q35.0325 5.3203 36.0638 4.1719 Q37.095 3.0234 38.9856 3.0234 Q40.845 3.0234 41.8763 4.1953 Q42.9075 5.3672 42.9075 7.4297 ZM36.0794 7.4297 Q36.0794 9.1641 36.8216 10.0703 Q37.5638 10.9766 38.9856 10.9766 Q40.4075 10.9766 41.1341 10.0781 Q41.8606 9.1797 41.8606 7.4297 Q41.8606 5.6953 41.1341 4.8047 Q40.4075 3.9141 38.9856 3.9141 Q37.5638 3.9141 36.8216 4.8125 Q36.0794 5.7109 36.0794 7.4297 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M-61.6014 11.6562 L-62.7421 11.6562 L-67.4296 4.4688 L-67.4764 4.4688 Q-67.3827 5.7344 -67.3827 6.7812 L-67.3827 11.6562 L-68.3046 11.6562 L-68.3046 3.0938 L-67.1796 3.0938 L-62.5077 10.25 L-62.4608 10.25 Q-62.4608 10.0938 -62.5077 9.2344 Q-62.5546 8.375 -62.5389 8 L-62.5389 3.0938 L-61.6014 3.0938 L-61.6014 11.6562 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M68.3046 -3.3438 L67.1639 -3.3438 L62.4764 -10.5312 L62.4296 -10.5312 Q62.5233 -9.2656 62.5233 -8.2188 L62.5233 -3.3438 L61.6014 -3.3438 L61.6014 -11.9062 L62.7264 -11.9062 L67.3983 -4.75 L67.4452 -4.75 Q67.4452 -4.9062 67.3983 -5.7656 Q67.3514 -6.625 67.3671 -7 L67.3671 -11.9062 L68.3046 -11.9062 L68.3046 -3.3438 Z\"/><path style=\"stroke:none;\" d=\"M-86.9955 -7.5703 Q-86.9955 -5.5078 -88.0346 -4.3281 Q-89.0736 -3.1484 -90.9174 -3.1484 Q-92.808 -3.1484 -93.8392 -4.3125 Q-94.8705 -5.4766 -94.8705 -7.5859 Q-94.8705 -9.6797 -93.8392 -10.8281 Q-92.808 -11.9766 -90.9174 -11.9766 Q-89.058 -11.9766 -88.0267 -10.8047 Q-86.9955 -9.6328 -86.9955 -7.5703 ZM-93.8236 -7.5703 Q-93.8236 -5.8359 -93.0814 -4.9297 Q-92.3392 -4.0234 -90.9174 -4.0234 Q-89.4955 -4.0234 -88.7689 -4.9219 Q-88.0424 -5.8203 -88.0424 -7.5703 Q-88.0424 -9.3047 -88.7689 -10.1953 Q-89.4955 -11.0859 -90.9174 -11.0859 Q-92.3392 -11.0859 -93.0814 -10.1875 Q-93.8236 -9.2891 -93.8236 -7.5703 Z\"/><path style=\"stroke:none;\" d=\"M-61.0155 37.4297 Q-61.0155 39.4922 -62.0546 40.6719 Q-63.0936 41.8516 -64.9374 41.8516 Q-66.828 41.8516 -67.8593 40.6875 Q-68.8905 39.5234 -68.8905 37.4141 Q-68.8905 35.3203 -67.8593 34.1719 Q-66.828 33.0234 -64.9374 33.0234 Q-63.078 33.0234 -62.0468 34.1953 Q-61.0155 35.3672 -61.0155 37.4297 ZM-67.8436 37.4297 Q-67.8436 39.1641 -67.1014 40.0703 Q-66.3593 40.9766 -64.9374 40.9766 Q-63.5155 40.9766 -62.7889 40.0781 Q-62.0624 39.1797 -62.0624 37.4297 Q-62.0624 35.6953 -62.7889 34.8047 Q-63.5155 33.9141 -64.9374 33.9141 Q-66.3593 33.9141 -67.1014 34.8125 Q-67.8436 35.7109 -67.8436 37.4297 Z\"/><path style=\"stroke:none;\" d=\"M94.8705 7.4297 Q94.8705 9.4922 93.8314 10.6719 Q92.7924 11.8516 90.9486 11.8516 Q89.058 11.8516 88.0267 10.6875 Q86.9955 9.5234 86.9955 7.4141 Q86.9955 5.3203 88.0267 4.1719 Q89.058 3.0234 90.9486 3.0234 Q92.808 3.0234 93.8392 4.1953 Q94.8705 5.3672 94.8705 7.4297 ZM88.0424 7.4297 Q88.0424 9.1641 88.7846 10.0703 Q89.5267 10.9766 90.9486 10.9766 Q92.3705 10.9766 93.0971 10.0781 Q93.8236 9.1797 93.8236 7.4297 Q93.8236 5.6953 93.0971 4.8047 Q92.3705 3.9141 90.9486 3.9141 Q89.5267 3.9141 88.7846 4.8125 Q88.0424 5.7109 88.0424 7.4297 Z\"/><path style=\"stroke:none;\" d=\"M68.8905 -37.5703 Q68.8905 -35.5078 67.8514 -34.3281 Q66.8124 -33.1484 64.9686 -33.1484 Q63.078 -33.1484 62.0468 -34.3125 Q61.0155 -35.4766 61.0155 -37.5859 Q61.0155 -39.6797 62.0468 -40.8281 Q63.078 -41.9766 64.9686 -41.9766 Q66.828 -41.9766 67.8593 -40.8047 Q68.8905 -39.6328 68.8905 -37.5703 ZM62.0624 -37.5703 Q62.0624 -35.8359 62.8046 -34.9297 Q63.5468 -34.0234 64.9686 -34.0234 Q66.3905 -34.0234 67.1171 -34.9219 Q67.8436 -35.8203 67.8436 -37.5703 Q67.8436 -39.3047 67.1171 -40.1953 Q66.3905 -41.0859 64.9686 -41.0859 Q63.5468 -41.0859 62.8046 -40.1875 Q62.0624 -39.2891 62.0624 -37.5703 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H4N2O6/c5-3(6)9-1-2-10-4(7)8/h1-2H2",
+    "inchiKey": "InChIKey=UQXKXGWGFRWILX-UHFFFAOYSA-N",
+    "smile": "C(CON(=O)=O)ON(=O)=O",
+    "canonicalSmile": "O=N(=O)OCCON(=O)=O",
+    "molecularFormula": "C<sub>2</sub>H<sub>4</sub>N<sub>2</sub>O<sub>6</sub>",
+    "molecularMass": "152.06",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "197-200 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-22.3 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.4918 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "1,2-Ethanediol, 1,2-dinitrate",
+        "Ethylene nitrate",
+        "Ethylene glycol, dinitrate",
+        "1,2-Ethanediol, dinitrate",
+        "EGDN",
+        "Ethylene dinitrate",
+        "Glycol dinitrate",
+        "Nitroglycol",
+        "Ethylene glycol dinitrate ester",
+        "Ethylene glycol dinitrate",
+        "2-(Nitrooxy)ethyl nitrate"
+    ],
+    "replacedRns": [
+        "121749-11-9"
+    ],
+    "hasMolfile": true
+}

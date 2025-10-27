@@ -1,0 +1,44 @@
+{
+    "uri": "substance/pt/16984488",
+    "rn": "16984-48-8",
+    "name": "Fluoride",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"42\" width=\"15\" viewBox=\"0 0 15 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(5,7)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-1.3906 4.1562 L-2.3906 4.1562 L-2.3906 -4.4062 L2.3906 -4.4062 L2.3906 -3.5312 L-1.3906 -3.5312 L-1.3906 -0.3906 L2.1562 -0.3906 L2.1562 0.5 L-1.3906 0.5 L-1.3906 4.1562 Z\"/><path style=\"fill:black; stroke:none;\" d=\"M3.3906 -2.2719 L3.3906 -2.8656 L6.75 -2.8656 L6.75 -2.2719 L3.3906 -2.2719 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/FH/h1H/p-1",
+    "inchiKey": "InChIKey=KRHYYFGTRYWZRS-UHFFFAOYSA-M",
+    "smile": "[F-]",
+    "canonicalSmile": "[F-]",
+    "molecularFormula": "F",
+    "molecularMass": "19.00",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "135 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "document/pt/document/38449870",
+            "sourceNumber": 1,
+            "source": "Dalapati, Sasanka; Sensors and Actuators, B: Chemical, (2012), 162(1), 57-62, CAplus"
+        }
+    ],
+    "synonyms": [
+        "Fluoride",
+        "Fluorine, ion",
+        "Perfluoride",
+        "Fluoride ion",
+        "Hydrofluoric acid, ion(1-)",
+        "Fluorine ion(1-)",
+        "Fluoride(1-)",
+        "Fluoride ion (F<sup>-</sup>)",
+        "Fluorine ion(F<sup>1-</sup>)",
+        "Fluoride ion(1-)"
+    ],
+    "replacedRns": [
+        "405267-45-0"
+    ],
+    "hasMolfile": true
+}

@@ -1,0 +1,98 @@
+{
+    "uri": "substance/pt/101144",
+    "rn": "101-14-4",
+    "name": "3,3\u2032-Dichloro-4,4\u2032-diaminodiphenylmethane",
+    "images": [
+        "<svg width=\"236\" viewBox=\"0 0 236 173\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"173\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"236\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"173\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"236\" viewBox=\"0 0 236 173\" style=\"fill:black;\" height=\"173\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(112,86)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"-25.98\" x2=\"-30\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"-75\" x1=\"-98.582\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"71.8047\" x2=\"-60\" x1=\"-71.456\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-71.8382\" x2=\"60\" x1=\"71.4753\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"75\" x1=\"99.6484\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"-60\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"-57.9793\" x1=\"-32.0207\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"-75\" x1=\"-60\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"25.98\" x2=\"-30\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"48.4631\" y1=\"25.9802\" x2=\"-32.0209\" x1=\"-19.0415\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"25.98\" x2=\"-60\" x1=\"-75\" style=\"fill:none;\"/><line y2=\"48.4631\" y1=\"25.9802\" x2=\"-57.9791\" x1=\"-70.9585\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"51.963\" x2=\"-60\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-48.4631\" y1=\"-25.9802\" x2=\"32.0209\" x1=\"19.0415\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-51.963\" x2=\"60\" x1=\"30\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"60\" x1=\"30\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"57.9793\" x1=\"32.0207\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-51.963\" x2=\"75\" x1=\"60\" style=\"fill:none;\"/><line y2=\"-25.9802\" y1=\"-48.4631\" x2=\"70.9585\" x1=\"57.9791\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"75\" x1=\"60\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -25.547 L-15 -25.98 L-14.5 -25.98\"/></g><g transform=\"translate(112,86)\" style=\"stroke-linecap:butt; fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-105.3086 22.6206 Q-106.7148 22.6206 -107.5352 23.5581 Q-108.3555 24.4956 -108.3555 26.1362 Q-108.3555 27.8081 -107.5664 28.73 Q-106.7773 29.6519 -105.3242 29.6519 Q-104.418 29.6519 -103.2773 29.3237 L-103.2773 30.1987 Q-104.168 30.5425 -105.4648 30.5425 Q-107.3555 30.5425 -108.3867 29.3862 Q-109.418 28.23 -109.418 26.1206 Q-109.418 24.7925 -108.9258 23.8003 Q-108.4336 22.8081 -107.4961 22.2691 Q-106.5586 21.73 -105.293 21.73 Q-103.9492 21.73 -102.9336 22.2144 L-103.3555 23.0737 Q-104.3398 22.6206 -105.3086 22.6206 ZM-100.582 30.4175 L-101.5508 30.4175 L-101.5508 21.2925 L-100.582 21.2925 L-100.582 30.4175 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M-71.6484 82.0993 L-72.7891 82.0993 L-77.4766 74.9118 L-77.5234 74.9118 Q-77.4297 76.1774 -77.4297 77.2243 L-77.4297 82.0993 L-78.3516 82.0993 L-78.3516 73.5368 L-77.2266 73.5368 L-72.5547 80.693 L-72.5078 80.693 Q-72.5078 80.5368 -72.5547 79.6774 Q-72.6016 78.818 -72.5859 78.443 L-72.5859 73.5368 L-71.6484 73.5368 L-71.6484 82.0993 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M-84.1016 82.0993 L-85.1016 82.0993 L-85.1016 78.068 L-89.6172 78.068 L-89.6172 82.0993 L-90.6172 82.0993 L-90.6172 73.5368 L-89.6172 73.5368 L-89.6172 77.1774 L-85.1016 77.1774 L-85.1016 73.5368 L-84.1016 73.5368 L-84.1016 82.0993 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M-79.3516 83.9086 L-83.1016 83.9086 L-83.1016 83.3461 L-81.6016 81.8305 Q-80.9141 81.143 -80.6953 80.8461 Q-80.4766 80.5492 -80.3672 80.268 Q-80.2578 79.9867 -80.2578 79.6586 Q-80.2578 79.2055 -80.5312 78.9399 Q-80.8047 78.6742 -81.3047 78.6742 Q-81.6484 78.6742 -81.9688 78.7914 Q-82.2891 78.9086 -82.6797 79.2055 L-83.0234 78.768 Q-82.2422 78.1117 -81.3047 78.1117 Q-80.5078 78.1117 -80.0469 78.5258 Q-79.5859 78.9399 -79.5859 79.6274 Q-79.5859 80.1742 -79.8906 80.7055 Q-80.1953 81.2367 -81.0391 82.0492 L-82.2891 83.268 L-82.2891 83.2992 L-79.3516 83.2992 L-79.3516 83.9086 Z\"/><path style=\"stroke:none;\" d=\"M74.6914 -81.3024 Q73.2852 -81.3024 72.4648 -80.3649 Q71.6445 -79.4274 71.6445 -77.7868 Q71.6445 -76.1149 72.4336 -75.193 Q73.2227 -74.2711 74.6758 -74.2711 Q75.582 -74.2711 76.7227 -74.5993 L76.7227 -73.7243 Q75.832 -73.3805 74.5352 -73.3805 Q72.6445 -73.3805 71.6133 -74.5368 Q70.582 -75.693 70.582 -77.8024 Q70.582 -79.1305 71.0742 -80.1227 Q71.5664 -81.1149 72.5039 -81.6539 Q73.4414 -82.193 74.707 -82.193 Q76.0508 -82.193 77.0664 -81.7086 L76.6445 -80.8493 Q75.6602 -81.3024 74.6914 -81.3024 ZM79.418 -73.5055 L78.4492 -73.5055 L78.4492 -82.6305 L79.418 -82.6305 L79.418 -73.5055 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M108.3516 -21.8237 L107.2109 -21.8237 L102.5234 -29.0112 L102.4766 -29.0112 Q102.5703 -27.7456 102.5703 -26.6987 L102.5703 -21.8237 L101.6484 -21.8237 L101.6484 -30.3862 L102.7734 -30.3862 L107.4453 -23.23 L107.4922 -23.23 Q107.4922 -23.3862 107.4453 -24.2456 Q107.3984 -25.105 107.4141 -25.48 L107.4141 -30.3862 L108.3516 -30.3862 L108.3516 -21.8237 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M115.8672 -21.8237 L114.8672 -21.8237 L114.8672 -25.855 L110.3516 -25.855 L110.3516 -21.8237 L109.3516 -21.8237 L109.3516 -30.3862 L110.3516 -30.3862 L110.3516 -26.7456 L114.8672 -26.7456 L114.8672 -30.3862 L115.8672 -30.3862 L115.8672 -21.8237 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M120.6172 -20.0144 L116.8672 -20.0144 L116.8672 -20.5769 L118.3672 -22.0925 Q119.0547 -22.78 119.2734 -23.0769 Q119.4922 -23.3737 119.6016 -23.655 Q119.7109 -23.9362 119.7109 -24.2644 Q119.7109 -24.7175 119.4375 -24.9831 Q119.1641 -25.2487 118.6641 -25.2487 Q118.3203 -25.2487 118 -25.1316 Q117.6797 -25.0144 117.2891 -24.7175 L116.9453 -25.155 Q117.7266 -25.8112 118.6641 -25.8112 Q119.4609 -25.8112 119.9219 -25.3972 Q120.3828 -24.9831 120.3828 -24.2956 Q120.3828 -23.7487 120.0781 -23.2175 Q119.7734 -22.6862 118.9297 -21.8737 L117.6797 -20.655 L117.6797 -20.6237 L120.6172 -20.6237 L120.6172 -20.0144 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-30.5 -0 L-30 0 L-29.75 -0.433\"/><path style=\"fill:none; stroke:black;\" d=\"M-59.5 0 L-60 0 L-60.25 0.433\"/><path style=\"fill:none; stroke:black;\" d=\"M-15.25 25.547 L-15 25.98 L-15.25 26.413\"/><path style=\"fill:none; stroke:black;\" d=\"M-74.75 26.413 L-75 25.98 L-75.5 25.98\"/><path style=\"fill:none; stroke:black;\" d=\"M-29.75 51.53 L-30 51.963 L-30.5 51.963\"/><path style=\"fill:none; stroke:black;\" d=\"M-60.25 51.53 L-60 51.963 L-60.25 52.396\"/><path style=\"fill:none; stroke:black;\" d=\"M15.25 -26.413 L15 -25.98 L14.5 -25.98\"/><path style=\"fill:none; stroke:black;\" d=\"M29.75 -51.53 L30 -51.963 L30.5 -51.963\"/><path style=\"fill:none; stroke:black;\" d=\"M29.75 -0.433 L30 0 L30.5 0\"/><path style=\"fill:none; stroke:black;\" d=\"M60.25 -51.53 L60 -51.963 L60.25 -52.396\"/><path style=\"fill:none; stroke:black;\" d=\"M59.5 -0 L60 0 L60.25 -0.433\"/><path style=\"fill:none; stroke:black;\" d=\"M74.75 -26.413 L75 -25.98 L75.5 -25.98\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C13H12Cl2N2/c14-10-6-8(1-3-12(10)16)5-9-2-4-13(17)11(15)7-9/h1-4,6-7H,5,16-17H2",
+    "inchiKey": "InChIKey=IBOFVQJTBBUKMU-UHFFFAOYSA-N",
+    "smile": "C(C1=CC(Cl)=C(N)C=C1)C2=CC(Cl)=C(N)C=C2",
+    "canonicalSmile": "ClC1=CC(=CC=C1N)CC2=CC=C(N)C(Cl)=C2",
+    "molecularFormula": "C<sub>13</sub>H<sub>12</sub>Cl<sub>2</sub>N<sub>2</sub>",
+    "molecularMass": "267.15",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "378.9 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "110 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "1.44 g/cm\u00b3",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "PhysProp data were obtained from Syracuse Research Corporation of Syracuse, New York (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Benzenamine, 4,4\u2032-methylenebis[2-chloro-",
+        "Aniline, 4,4\u2032-methylenebis[2-chloro-",
+        "4,4\u2032-Methylenebis[2-chlorobenzenamine]",
+        "MOCA (curing agent)",
+        "3,3\u2032-Dichloro-4,4\u2032-diaminodiphenylmethane",
+        "Methylenebis(<em>o</em>-chloroaniline)",
+        "Bis(3-chloro-4-aminophenyl)methane",
+        "Methylenebis(3-chloro-4-aminobenzene)",
+        "4,4\u2032-Methylenebis[2-chloroaniline]",
+        "Quodorole",
+        "Bis(4-amino-3-chlorophenyl)methane",
+        "Diamet Kh",
+        "MOCA",
+        "Millionate M",
+        "4,4\u2032-Methylenebis[<em>o</em>-chloroaniline]",
+        "Cuamine MT",
+        "MBOCA",
+        "Bisamine S",
+        "Curene 442",
+        "4,4\u2032-Methylenebis(2-chloraniline)",
+        "Diamet X",
+        "Cuamine M",
+        "SL 4037",
+        "CPP 100",
+        "Bisamine A",
+        "2,2\u2032-Dichloro-4,4\u2032-methylenedianiline",
+        "NSC 52954",
+        "Ihara Cuamine MT",
+        "Methylenebis(chloraniline)",
+        "Kuralon",
+        "Pandex E",
+        "Pandex M 3202",
+        "Isocross SM",
+        "HR 100 (amine)",
+        "HR 100",
+        "DKh",
+        "Vibracure A 133",
+        "Vibracure 133",
+        "Curalon M",
+        "Cuamine K",
+        "[4-(4-Amino-3-chlorobenzyl)-2-chlorophenyl]amine",
+        "3,3\u2032-Dichloro-4,4\u2032-diphenylmethanediamine"
+    ],
+    "replacedRns": [
+        "29371-14-0",
+        "51065-07-7",
+        "78642-65-6",
+        "126699-69-2",
+        "142661-36-7",
+        "913092-91-8",
+        "1899048-27-1",
+        "1951406-44-2"
+    ],
+    "hasMolfile": true
+}

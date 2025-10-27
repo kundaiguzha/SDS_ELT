@@ -1,0 +1,53 @@
+{
+    "uri": "substance/pt/460195",
+    "rn": "460-19-5",
+    "name": "Ethanedinitrile",
+    "images": [
+        "<svg width=\"103\" viewBox=\"0 0 103 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"103\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"103\" viewBox=\"0 0 103 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(51,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"-39.6484\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"-39.6484\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"-39.6484\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"39.6484\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"39.6484\" x1=\"15\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"39.6484\" x1=\"15\" style=\"fill:none;\"/></g><g transform=\"translate(51,7)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-41.6484 4.1562 L-42.7891 4.1562 L-47.4766 -3.0312 L-47.5234 -3.0312 Q-47.4297 -1.7656 -47.4297 -0.7188 L-47.4297 4.1562 L-48.3516 4.1562 L-48.3516 -4.4062 L-47.2266 -4.4062 L-42.5547 2.75 L-42.5078 2.75 Q-42.5078 2.5938 -42.5547 1.7344 Q-42.6016 0.875 -42.5859 0.5 L-42.5859 -4.4062 L-41.6484 -4.4062 L-41.6484 4.1562 Z\"/><path style=\"stroke:none;\" d=\"M48.3516 4.1562 L47.2109 4.1562 L42.5234 -3.0312 L42.4766 -3.0312 Q42.5703 -1.7656 42.5703 -0.7188 L42.5703 4.1562 L41.6484 4.1562 L41.6484 -4.4062 L42.7734 -4.4062 L47.4453 2.75 L47.4922 2.75 Q47.4922 2.5938 47.4453 1.7344 Q47.3984 0.875 47.4141 0.5 L47.4141 -4.4062 L48.3516 -4.4062 L48.3516 4.1562 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2N2/c3-1-2-4",
+    "inchiKey": "InChIKey=JMANVNJQNLATNU-UHFFFAOYSA-N",
+    "smile": "C(C#N)#N",
+    "canonicalSmile": "N#CC#N",
+    "molecularFormula": "C<sub>2</sub>N<sub>2</sub>",
+    "molecularMass": "52.03",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "-21.17 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-27.9 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.9537 g/cm\u00b3 @ Temp: -21.17 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethanedinitrile",
+        "Cyanogen (C<sub>2</sub>N<sub>2</sub>)",
+        "Dicyanogen",
+        "Oxalic acid dinitrile",
+        "Carbon nitride (C<sub>2</sub>N<sub>2</sub>)",
+        "Oxalonitrile",
+        "Cyanogen",
+        "Oxalyl cyanide",
+        "Nitriloacetonitrile",
+        "Dicyan",
+        "EDN Fumigas"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

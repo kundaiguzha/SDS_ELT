@@ -1,0 +1,70 @@
+{
+    "uri": "substance/pt/75003",
+    "rn": "75-00-3",
+    "name": "Chloroethane",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 26\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"26\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"26\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"18\" width=\"63\" viewBox=\"0 0 63 26\" style=\"fill:black;\" height=\"26\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(29,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"7.5\" x2=\"-25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-4.0514\" y1=\"7.5\" x2=\"20.0071\" x1=\"0\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-0.433 7.25 L0 7.5 L0.433 7.25\"/></g><g transform=\"translate(29,15)\" style=\"stroke-linecap:butt; fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M25.6714 -10.8594 Q24.2652 -10.8594 23.4448 -9.9219 Q22.6245 -8.9844 22.6245 -7.3438 Q22.6245 -5.6719 23.4136 -4.75 Q24.2027 -3.8281 25.6558 -3.8281 Q26.562 -3.8281 27.7027 -4.1562 L27.7027 -3.2812 Q26.812 -2.9375 25.5152 -2.9375 Q23.6245 -2.9375 22.5933 -4.0938 Q21.562 -5.25 21.562 -7.3594 Q21.562 -8.6875 22.0542 -9.6797 Q22.5464 -10.6719 23.4839 -11.2109 Q24.4214 -11.75 25.687 -11.75 Q27.0308 -11.75 28.0464 -11.2656 L27.6245 -10.4062 Q26.6402 -10.8594 25.6714 -10.8594 ZM30.398 -3.0625 L29.4292 -3.0625 L29.4292 -12.1875 L30.398 -12.1875 L30.398 -3.0625 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H5Cl/c1-2-3/h2H2,1H3",
+    "inchiKey": "InChIKey=HRYZWHHZPQKTII-UHFFFAOYSA-N",
+    "smile": "C(C)Cl",
+    "canonicalSmile": "ClCC",
+    "molecularFormula": "C<sub>2</sub>H<sub>5</sub>Cl",
+    "molecularMass": "64.51",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "12.3 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-138.7 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.9214 g/cm\u00b3 @ Temp: 0 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethane, chloro-",
+        "Chloroethane",
+        "Aethylis",
+        "Aethylis chloridum",
+        "Anodynon",
+        "Chelen",
+        "Chlorethyl",
+        "Chloridum",
+        "Chloryl",
+        "Chloryl Anesthetic",
+        "Ether chloratus",
+        "Ether hydrochloric",
+        "Ether muriatic",
+        "Hydrochloric ether",
+        "Kelene",
+        "Monochlorethane",
+        "Muriatic ether",
+        "Narcotile",
+        "Ethyl chloride",
+        "Chlorene",
+        "Cloretilo",
+        "Dublofix",
+        "Monochloroethane",
+        "R 160",
+        "F 160",
+        "Chloryle anesthetic",
+        "Freon 160",
+        "HCC-160"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

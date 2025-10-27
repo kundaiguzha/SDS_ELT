@@ -1,0 +1,44 @@
+{
+    "uri": "substance/pt/7789302",
+    "rn": "7789-30-2",
+    "name": "Bromine pentafluoride",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 69\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"69\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"69\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"16\" width=\"68\" viewBox=\"0 0 68 69\" style=\"fill:black;\" height=\"69\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(34,35)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"20.7288\" y1=\"3.2912\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-22.2267\" y1=\"-7.7415\" x2=\"14.0678\" x1=\"3.5431\" style=\"fill:none;\"/><line y2=\"5.0634\" y1=\"-0.4053\" x2=\"-24.4035\" x1=\"-7.5711\" style=\"fill:none;\"/><line y2=\"5.0103\" y1=\"-0.8722\" x2=\"24.2402\" x1=\"6.1337\" style=\"fill:none;\"/><line y2=\"-23.9602\" y1=\"-8.8893\" x2=\"-15.3273\" x1=\"-4.3771\" style=\"fill:none;\"/></g><g transform=\"translate(34,35)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-5.6689 -7.2712 L-3.2471 -7.2712 Q-1.5439 -7.2712 -0.7783 -6.7634 Q-0.0127 -6.2556 -0.0127 -5.1619 Q-0.0127 -4.3962 -0.4346 -3.8963 Q-0.8564 -3.3963 -1.6846 -3.2556 L-1.6846 -3.1931 Q0.2686 -2.865 0.2686 -1.1463 Q0.2686 -0.0056 -0.5049 0.6428 Q-1.2783 1.2912 -2.6689 1.2912 L-5.6689 1.2912 L-5.6689 -7.2712 ZM-4.6689 -3.615 L-3.0283 -3.615 Q-1.9658 -3.615 -1.5049 -3.9431 Q-1.0439 -4.2712 -1.0439 -5.0525 Q-1.0439 -5.7712 -1.5596 -6.0916 Q-2.0752 -6.4119 -3.2002 -6.4119 L-4.6689 -6.4119 L-4.6689 -3.615 ZM-4.6689 -2.7713 L-4.6689 0.4475 L-2.8721 0.4475 Q-1.8408 0.4475 -1.3174 0.0412 Q-0.7939 -0.365 -0.7939 -1.2244 Q-0.7939 -2.0213 -1.333 -2.3963 Q-1.8721 -2.7713 -2.9658 -2.7713 L-4.6689 -2.7713 ZM4.9033 -5.2556 Q5.3252 -5.2556 5.6689 -5.1775 L5.5283 -4.2712 Q5.1377 -4.365 4.8252 -4.365 Q4.0439 -4.365 3.4893 -3.7322 Q2.9346 -3.0994 2.9346 -2.1619 L2.9346 1.2912 L1.9658 1.2912 L1.9658 -5.1306 L2.7627 -5.1306 L2.8877 -3.9431 L2.9346 -3.9431 Q3.2783 -4.5681 3.7861 -4.9119 Q4.2939 -5.2556 4.9033 -5.2556 Z\"/><path style=\"stroke:none;\" d=\"M-1.3906 31.2913 L-2.3906 31.2913 L-2.3906 22.7288 L2.3906 22.7288 L2.3906 23.6038 L-1.3906 23.6038 L-1.3906 26.7444 L2.1562 26.7444 L2.1562 27.635 L-1.3906 27.635 L-1.3906 31.2913 Z\"/><path style=\"stroke:none;\" d=\"M16.2434 -22.9788 L15.2434 -22.9788 L15.2434 -31.5413 L20.0246 -31.5413 L20.0246 -30.6663 L16.2434 -30.6663 L16.2434 -27.5256 L19.7903 -27.5256 L19.7903 -26.635 L16.2434 -26.635 L16.2434 -22.9788 Z\"/><path style=\"stroke:none;\" d=\"M-29.9236 10.5612 L-30.9236 10.5612 L-30.9236 1.9987 L-26.1424 1.9987 L-26.1424 2.8737 L-29.9236 2.8737 L-29.9236 6.0144 L-26.3767 6.0144 L-26.3767 6.905 L-29.9236 6.905 L-29.9236 10.5612 Z\"/><path style=\"stroke:none;\" d=\"M27.1424 10.5612 L26.1424 10.5612 L26.1424 1.9987 L30.9236 1.9987 L30.9236 2.8737 L27.1424 2.8737 L27.1424 6.0144 L30.6892 6.0144 L30.6892 6.905 L27.1424 6.905 L27.1424 10.5612 Z\"/><path style=\"stroke:none;\" d=\"M-19.0246 -22.9788 L-20.0246 -22.9788 L-20.0246 -31.5413 L-15.2434 -31.5413 L-15.2434 -30.6663 L-19.0246 -30.6663 L-19.0246 -27.5256 L-15.4778 -27.5256 L-15.4778 -26.635 L-19.0246 -26.635 L-19.0246 -22.9788 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/BrF5/c2-1(3,4,5)6",
+    "inchiKey": "InChIKey=XHVUVQAANZKEKF-UHFFFAOYSA-N",
+    "smile": "Br(F)(F)(F)(F)F",
+    "canonicalSmile": "FBr(F)(F)(F)F",
+    "molecularFormula": "BrF<sub>5</sub>",
+    "molecularMass": "174.90",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "40.76 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-60.5 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "2.4604 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Bromine fluoride (BrF<sub>5</sub>)",
+        "Bromine pentafluoride"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

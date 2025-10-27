@@ -1,0 +1,59 @@
+{
+    "uri": "substance/pt/108918",
+    "rn": "108-91-8",
+    "name": "Cyclohexylamine",
+    "images": [
+        "<svg width=\"112\" viewBox=\"0 0 112 59\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"59\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"112\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"59\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"112\" viewBox=\"0 0 112 59\" style=\"fill:black;\" height=\"59\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(49,29)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"15\" x1=\"39.6484\" style=\"fill:none;\"/><line y2=\"0\" y1=\"25.98\" x2=\"15\" x1=\"0\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"-30\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"0\" x1=\"15\" style=\"fill:none;\"/><line y2=\"0\" y1=\"25.98\" x2=\"-45\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"-30\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"-30\" x1=\"-45\" style=\"fill:none;\"/></g><g transform=\"translate(49,29)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M48.3516 4.1562 L47.2109 4.1562 L42.5234 -3.0312 L42.4766 -3.0312 Q42.5703 -1.7656 42.5703 -0.7188 L42.5703 4.1562 L41.6484 4.1562 L41.6484 -4.4062 L42.7734 -4.4062 L47.4453 2.75 L47.4922 2.75 Q47.4922 2.5938 47.4453 1.7344 Q47.3984 0.875 47.4141 0.5 L47.4141 -4.4062 L48.3516 -4.4062 L48.3516 4.1562 Z\"/><path style=\"stroke:none;\" d=\"M55.8672 4.1562 L54.8672 4.1562 L54.8672 0.125 L50.3516 0.125 L50.3516 4.1562 L49.3516 4.1562 L49.3516 -4.4062 L50.3516 -4.4062 L50.3516 -0.7656 L54.8672 -0.7656 L54.8672 -4.4062 L55.8672 -4.4062 L55.8672 4.1562 Z\"/><path style=\"stroke:none;\" d=\"M60.6172 5.9656 L56.8672 5.9656 L56.8672 5.4031 L58.3672 3.8875 Q59.0547 3.2 59.2734 2.9031 Q59.4922 2.6062 59.6016 2.325 Q59.7109 2.0437 59.7109 1.7156 Q59.7109 1.2625 59.4375 0.9969 Q59.1641 0.7312 58.6641 0.7312 Q58.3203 0.7312 58 0.8484 Q57.6797 0.9656 57.2891 1.2625 L56.9453 0.825 Q57.7266 0.1687 58.6641 0.1687 Q59.4609 0.1687 59.9219 0.5828 Q60.3828 0.9969 60.3828 1.6844 Q60.3828 2.2312 60.0781 2.7625 Q59.7734 3.2937 58.9297 4.1062 L57.6797 5.325 L57.6797 5.3562 L60.6172 5.3562 L60.6172 5.9656 Z\"/></g><g transform=\"translate(49,29)\" style=\"stroke-linecap:butt; font-size:8.4px; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M0.25 25.547 L0 25.98 L-0.5 25.98\"/><path style=\"fill:none;\" d=\"M-29.5 25.98 L-30 25.98 L-30.25 25.547\"/><path style=\"fill:none;\" d=\"M0.25 -25.547 L0 -25.98 L-0.5 -25.98\"/><path style=\"fill:none;\" d=\"M-44.75 0.433 L-45 0 L-44.75 -0.433\"/><path style=\"fill:none;\" d=\"M-29.5 -25.98 L-30 -25.98 L-30.25 -25.547\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H13N/c7-6-4-2-1-3-5-6/h6H,1-5,7H2",
+    "inchiKey": "InChIKey=PAFZNILMFXTMIY-UHFFFAOYSA-N",
+    "smile": "NC1CCCCC1",
+    "canonicalSmile": "NC1CCCCC1",
+    "molecularFormula": "C<sub>6</sub>H<sub>13</sub>N",
+    "molecularMass": "99.17",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "134.5 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-17.7 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.8647 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Cyclohexanamine",
+        "Cyclohexylamine",
+        "Aminocyclohexane",
+        "Aminohexahydrobenzene",
+        "Hexahydroaniline",
+        "Benzenamine, hexahydro-",
+        "1-Aminocyclohexane",
+        "1-Cyclohexylamine",
+        "Monocyclohexylamine",
+        "HY",
+        "Biodur E 1",
+        "<em>N</em>-Cyclohexylamine"
+    ],
+    "replacedRns": [
+        "143247-75-0",
+        "157973-60-9",
+        "1357848-57-7",
+        "1533423-50-5"
+    ],
+    "hasMolfile": true
+}

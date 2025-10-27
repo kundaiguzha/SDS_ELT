@@ -1,0 +1,35 @@
+{
+    "uri": "substance/pt/12179043",
+    "rn": "12179-04-3",
+    "name": "Sodium tetraborate pentahydrate",
+    "images": [],
+    "inchi": "",
+    "inchiKey": "",
+    "smile": "",
+    "canonicalSmile": "",
+    "molecularFormula": "B<sub>4</sub>Na<sub>2</sub>O<sub>7</sub>.5H<sub>2</sub>O",
+    "molecularMass": "",
+    "experimentalProperties": [],
+    "propertyCitations": [],
+    "synonyms": [
+        "Boron sodium oxide (B<sub>4</sub>Na<sub>2</sub>O<sub>7</sub>), hydrate (1:5)",
+        "Boric acid (H<sub>2</sub>B<sub>4</sub>O<sub>7</sub>), disodium salt, pentahydrate",
+        "Boron sodium oxide (B<sub>4</sub>Na<sub>2</sub>O<sub>7</sub>), pentahydrate",
+        "Sodium borate (Na<sub>2</sub>B<sub>4</sub>O<sub>5</sub>(OH)<sub>4</sub>) trihydrate",
+        "Sodium tetraborate pentahydrate",
+        "Neobor",
+        "Etibor 48",
+        "Sodium borate (Na<sub>2</sub>B<sub>4</sub>O<sub>7</sub>) pentahydrate",
+        "DS-PS"
+    ],
+    "replacedRns": [
+        "910783-72-1",
+        "950582-74-8",
+        "1039387-28-4",
+        "1186126-94-2",
+        "1262222-68-3",
+        "1262281-54-8",
+        "1262426-51-6"
+    ],
+    "hasMolfile": false
+}

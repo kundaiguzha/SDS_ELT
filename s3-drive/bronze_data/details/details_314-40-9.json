@@ -1,0 +1,55 @@
+{
+    "uri": "substance/pt/314409",
+    "rn": "314-40-9",
+    "name": "Bromacil",
+    "images": [
+        "<svg width=\"171\" viewBox=\"0 0 171 119\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"119\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"171\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"119\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"171\" viewBox=\"0 0 171 119\" style=\"fill:black;\" height=\"119\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(85,59)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"25.98\" y1=\"0\" x2=\"52.5\" x1=\"37.5\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"52.5\" x1=\"37.5\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"12.8516\" x1=\"37.5\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"82.5\" x1=\"52.5\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-47.1897\" x2=\"-9.5207\" x1=\"2.7237\" style=\"fill:none;\"/><line y2=\"-24.23\" y1=\"-45.4399\" x2=\"-6.4896\" x1=\"5.7549\" style=\"fill:none;\"/><line y2=\"24.23\" y1=\"45.3602\" x2=\"-6.4896\" x1=\"5.7089\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"47.1101\" x2=\"-9.5207\" x1=\"2.6777\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-46.0747\" x2=\"-37.5\" x1=\"-49.1007\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"-52.5\" x1=\"-82.5\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-6.1383\" x2=\"-7.5\" x1=\"3.956\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"5.8883\" x2=\"-7.5\" x1=\"4.1003\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"-37.5\" x1=\"-7.5\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"-32.1484\" x1=\"-7.5\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"-52.5\" x1=\"-37.5\" style=\"fill:none;\"/><line y2=\"0.0001\" y1=\"-22.48\" x2=\"-48.4585\" x1=\"-35.4793\" style=\"fill:none;\"/><line y2=\"0\" y1=\"19.8417\" x2=\"-52.5\" x1=\"-41.044\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M52.25 25.547 L52.5 25.98 L53 25.98\"/></g><g transform=\"translate(85,59)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M11.4375 -52.0333 Q11.4375 -49.9708 10.3984 -48.7911 Q9.3594 -47.6114 7.5156 -47.6114 Q5.625 -47.6114 4.5938 -48.7755 Q3.5625 -49.9396 3.5625 -52.0489 Q3.5625 -54.1427 4.5938 -55.2911 Q5.625 -56.4396 7.5156 -56.4396 Q9.375 -56.4396 10.4062 -55.2677 Q11.4375 -54.0958 11.4375 -52.0333 ZM4.6094 -52.0333 Q4.6094 -50.2989 5.3516 -49.3927 Q6.0938 -48.4864 7.5156 -48.4864 Q8.9375 -48.4864 9.6641 -49.3849 Q10.3906 -50.2833 10.3906 -52.0333 Q10.3906 -53.7677 9.6641 -54.6583 Q8.9375 -55.5489 7.5156 -55.5489 Q6.0938 -55.5489 5.3516 -54.6505 Q4.6094 -53.7521 4.6094 -52.0333 Z\"/><path style=\"stroke:none;\" d=\"M11.4375 51.8927 Q11.4375 53.9552 10.3984 55.1349 Q9.3594 56.3146 7.5156 56.3146 Q5.625 56.3146 4.5938 55.1505 Q3.5625 53.9864 3.5625 51.8771 Q3.5625 49.7833 4.5938 48.6349 Q5.625 47.4864 7.5156 47.4864 Q9.375 47.4864 10.4062 48.6583 Q11.4375 49.8302 11.4375 51.8927 ZM4.6094 51.8927 Q4.6094 53.6271 5.3516 54.5333 Q6.0938 55.4396 7.5156 55.4396 Q8.9375 55.4396 9.6641 54.5411 Q10.3906 53.6427 10.3906 51.8927 Q10.3906 50.1583 9.6641 49.2677 Q8.9375 48.3771 7.5156 48.3771 Q6.0938 48.3771 5.3516 49.2755 Q4.6094 50.1739 4.6094 51.8927 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M-58.1689 -56.3693 L-55.7471 -56.3693 Q-54.0439 -56.3693 -53.2783 -55.8614 Q-52.5127 -55.3536 -52.5127 -54.2599 Q-52.5127 -53.4943 -52.9346 -52.9943 Q-53.3564 -52.4943 -54.1846 -52.3536 L-54.1846 -52.2911 Q-52.2314 -51.963 -52.2314 -50.2443 Q-52.2314 -49.1036 -53.0049 -48.4552 Q-53.7783 -47.8068 -55.1689 -47.8068 L-58.1689 -47.8068 L-58.1689 -56.3693 ZM-57.1689 -52.713 L-55.5283 -52.713 Q-54.4658 -52.713 -54.0049 -53.0411 Q-53.5439 -53.3693 -53.5439 -54.1505 Q-53.5439 -54.8693 -54.0596 -55.1896 Q-54.5752 -55.5099 -55.7002 -55.5099 L-57.1689 -55.5099 L-57.1689 -52.713 ZM-57.1689 -51.8693 L-57.1689 -48.6505 L-55.3721 -48.6505 Q-54.3408 -48.6505 -53.8174 -49.0568 Q-53.2939 -49.463 -53.2939 -50.3224 Q-53.2939 -51.1193 -53.833 -51.4943 Q-54.3721 -51.8693 -55.4658 -51.8693 L-57.1689 -51.8693 ZM-47.5967 -54.3536 Q-47.1748 -54.3536 -46.8311 -54.2755 L-46.9717 -53.3693 Q-47.3623 -53.463 -47.6748 -53.463 Q-48.4561 -53.463 -49.0107 -52.8302 Q-49.5654 -52.1974 -49.5654 -51.2599 L-49.5654 -47.8068 L-50.5342 -47.8068 L-50.5342 -54.2286 L-49.7373 -54.2286 L-49.6123 -53.0411 L-49.5654 -53.0411 Q-49.2217 -53.6661 -48.7139 -54.0099 Q-48.2061 -54.3536 -47.5967 -54.3536 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M10.8516 4.1562 L9.7109 4.1562 L5.0234 -3.0312 L4.9766 -3.0312 Q5.0703 -1.7656 5.0703 -0.7188 L5.0703 4.1562 L4.1484 4.1562 L4.1484 -4.4062 L5.2734 -4.4062 L9.9453 2.75 L9.9922 2.75 Q9.9922 2.5938 9.9453 1.7344 Q9.8984 0.875 9.9141 0.5 L9.9141 -4.4062 L10.8516 -4.4062 L10.8516 4.1562 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-7.25 -25.547 L-7.5 -25.98 L-8 -25.98\"/><path style=\"fill:none; stroke:black;\" d=\"M-7.25 25.547 L-7.5 25.98 L-8 25.98\"/><path style=\"fill:none; stroke:black;\" d=\"M-37.75 -25.547 L-37.5 -25.98 L-37.75 -26.413\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M-34.1484 30.1362 L-35.2891 30.1362 L-39.9766 22.9487 L-40.0234 22.9487 Q-39.9297 24.2144 -39.9297 25.2612 L-39.9297 30.1362 L-40.8516 30.1362 L-40.8516 21.5737 L-39.7266 21.5737 L-35.0547 28.73 L-35.0078 28.73 Q-35.0078 28.5737 -35.0547 27.7144 Q-35.1016 26.855 -35.0859 26.48 L-35.0859 21.5737 L-34.1484 21.5737 L-34.1484 30.1362 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M-34.2422 39.6987 L-35.2422 39.6987 L-35.2422 35.6675 L-39.7578 35.6675 L-39.7578 39.6987 L-40.7578 39.6987 L-40.7578 31.1362 L-39.7578 31.1362 L-39.7578 34.7769 L-35.2422 34.7769 L-35.2422 31.1362 L-34.2422 31.1362 L-34.2422 39.6987 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-52.25 -0.433 L-52.5 0 L-53 -0\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C9H13BrN2O2/c1-4-5(2)12-8(13)7(10)6(3)11-9(12)14/h5H,4H2,1-3H3,(H,11,14)",
+    "inchiKey": "InChIKey=CTSLUCNDVMMDHG-UHFFFAOYSA-N",
+    "smile": "C(CC)(C)N1C(=O)C(Br)=C(C)NC1=O",
+    "canonicalSmile": "O=C1NC(=C(Br)C(=O)N1C(C)CC)C",
+    "molecularFormula": "C<sub>9</sub>H<sub>13</sub>BrN<sub>2</sub>O<sub>2</sub>",
+    "molecularMass": "261.12",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "157.5-160 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.55 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "2,4(1<em>H</em>,3<em>H</em>)-Pyrimidinedione, 5-bromo-6-methyl-3-(1-methylpropyl)-",
+        "Uracil, 5-bromo-3-<em>sec</em>-butyl-6-methyl-",
+        "5-Bromo-6-methyl-3-(1-methylpropyl)-2,4(1<em>H</em>,3<em>H</em>)-pyrimidinedione",
+        "Bromacil",
+        "5-Bromo-3-<em>sec</em>-butyl-6-methyluracil",
+        "5-Bromo-6-methyl-3-(1-methyl-<em>n</em>-propyl)uracil",
+        "3-<em>sec</em>-Butyl-5-bromo-6-methyluracil",
+        "Herbicide 976",
+        "Hyvar X",
+        "5-Bromo-6-methyl-3-<em>sec</em>-butyluracil",
+        "Hyvar X bromacil",
+        "5-Bromo-6-methyl-3-(1-methylpropyl)uracil",
+        "Hyvarex",
+        "(\u00b1)-Bromacil",
+        "DuPont 976",
+        "Uragan"
+    ],
+    "replacedRns": [
+        "154670-12-9"
+    ],
+    "hasMolfile": true
+}

@@ -1,0 +1,57 @@
+{
+    "uri": "substance/pt/118525",
+    "rn": "118-52-5",
+    "name": "1,3-Dichloro-5,5-dimethylhydantoin",
+    "images": [
+        "<svg width=\"117\" viewBox=\"0 0 117 120\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"120\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"117\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"120\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"117\" viewBox=\"0 0 117 120\" style=\"fill:black;\" height=\"120\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(58,60)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-18.87\" y1=\"-18.87\" x2=\"-22.089\" x1=\"-52.089\" style=\"fill:none;\"/><line y2=\"-18.87\" y1=\"-48.705\" x2=\"-22.089\" x1=\"-25.227\" style=\"fill:none;\"/><line y2=\"11.8449\" y1=\"24.2545\" x2=\"-23.251\" x1=\"-44.7445\" style=\"fill:none;\"/><line y2=\"8.8136\" y1=\"21.2234\" x2=\"-25.0007\" x1=\"-46.4945\" style=\"fill:none;\"/><line y2=\"-31.3404\" y1=\"-46.1224\" x2=\"10.0292\" x1=\"16.6103\" style=\"fill:none;\"/><line y2=\"29.2815\" y1=\"46.2495\" x2=\"3.4803\" x1=\"7.0869\" style=\"fill:none;\"/><line y2=\"-1.0004\" y1=\"1.6473\" x2=\"21.1723\" x1=\"46.3455\" style=\"fill:none;\"/><line y2=\"2.4804\" y1=\"5.1281\" x2=\"20.8068\" x1=\"45.9794\" style=\"fill:none;\"/><line y2=\"10.965\" y1=\"-18.87\" x2=\"-25.227\" x1=\"-22.089\" style=\"fill:none;\"/><line y2=\"-23.9788\" y1=\"-18.87\" x2=\"1.9461\" x1=\"-22.089\" style=\"fill:none;\"/><line y2=\"20.8631\" y1=\"10.965\" x2=\"-2.9976\" x1=\"-25.227\" style=\"fill:none;\"/><line y2=\"0.873\" y1=\"-19.2187\" x2=\"22.254\" x1=\"10.6537\" style=\"fill:none;\"/><line y2=\"0.873\" y1=\"17.9599\" x2=\"22.254\" x1=\"6.8707\" style=\"fill:none;\"/></g><g transform=\"translate(58,60)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-47.2695 25.8947 Q-47.2695 27.9572 -48.3086 29.1369 Q-49.3476 30.3166 -51.1914 30.3166 Q-53.082 30.3166 -54.1133 29.1525 Q-55.1445 27.9884 -55.1445 25.8791 Q-55.1445 23.7853 -54.1133 22.6369 Q-53.082 21.4884 -51.1914 21.4884 Q-49.332 21.4884 -48.3008 22.6603 Q-47.2695 23.8322 -47.2695 25.8947 ZM-54.0976 25.8947 Q-54.0976 27.6291 -53.3554 28.5353 Q-52.6133 29.4416 -51.1914 29.4416 Q-49.7695 29.4416 -49.0429 28.5431 Q-48.3164 27.6447 -48.3164 25.8947 Q-48.3164 24.1603 -49.0429 23.2697 Q-49.7695 22.3791 -51.1914 22.3791 Q-52.6133 22.3791 -53.3554 23.2775 Q-54.0976 24.1759 -54.0976 25.8947 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M19.1464 -55.8714 Q17.7402 -55.8714 16.9198 -54.9339 Q16.0995 -53.9964 16.0995 -52.3557 Q16.0995 -50.6839 16.8886 -49.762 Q17.6777 -48.8401 19.1308 -48.8401 Q20.037 -48.8401 21.1777 -49.1682 L21.1777 -48.2932 Q20.287 -47.9495 18.9902 -47.9495 Q17.0995 -47.9495 16.0683 -49.1057 Q15.037 -50.262 15.037 -52.3714 Q15.037 -53.6995 15.5292 -54.6917 Q16.0214 -55.6839 16.9589 -56.2229 Q17.8964 -56.762 19.162 -56.762 Q20.5058 -56.762 21.5214 -56.2776 L21.0995 -55.4182 Q20.1152 -55.8714 19.1464 -55.8714 ZM23.873 -48.0745 L22.9042 -48.0745 L22.9042 -57.1995 L23.873 -57.1995 L23.873 -48.0745 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M8.1094 49.1526 Q6.7032 49.1526 5.8828 50.0901 Q5.0625 51.0276 5.0625 52.6682 Q5.0625 54.3401 5.8516 55.262 Q6.6407 56.1839 8.0938 56.1839 Q9 56.1839 10.1407 55.8557 L10.1407 56.7307 Q9.25 57.0745 7.9532 57.0745 Q6.0625 57.0745 5.0313 55.9182 Q4 54.762 4 52.6526 Q4 51.3245 4.4922 50.3323 Q4.9844 49.3401 5.9219 48.8011 Q6.8594 48.262 8.125 48.262 Q9.4688 48.262 10.4844 48.7464 L10.0625 49.6057 Q9.0782 49.1526 8.1094 49.1526 ZM12.836 56.9495 L11.8672 56.9495 L11.8672 47.8245 L12.836 47.8245 L12.836 56.9495 Z\"/><path style=\"stroke:none;\" d=\"M56.0265 3.9407 Q56.0265 6.0032 54.9874 7.1829 Q53.9484 8.3626 52.1046 8.3626 Q50.214 8.3626 49.1828 7.1985 Q48.1515 6.0344 48.1515 3.9251 Q48.1515 1.8313 49.1828 0.6829 Q50.214 -0.4656 52.1046 -0.4656 Q53.964 -0.4656 54.9953 0.7063 Q56.0265 1.8782 56.0265 3.9407 ZM49.1984 3.9407 Q49.1984 5.6751 49.9406 6.5813 Q50.6828 7.4876 52.1046 7.4876 Q53.5265 7.4876 54.2531 6.5891 Q54.9796 5.6907 54.9796 3.9407 Q54.9796 2.2063 54.2531 1.3157 Q53.5265 0.4251 52.1046 0.4251 Q50.6828 0.4251 49.9406 1.3235 Q49.1984 2.2219 49.1984 3.9407 Z\"/></g><g transform=\"translate(58,60)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-25.1747 10.4677 L-25.227 10.965 L-24.7702 11.1684\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M10.6056 -20.9508 L9.4649 -20.9508 L4.7774 -28.1383 L4.7306 -28.1383 Q4.8243 -26.8726 4.8243 -25.8258 L4.8243 -20.9508 L3.9024 -20.9508 L3.9024 -29.5133 L5.0274 -29.5133 L9.6993 -22.357 L9.7462 -22.357 Q9.7462 -22.5133 9.6993 -23.3726 Q9.6524 -24.232 9.6681 -24.607 L9.6681 -29.5133 L10.6056 -29.5133 L10.6056 -20.9508 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M5.5326 27.3253 L4.3919 27.3253 L-0.2956 20.1378 L-0.3424 20.1378 Q-0.2487 21.4034 -0.2487 22.4503 L-0.2487 27.3253 L-1.1706 27.3253 L-1.1706 18.7628 L-0.0456 18.7628 L4.6263 25.919 L4.6732 25.919 Q4.6732 25.7628 4.6263 24.9034 Q4.5794 24.044 4.5951 23.669 L4.5951 18.7628 L5.5326 18.7628 L5.5326 27.3253 Z\"/><path style=\"fill:none;\" d=\"M22.004 0.44 L22.254 0.873 L21.9195 1.2446\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C5H6Cl2N2O2/c1-5(2)3(10)8(6)4(11)9(5)7/h1-2H3",
+    "inchiKey": "InChIKey=KEQGZUUPPQEDPF-UHFFFAOYSA-N",
+    "smile": "CC1(C)C(=O)N(Cl)C(=O)N1Cl",
+    "canonicalSmile": "O=C1N(Cl)C(=O)C(N1Cl)(C)C",
+    "molecularFormula": "C<sub>5</sub>H<sub>6</sub>Cl<sub>2</sub>N<sub>2</sub>O<sub>2</sub>",
+    "molecularMass": "197.02",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "132 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.5 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "2,4-Imidazolidinedione, 1,3-dichloro-5,5-dimethyl-",
+        "Hydantoin, 1,3-dichloro-5,5-dimethyl-",
+        "1,3-Dichloro-5,5-dimethyl-2,4-imidazolidinedione",
+        "Dactin",
+        "Dantoin",
+        "Dichlorodimethylhydantoin",
+        "1,3-Dichloro-5,5-dimethylhydantoin",
+        "Halane",
+        "Hydan (antiseptic)",
+        "Dichlorantin",
+        "Daktin",
+        "Hydan",
+        "<em>N</em>,<em>N</em>\u2032-Dichloro-5,5-dimethylhydantoin",
+        "<em>N</em>,<em>N</em>\u2032-Dichlorodimethylhydantoin",
+        "Dantochlor RW",
+        "DCDMH",
+        "NSC 33307",
+        "NSC 38630",
+        "2,4-Dichloro-5,5-dimethylhydantoin",
+        "Sulfochlorantin D"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

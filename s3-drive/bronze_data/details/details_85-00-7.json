@@ -1,0 +1,61 @@
+{
+    "uri": "substance/pt/85007",
+    "rn": "85-00-7",
+    "name": "Diquat dibromide",
+    "images": [
+        "<svg width=\"157\" viewBox=\"0 0 157 100\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"100\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"157\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"100\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"157\" viewBox=\"0 0 157 85\" style=\"fill:black;\" height=\"85\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(79,42)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-12.99\" y1=\"-12.99\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"6.8517\" y1=\"-12.99\" x2=\"-26.456\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-12.99\" x2=\"-30\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-35.47\" y1=\"-12.9899\" x2=\"-32.0207\" x1=\"-19.0415\" style=\"fill:none;\"/><line y2=\"6.8517\" y1=\"-12.99\" x2=\"26.456\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-12.99\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-35.47\" y1=\"-12.9899\" x2=\"32.0207\" x1=\"19.0415\" style=\"fill:none;\"/><line y2=\"38.97\" y1=\"18.8783\" x2=\"-15\" x1=\"-26.6003\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"12.99\" x2=\"-60\" x1=\"-35.3516\" style=\"fill:none;\"/><line y2=\"9.49\" y1=\"9.49\" x2=\"-57.9793\" x1=\"-35.3516\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-38.97\" x2=\"-60\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"38.97\" y1=\"18.8783\" x2=\"15\" x1=\"26.6003\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"12.99\" x2=\"60\" x1=\"35.3516\" style=\"fill:none;\"/><line y2=\"9.49\" y1=\"9.49\" x2=\"57.9793\" x1=\"35.3516\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-38.97\" x2=\"60\" x1=\"30\" style=\"fill:none;\"/><line y2=\"38.97\" y1=\"38.97\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"12.99\" x2=\"-75\" x1=\"-60\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"-38.97\" x2=\"-75\" x1=\"-60\" style=\"fill:none;\"/><line y2=\"-12.9899\" y1=\"-35.47\" x2=\"-70.9585\" x1=\"-57.9793\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"12.99\" x2=\"75\" x1=\"60\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"-38.97\" x2=\"75\" x1=\"60\" style=\"fill:none;\"/><line y2=\"-12.9899\" y1=\"-35.47\" x2=\"70.9585\" x1=\"57.9793\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -13.423 L-15 -12.99 L-14.5 -12.99\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M15.25 -13.423 L15 -12.99 L14.5 -12.99\"/></g><g transform=\"translate(79,42)\" style=\"stroke-linecap:butt; fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-26.6484 17.1462 L-27.7891 17.1462 L-32.4766 9.9587 L-32.5234 9.9587 Q-32.4297 11.2244 -32.4297 12.2712 L-32.4297 17.1462 L-33.3516 17.1462 L-33.3516 8.5837 L-32.2266 8.5837 L-27.5547 15.74 L-27.5078 15.74 Q-27.5078 15.5837 -27.5547 14.7244 Q-27.6016 13.865 -27.5859 13.49 L-27.5859 8.5837 L-26.6484 8.5837 L-26.6484 17.1462 Z\"/><path style=\"fill:black; stroke:none;\" d=\"M-23.5078 10.1556 L-21.8984 10.1556 L-21.8984 10.7025 L-23.5078 10.7025 L-23.5078 12.3587 L-24.0391 12.3587 L-24.0391 10.7025 L-25.6484 10.7025 L-25.6484 10.1556 L-24.0391 10.1556 L-24.0391 8.4837 L-23.5078 8.4837 L-23.5078 10.1556 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-29.75 -38.537 L-30 -38.97 L-30.5 -38.97\"/><path style=\"stroke:none;\" d=\"M33.3516 17.1462 L32.2109 17.1462 L27.5234 9.9587 L27.4766 9.9587 Q27.5703 11.2244 27.5703 12.2712 L27.5703 17.1462 L26.6484 17.1462 L26.6484 8.5837 L27.7734 8.5837 L32.4453 15.74 L32.4922 15.74 Q32.4922 15.5837 32.4453 14.7244 Q32.3984 13.865 32.4141 13.49 L32.4141 8.5837 L33.3516 8.5837 L33.3516 17.1462 Z\"/><path style=\"fill:black; stroke:none;\" d=\"M36.4922 10.1556 L38.1016 10.1556 L38.1016 10.7025 L36.4922 10.7025 L36.4922 12.3587 L35.9609 12.3587 L35.9609 10.7025 L34.3516 10.7025 L34.3516 10.1556 L35.9609 10.1556 L35.9609 8.4837 L36.4922 8.4837 L36.4922 10.1556 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M29.75 -38.537 L30 -38.97 L30.5 -38.97\"/><path style=\"fill:none; stroke:black;\" d=\"M-15.25 38.537 L-15 38.97 L-14.5 38.97\"/><path style=\"fill:none; stroke:black;\" d=\"M-59.5 12.99 L-60 12.99 L-60.25 12.557\"/><path style=\"fill:none; stroke:black;\" d=\"M-59.5 -38.97 L-60 -38.97 L-60.25 -38.537\"/><path style=\"fill:none; stroke:black;\" d=\"M15.25 38.537 L15 38.97 L14.5 38.97\"/><path style=\"fill:none; stroke:black;\" d=\"M59.5 12.99 L60 12.99 L60.25 12.557\"/><path style=\"fill:none; stroke:black;\" d=\"M59.5 -38.97 L60 -38.97 L60.25 -38.537\"/><path style=\"fill:none; stroke:black;\" d=\"M-74.75 -12.557 L-75 -12.99 L-74.75 -13.423\"/><path style=\"fill:none; stroke:black;\" d=\"M74.75 -12.557 L75 -12.99 L74.75 -13.423\"/></g></g></svg></svg><svg y=\"85\" x=\"55\" class=\"cas-substance-saf\"><svg y=\"5\" x=\"0\" width=\"4\" style=\"fill:black;\" height=\"4\" class=\"cas-substance-saf-dot\"><circle stroke=\"none\" r=\"2\" fill=\"black\" cy=\"2\" cx=\"2\"/></svg><svg y=\"0\" x=\"7\" width=\"12\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-saf-coefficient\"><svg><g><g transform=\"translate(6,7)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M2.8125 4.2188 L-2.8125 4.2188 L-2.8125 3.375 L-0.5625 1.1094 Q0.4688 0.0625 0.7969 -0.3828 Q1.125 -0.8281 1.2891 -1.25 Q1.4531 -1.6719 1.4531 -2.1562 Q1.4531 -2.8438 1.0391 -3.2422 Q0.625 -3.6406 -0.125 -3.6406 Q-0.6562 -3.6406 -1.1328 -3.4609 Q-1.6094 -3.2812 -2.1875 -2.8281 L-2.7031 -3.4844 Q-1.5312 -4.4688 -0.125 -4.4688 Q1.0781 -4.4688 1.7656 -3.8516 Q2.4531 -3.2344 2.4531 -2.1875 Q2.4531 -1.375 1.9922 -0.5781 Q1.5312 0.2188 0.2812 1.4375 L-1.5938 3.2656 L-1.5938 3.3125 L2.8125 3.3125 L2.8125 4.2188 Z\"/></g></g></svg></svg><svg y=\"0\" x=\"23\" width=\"22\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-saf-image\"><svg><g><g transform=\"translate(9,7)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-5.6689 -4.4062 L-3.2471 -4.4062 Q-1.5439 -4.4062 -0.7783 -3.8984 Q-0.0127 -3.3906 -0.0127 -2.2969 Q-0.0127 -1.5312 -0.4346 -1.0312 Q-0.8564 -0.5312 -1.6846 -0.3906 L-1.6846 -0.3281 Q0.2686 0 0.2686 1.7188 Q0.2686 2.8594 -0.5049 3.5078 Q-1.2783 4.1562 -2.6689 4.1562 L-5.6689 4.1562 L-5.6689 -4.4062 ZM-4.6689 -0.75 L-3.0283 -0.75 Q-1.9658 -0.75 -1.5049 -1.0781 Q-1.0439 -1.4062 -1.0439 -2.1875 Q-1.0439 -2.9062 -1.5596 -3.2266 Q-2.0752 -3.5469 -3.2002 -3.5469 L-4.6689 -3.5469 L-4.6689 -0.75 ZM-4.6689 0.0938 L-4.6689 3.3125 L-2.8721 3.3125 Q-1.8408 3.3125 -1.3174 2.9062 Q-0.7939 2.5 -0.7939 1.6406 Q-0.7939 0.8438 -1.333 0.4688 Q-1.8721 0.0938 -2.9658 0.0938 L-4.6689 0.0938 ZM4.9033 -2.3906 Q5.3252 -2.3906 5.6689 -2.3125 L5.5283 -1.4062 Q5.1377 -1.5 4.8252 -1.5 Q4.0439 -1.5 3.4893 -0.8672 Q2.9346 -0.2344 2.9346 0.7031 L2.9346 4.1562 L1.9658 4.1562 L1.9658 -2.2656 L2.7627 -2.2656 L2.8877 -1.0781 L2.9346 -1.0781 Q3.2783 -1.7031 3.7861 -2.0469 Q4.2939 -2.3906 4.9033 -2.3906 Z\"/><path style=\"fill:black; stroke:none;\" d=\"M6.5986 -2.2719 L6.5986 -2.8656 L9.958 -2.8656 L9.958 -2.2719 L6.5986 -2.2719 Z\"/></g></g></svg></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C12H12N2.2BrH/c1-3-7-13-9-10-14-8-4-2-6-12(14)11(13)5-1;;/h1-8H,9-10H2;2*1H/q+2;;/p-2",
+    "inchiKey": "InChIKey=ODPOAESBSUKMHD-UHFFFAOYSA-L",
+    "smile": "C1=2C=3[N+](CC[N+]1=CC=CC2)=CC=CC3.[Br-]",
+    "canonicalSmile": "[Br-].C=1C=C[N+]2=C(C1)C=3C=CC=C[N+]3CC2",
+    "molecularFormula": "C<sub>12</sub>H<sub>12</sub>N<sub>2</sub>.2Br",
+    "molecularMass": "344.04",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "337 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.22-1.27 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Dipyrido[1,2-<em>a</em>:2\u2032,1\u2032-<em>c</em>]pyrazinediium, 6,7-dihydro-, bromide (1:2)",
+        "Dipyrido[1,2-<em>a</em>:2\u2032,1\u2032-<em>c</em>]pyrazinediium, 6,7-dihydro-, dibromide",
+        "6,7-Dihydrodipyrido[1,2-<em>a</em>:2\u2032,1\u2032-<em>c</em>]pyrazinediium dibromide",
+        "6,7-Dihydrodipyrido[1,2-<em>a</em>:2\u2032,1\u2032-<em>c</em>]pyrazidiinium dibromide",
+        "9,10-Dihydro-8a,10a-diazoniaphenanthrene dibromide",
+        "Diquat dibromide",
+        "1,1\u2032-Ethylene-2,2\u2032-bipyridylium dibromide",
+        "Reglon",
+        "Reglone",
+        "1,1\u2032-Ethylene-2,2\u2032-bipyridinium dibromide",
+        "Diquat",
+        "Ortho-Diquat",
+        "PP 100",
+        "Weedtrine D",
+        "<em>N</em>,<em>N</em>\u2032-Ethylene-2,2\u2032-bipyridinium dibromide",
+        "6,7-Dihydrodipyrido[1,2-<em>a</em>:2\u2032,1\u2032-<em>c</em>]pyrazinium dibromide",
+        "Reward",
+        "Eliminator",
+        "Eliminator (herbicide)",
+        "Reglox",
+        "Reglone Turbo",
+        "PP 100 (herbicide)"
+    ],
+    "replacedRns": [
+        "2028303-14-0"
+    ],
+    "hasMolfile": true
+}

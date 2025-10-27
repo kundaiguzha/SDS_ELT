@@ -1,0 +1,90 @@
+{
+    "uri": "substance/pt/111762",
+    "rn": "111-76-2",
+    "name": "2-Butoxyethanol",
+    "images": [
+        "<svg width=\"200\" viewBox=\"0 0 200 30\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"30\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"200\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"30\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"200\" viewBox=\"0 0 200 30\" style=\"fill:black;\" height=\"30\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(94,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-4.3112\" y1=\"7.5\" x2=\"7.467\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"-38.97\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-4.3214\" x2=\"38.97\" x1=\"18.4954\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-7.5\" x2=\"-64.953\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"64.953\" x1=\"38.97\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"-90.933\" x1=\"-64.953\" style=\"fill:none;\"/><line y2=\"4.2586\" y1=\"-7.5\" x2=\"85.3189\" x1=\"64.953\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 7.25 L-12.99 7.5 L-13.423 7.25\"/></g><g transform=\"translate(94,15)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M16.9275 -7.5703 Q16.9275 -5.5078 15.8884 -4.3281 Q14.8494 -3.1484 13.0056 -3.1484 Q11.115 -3.1484 10.0837 -4.3125 Q9.0525 -5.4766 9.0525 -7.5859 Q9.0525 -9.6797 10.0837 -10.8281 Q11.115 -11.9766 13.0056 -11.9766 Q14.865 -11.9766 15.8962 -10.8047 Q16.9275 -9.6328 16.9275 -7.5703 ZM10.0994 -7.5703 Q10.0994 -5.8359 10.8416 -4.9297 Q11.5837 -4.0234 13.0056 -4.0234 Q14.4275 -4.0234 15.1541 -4.9219 Q15.8806 -5.8203 15.8806 -7.5703 Q15.8806 -9.3047 15.1541 -10.1953 Q14.4275 -11.0859 13.0056 -11.0859 Q11.5837 -11.0859 10.8416 -10.1875 Q10.0994 -9.2891 10.0994 -7.5703 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-38.537 -7.25 L-38.97 -7.5 L-39.403 -7.25\"/><path style=\"fill:none; stroke:black;\" d=\"M38.537 7.25 L38.97 7.5 L39.403 7.25\"/><path style=\"fill:none; stroke:black;\" d=\"M-64.52 7.25 L-64.953 7.5 L-65.386 7.25\"/><path style=\"fill:none; stroke:black;\" d=\"M64.52 -7.25 L64.953 -7.5 L65.386 -7.25\"/><path style=\"stroke:none;\" d=\"M94.8705 7.4297 Q94.8705 9.4922 93.8314 10.6719 Q92.7924 11.8516 90.9486 11.8516 Q89.058 11.8516 88.0267 10.6875 Q86.9955 9.5234 86.9955 7.4141 Q86.9955 5.3203 88.0267 4.1719 Q89.058 3.0234 90.9486 3.0234 Q92.808 3.0234 93.8392 4.1953 Q94.8705 5.3672 94.8705 7.4297 ZM88.0424 7.4297 Q88.0424 9.1641 88.7846 10.0703 Q89.5267 10.9766 90.9486 10.9766 Q92.3705 10.9766 93.0971 10.0781 Q93.8236 9.1797 93.8236 7.4297 Q93.8236 5.6953 93.0971 4.8047 Q92.3705 3.9141 90.9486 3.9141 Q89.5267 3.9141 88.7846 4.8125 Q88.0424 5.7109 88.0424 7.4297 Z\"/><path style=\"stroke:none;\" d=\"M102.3861 11.7266 L101.3861 11.7266 L101.3861 7.6953 L96.8705 7.6953 L96.8705 11.7266 L95.8705 11.7266 L95.8705 3.1641 L96.8705 3.1641 L96.8705 6.8047 L101.3861 6.8047 L101.3861 3.1641 L102.3861 3.1641 L102.3861 11.7266 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H14O2/c1-2-3-5-8-6-4-7/h7H,2-6H2,1H3",
+    "inchiKey": "InChIKey=POAOYUHQDCAZBD-UHFFFAOYSA-N",
+    "smile": "C(OCCO)CCC",
+    "canonicalSmile": "OCCOCCCC",
+    "molecularFormula": "C<sub>6</sub>H<sub>14</sub>O<sub>2</sub>",
+    "molecularMass": "118.17",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "168.4 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-74.8 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.9012 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethanol, 2-butoxy-",
+        "2-Butoxyethanol",
+        "2-Butoxy-1-ethanol",
+        "Butyl Cellosolve",
+        "<em>O</em>-Butyl ethylene glycol",
+        "Butyl glycol",
+        "Dowanol EB",
+        "Ethylene glycol monobutyl ether",
+        "Gafcol EB",
+        "Glycol butyl ether",
+        "Glycol monobutyl ether",
+        "Monobutyl glycol ether",
+        "3-Oxa-1-heptanol",
+        "Poly-Solv EB",
+        "Butyl Oxitol",
+        "Ethylene glycol butyl ether",
+        "Ethylene glycol <em>n</em>-butyl ether",
+        "\u03b2-Butoxyethanol",
+        "Butyl Cellu-Sol",
+        "Ethylene glycol mono-<em>n</em>-butyl ether",
+        "Chimec NR",
+        "Ektasolve EB",
+        "Butyl monoether glycol",
+        "Minex BDH",
+        "<em>n</em>-Butyl cellosolve",
+        "C<sub>4</sub>E<sub>1</sub>",
+        "2-<em>n</em>-Butoxyethanol",
+        "EGBE",
+        "Glycol EB",
+        "Butyl Glysolv",
+        "Buchiseru",
+        "NSC 60759",
+        "Eastman EB",
+        "Bikanol B 1",
+        "K Foam Lo",
+        "DB solvent",
+        "Butyl icinol",
+        "Mearcell 3532",
+        "SG",
+        "Simple Green",
+        "Dabco PM 300",
+        "BCS",
+        "Monoethyleneglycol butyl ether",
+        "R 1171",
+        "A 13919"
+    ],
+    "replacedRns": [
+        "161279-90-9",
+        "107461-82-5"
+    ],
+    "hasMolfile": true
+}

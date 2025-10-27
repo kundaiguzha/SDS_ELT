@@ -1,0 +1,50 @@
+{
+    "uri": "substance/pt/98828",
+    "rn": "98-82-8",
+    "name": "Cumene",
+    "images": [
+        "<svg width=\"112\" viewBox=\"0 0 112 59\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"59\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"112\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"59\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"112\" viewBox=\"0 0 112 59\" style=\"fill:black;\" height=\"59\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(56,29)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-25.98\" y1=\"0\" x2=\"-52.5\" x1=\"-37.5\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"-52.5\" x1=\"-37.5\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"-7.5\" x1=\"-37.5\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"7.5\" x1=\"-7.5\" style=\"fill:none;\"/><line y2=\"22.48\" y1=\"-0.0001\" x2=\"9.5207\" x1=\"-3.4585\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"7.5\" x1=\"-7.5\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"37.5\" x1=\"7.5\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"37.5\" x1=\"7.5\" style=\"fill:none;\"/><line y2=\"-22.48\" y1=\"-22.48\" x2=\"35.4793\" x1=\"9.5207\" style=\"fill:none;\"/><line y2=\"0\" y1=\"25.98\" x2=\"52.5\" x1=\"37.5\" style=\"fill:none;\"/><line y2=\"-0.0001\" y1=\"22.48\" x2=\"48.4585\" x1=\"35.4793\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"52.5\" x1=\"37.5\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-7.25 0.433 L-7.5 0 L-8 -0\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M7.25 25.547 L7.5 25.98 L8 25.98\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M7.25 -25.547 L7.5 -25.98 L8 -25.98\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M37 25.98 L37.5 25.98 L37.75 25.547\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M37 -25.98 L37.5 -25.98 L37.75 -25.547\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M52.25 0.433 L52.5 0 L52.25 -0.433\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C9H12/c1-8(2)9-6-4-3-5-7-9/h3-8H,1-2H3",
+    "inchiKey": "InChIKey=RWGFKTVRMDUZSP-UHFFFAOYSA-N",
+    "smile": "C(C)(C)C1=CC=CC=C1",
+    "canonicalSmile": "C=1C=CC(=CC1)C(C)C",
+    "molecularFormula": "C<sub>9</sub>H<sub>12</sub>",
+    "molecularMass": "120.19",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "152.4 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-96.0 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.862 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Benzene, (1-methylethyl)-",
+        "Cumene",
+        "(1-Methylethyl)benzene",
+        "Cumol",
+        "Isopropylbenzene",
+        "2-Phenylpropane",
+        "NSC 8776",
+        "<em>i</em>-Propylbenzene"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

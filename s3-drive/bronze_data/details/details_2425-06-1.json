@@ -1,0 +1,65 @@
+{
+    "uri": "substance/pt/2425061",
+    "rn": "2425-06-1",
+    "name": "Captafol",
+    "images": [
+        "<svg width=\"207\" viewBox=\"0 0 207 118\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"118\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"207\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"118\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"207\" viewBox=\"0 0 207 118\" style=\"fill:black;\" height=\"118\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(102,57)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-21.7587\" y1=\"-38.4742\" x2=\"-10.9719\" x1=\"7.5923\" style=\"fill:none;\"/><line y2=\"-19.1577\" y1=\"-35.8732\" x2=\"-8.6299\" x1=\"9.9342\" style=\"fill:none;\"/><line y2=\"19.8501\" y1=\"44.004\" x2=\"-31.1529\" x1=\"-36.2869\" style=\"fill:none;\"/><line y2=\"19.1223\" y1=\"43.2763\" x2=\"-34.5764\" x1=\"-39.7104\" style=\"fill:none;\"/><line y2=\"8.526\" y1=\"21.1479\" x2=\"46.239\" x1=\"24.3779\" style=\"fill:none;\"/><line y2=\"11.4611\" y1=\"21.015\" x2=\"-0.6374\" x1=\"15.9099\" style=\"fill:none;\"/><line y2=\"23.526\" y1=\"8.526\" x2=\"72.222\" x1=\"46.239\" style=\"fill:none;\"/><line y2=\"-11.221\" y1=\"8.526\" x2=\"34.8377\" x1=\"46.239\" style=\"fill:none;\"/><line y2=\"-11.3492\" y1=\"8.526\" x2=\"57.7143\" x1=\"46.239\" style=\"fill:none;\"/><line y2=\"11.9746\" y1=\"23.526\" x2=\"92.2291\" x1=\"72.222\" style=\"fill:none;\"/><line y2=\"47.1398\" y1=\"23.526\" x2=\"72.222\" x1=\"72.222\" style=\"fill:none;\"/><line y2=\"-1.566\" y1=\"-27.546\" x2=\"-53.202\" x1=\"-38.202\" style=\"fill:none;\"/><line y2=\"-21.309\" y1=\"-27.546\" x2=\"-8.856\" x1=\"-38.202\" style=\"fill:none;\"/><line y2=\"-53.526\" y1=\"-27.546\" x2=\"-53.202\" x1=\"-38.202\" style=\"fill:none;\"/><line y2=\"20.73\" y1=\"-1.566\" x2=\"-33.129\" x1=\"-53.202\" style=\"fill:none;\"/><line y2=\"-1.566\" y1=\"-1.566\" x2=\"-83.202\" x1=\"-53.202\" style=\"fill:none;\"/><line y2=\"2.1307\" y1=\"-21.309\" x2=\"-6.393\" x1=\"-8.856\" style=\"fill:none;\"/><line y2=\"-53.526\" y1=\"-53.526\" x2=\"-83.202\" x1=\"-53.202\" style=\"fill:none;\"/><line y2=\"10.8319\" y1=\"20.73\" x2=\"-10.8996\" x1=\"-33.129\" style=\"fill:none;\"/><line y2=\"-27.546\" y1=\"-1.566\" x2=\"-98.202\" x1=\"-83.202\" style=\"fill:none;\"/><line y2=\"-27.546\" y1=\"-53.526\" x2=\"-98.202\" x1=\"-83.202\" style=\"fill:none;\"/><line y2=\"-27.5459\" y1=\"-50.026\" x2=\"-94.1606\" x1=\"-81.1813\" style=\"fill:none;\"/></g><g transform=\"translate(102,57)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M17.3745 -41.4523 Q17.3745 -39.3898 16.3354 -38.2101 Q15.2964 -37.0304 13.4526 -37.0304 Q11.562 -37.0304 10.5308 -38.1945 Q9.4995 -39.3586 9.4995 -41.4679 Q9.4995 -43.5617 10.5308 -44.7101 Q11.562 -45.8586 13.4526 -45.8586 Q15.312 -45.8586 16.3433 -44.6867 Q17.3745 -43.5148 17.3745 -41.4523 ZM10.5464 -41.4523 Q10.5464 -39.7179 11.2886 -38.8117 Q12.0308 -37.9054 13.4526 -37.9054 Q14.8745 -37.9054 15.6011 -38.8039 Q16.3276 -39.7023 16.3276 -41.4523 Q16.3276 -43.1867 15.6011 -44.0773 Q14.8745 -44.9679 13.4526 -44.9679 Q12.0308 -44.9679 11.2886 -44.0695 Q10.5464 -43.1711 10.5464 -41.4523 Z\"/><path style=\"stroke:none;\" d=\"M-35.4285 50.0027 Q-35.4285 52.0652 -36.4676 53.2449 Q-37.5066 54.4246 -39.3504 54.4246 Q-41.241 54.4246 -42.2722 53.2605 Q-43.3035 52.0964 -43.3035 49.9871 Q-43.3035 47.8933 -42.2722 46.7449 Q-41.241 45.5964 -39.3504 45.5964 Q-37.491 45.5964 -36.4597 46.7683 Q-35.4285 47.9402 -35.4285 50.0027 ZM-42.2566 50.0027 Q-42.2566 51.7371 -41.5144 52.6433 Q-40.7722 53.5496 -39.3504 53.5496 Q-37.9285 53.5496 -37.2019 52.6511 Q-36.4754 51.7527 -36.4754 50.0027 Q-36.4754 48.2683 -37.2019 47.3777 Q-37.9285 46.4871 -39.3504 46.4871 Q-40.7722 46.4871 -41.5144 47.3855 Q-42.2566 48.2839 -42.2566 50.0027 Z\"/><path style=\"fill:rgb(148,108,0); stroke:none;\" d=\"M22.9543 25.4635 Q22.9543 26.5885 22.134 27.2291 Q21.3137 27.8698 19.9074 27.8698 Q18.3762 27.8698 17.5637 27.4635 L17.5637 26.5104 Q18.0949 26.7291 18.7121 26.8619 Q19.3293 26.9948 19.9387 26.9948 Q20.9387 26.9948 21.4387 26.6119 Q21.9387 26.2291 21.9387 25.5573 Q21.9387 25.1198 21.759 24.8307 Q21.5793 24.5416 21.1653 24.2994 Q20.7512 24.0573 19.8918 23.7604 Q18.7043 23.3385 18.1887 22.7526 Q17.6731 22.1666 17.6731 21.2135 Q17.6731 20.2291 18.4153 19.6432 Q19.1574 19.0573 20.3918 19.0573 Q21.6574 19.0573 22.7356 19.526 L22.4231 20.3854 Q21.3606 19.9479 20.3606 19.9479 Q19.5637 19.9479 19.1184 20.2838 Q18.6731 20.6198 18.6731 21.2291 Q18.6731 21.6666 18.8371 21.9557 Q19.0012 22.2448 19.3918 22.4791 Q19.7824 22.7135 20.5949 23.0104 Q21.9387 23.4791 22.4465 24.0338 Q22.9543 24.5885 22.9543 25.4635 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M30.9304 -20.8134 Q29.5242 -20.8134 28.7038 -19.8759 Q27.8835 -18.9384 27.8835 -17.2977 Q27.8835 -15.6259 28.6726 -14.704 Q29.4617 -13.7821 30.9148 -13.7821 Q31.821 -13.7821 32.9617 -14.1102 L32.9617 -13.2352 Q32.071 -12.8915 30.7742 -12.8915 Q28.8835 -12.8915 27.8523 -14.0477 Q26.821 -15.204 26.821 -17.3134 Q26.821 -18.6415 27.3132 -19.6337 Q27.8054 -20.6259 28.7429 -21.1649 Q29.6804 -21.704 30.946 -21.704 Q32.2898 -21.704 33.3054 -21.2196 L32.8835 -20.3602 Q31.8992 -20.8134 30.9304 -20.8134 ZM35.657 -13.0165 L34.6882 -13.0165 L34.6882 -22.1415 L35.657 -22.1415 L35.657 -13.0165 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M60.9304 -20.8134 Q59.5242 -20.8134 58.7038 -19.8759 Q57.8835 -18.9384 57.8835 -17.2977 Q57.8835 -15.6259 58.6726 -14.704 Q59.4617 -13.7821 60.9148 -13.7821 Q61.821 -13.7821 62.9617 -14.1102 L62.9617 -13.2352 Q62.071 -12.8915 60.7742 -12.8915 Q58.8835 -12.8915 57.8523 -14.0477 Q56.821 -15.204 56.821 -17.3134 Q56.821 -18.6415 57.3132 -19.6337 Q57.8054 -20.6259 58.7429 -21.1649 Q59.6804 -21.704 60.946 -21.704 Q62.2898 -21.704 63.3054 -21.2196 L62.8835 -20.3602 Q61.8992 -20.8134 60.9304 -20.8134 ZM65.657 -13.0165 L64.6882 -13.0165 L64.6882 -22.1415 L65.657 -22.1415 L65.657 -13.0165 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M97.8934 5.1666 Q96.4872 5.1666 95.6668 6.1041 Q94.8465 7.0416 94.8465 8.6823 Q94.8465 10.3541 95.6356 11.276 Q96.4247 12.1979 97.8778 12.1979 Q98.784 12.1979 99.9247 11.8698 L99.9247 12.7448 Q99.034 13.0885 97.7372 13.0885 Q95.8465 13.0885 94.8153 11.9323 Q93.784 10.776 93.784 8.6666 Q93.784 7.3385 94.2762 6.3463 Q94.7684 5.3541 95.7059 4.8151 Q96.6434 4.276 97.909 4.276 Q99.2528 4.276 100.2684 4.7604 L99.8465 5.6198 Q98.8622 5.1666 97.8934 5.1666 ZM102.62 12.9635 L101.6512 12.9635 L101.6512 3.8385 L102.62 3.8385 L102.62 12.9635 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M71.9134 50.1666 Q70.5072 50.1666 69.6868 51.1041 Q68.8665 52.0416 68.8665 53.6822 Q68.8665 55.3541 69.6556 56.276 Q70.4447 57.1979 71.8978 57.1979 Q72.804 57.1979 73.9447 56.8697 L73.9447 57.7447 Q73.054 58.0885 71.7572 58.0885 Q69.8665 58.0885 68.8353 56.9322 Q67.804 55.776 67.804 53.6666 Q67.804 52.3385 68.2962 51.3463 Q68.7884 50.3541 69.7259 49.8151 Q70.6634 49.276 71.929 49.276 Q73.2728 49.276 74.2884 49.7604 L73.8665 50.6197 Q72.8822 50.1666 71.9134 50.1666 ZM76.64 57.9635 L75.6712 57.9635 L75.6712 48.8385 L76.64 48.8385 L76.64 57.9635 Z\"/></g><g transform=\"translate(102,57)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-9.3451 -21.4129 L-8.856 -21.309 L-8.8037 -20.8117\"/><path style=\"fill:none;\" d=\"M-52.952 -53.093 L-53.202 -53.526 L-53.702 -53.526\"/><path style=\"fill:none;\" d=\"M-33.4635 20.3584 L-33.129 20.73 L-32.6722 20.5266\"/><path style=\"fill:none;\" d=\"M-82.702 -1.566 L-83.202 -1.566 L-83.452 -1.999\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M-2.3694 12.6823 L-3.5101 12.6823 L-8.1976 5.4948 L-8.2444 5.4948 Q-8.1507 6.7604 -8.1507 7.8073 L-8.1507 12.6823 L-9.0726 12.6823 L-9.0726 4.1198 L-7.9476 4.1198 L-3.2757 11.276 L-3.2288 11.276 Q-3.2288 11.1198 -3.2757 10.2604 Q-3.3226 9.401 -3.3069 9.026 L-3.3069 4.1198 L-2.3694 4.1198 L-2.3694 12.6823 Z\"/><path style=\"fill:none;\" d=\"M-82.702 -53.526 L-83.202 -53.526 L-83.452 -53.093\"/><path style=\"fill:none;\" d=\"M-97.952 -27.113 L-98.202 -27.546 L-97.952 -27.979\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C10H9Cl4NO2S/c11-9(12)10(13,14)18-15-7(16)5-3-1-2-4-6(5)8(15)17/h1-2,5-6,9H,3-4H2",
+    "inchiKey": "InChIKey=JHRWWRDRBPCWTF-UHFFFAOYSA-N",
+    "smile": "O=C1C2C(C(=O)N1SC(C(Cl)Cl)(Cl)Cl)CC=CC2",
+    "canonicalSmile": "O=C1N(SC(Cl)(Cl)C(Cl)Cl)C(=O)C2CC=CCC12",
+    "molecularFormula": "C<sub>10</sub>H<sub>9</sub>Cl<sub>4</sub>NO<sub>2</sub>S",
+    "molecularMass": "349.06",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "160-161 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "1<em>H</em>-Isoindole-1,3(2<em>H</em>)-dione, 3a,4,7,7a-tetrahydro-2-[(1,1,2,2-tetrachloroethyl)thio]-",
+        "4-Cyclohexene-1,2-dicarboximide, <em>N</em>-[(1,1,2,2-tetrachloroethyl)thio]-",
+        "3a,4,7,7a-Tetrahydro-2-[(1,1,2,2-tetrachloroethyl)thio]-1<em>H</em>-isoindole-1,3(2<em>H</em>)-dione",
+        "Ortho 5865",
+        "<em>N</em>-1,1,2,2-Tetrachloroethylmercapto-4-cyclohexene-1,2-dicarboximide",
+        "<em>N</em>-(1,1,2,2-Tetrachloroethylthio)-4-cyclohexene-1,2-dicarboximide",
+        "Captafol",
+        "CS 5623",
+        "Tetrachloroethylthiotetrahydrophthalimide",
+        "<em>N</em>-(1,1,2,2-Tetrachloroethylthio)-4-cyclohexene-1,2-dicarboxyimide",
+        "<em>N</em>-(Tetrachloroethylthio)tetrahydrophthalimide",
+        "Folcid",
+        "Difolatan",
+        "Difolatan 4F1",
+        "Haipen 50",
+        "Alfloc 7020",
+        "Nalco 7046",
+        "Proxel EF",
+        "Alfloc 7046",
+        "<em>N</em>-(1,1,2,2-Tetrachloroethylthio)-\u0394<sup>4</sup>-tetrahydrophthalimide",
+        "Terrazol",
+        "Difolatan 4F",
+        "Arborseal",
+        "Difolatan BOW",
+        "Foltaf",
+        "Santar SM",
+        "Merpafol",
+        "Difolatan 80W",
+        "Sanspor"
+    ],
+    "replacedRns": [
+        "30017-05-1",
+        "61913-12-0",
+        "1135442-79-3"
+    ],
+    "hasMolfile": true
+}

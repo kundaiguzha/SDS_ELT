@@ -1,0 +1,39 @@
+{
+    "uri": "substance/pt/53469219",
+    "rn": "53469-21-9",
+    "name": "Aroclor 1242",
+    "images": [],
+    "inchi": "",
+    "inchiKey": "",
+    "smile": "",
+    "canonicalSmile": "",
+    "molecularFormula": "Unspecified",
+    "molecularMass": "",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "325-366 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.381-1.392 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "PCB 1242",
+        "Aroclor 1242"
+    ],
+    "replacedRns": [
+        "11104-29-3"
+    ],
+    "hasMolfile": false
+}

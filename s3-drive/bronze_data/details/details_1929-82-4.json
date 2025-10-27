@@ -1,0 +1,53 @@
+{
+    "uri": "substance/pt/1929824",
+    "rn": "1929-82-4",
+    "name": "Nitrapyrin",
+    "images": [
+        "<svg width=\"145\" viewBox=\"0 0 145 97\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"97\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"145\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"97\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"145\" viewBox=\"0 0 145 97\" style=\"fill:black;\" height=\"97\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(72,51)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-36.8852\" y1=\"-17.01\" x2=\"-27.4947\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"-28.4596\" y1=\"-17.01\" x2=\"-58.8029\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"2.6188\" y1=\"-17.01\" x2=\"-50.303\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"-2.01\" y1=\"-17.01\" x2=\"-12.99\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"-2.01\" y1=\"-13.5617\" x2=\"38.97\" x1=\"58.9799\" style=\"fill:none;\"/><line y2=\"-14.0749\" y1=\"-2.01\" x2=\"7.9064\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"27.99\" y1=\"-2.01\" x2=\"-12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"25.9693\" y1=\"0.0107\" x2=\"-9.49\" x1=\"-9.49\" style=\"fill:none;\"/><line y2=\"-2.01\" y1=\"-14.0749\" x2=\"38.97\" x1=\"18.0736\" style=\"fill:none;\"/><line y2=\"0.0107\" y1=\"-11.0438\" x2=\"35.47\" x1=\"16.3236\" style=\"fill:none;\"/><line y2=\"42.99\" y1=\"27.99\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"27.99\" y1=\"-2.01\" x2=\"38.97\" x1=\"38.97\" style=\"fill:none;\"/><line y2=\"27.99\" y1=\"42.99\" x2=\"38.97\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"25.9693\" y1=\"38.9485\" x2=\"35.47\" x1=\"12.9899\" style=\"fill:none;\"/></g><g transform=\"translate(72,51)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-24.2786 -46.3494 Q-25.6848 -46.3494 -26.5052 -45.4119 Q-27.3255 -44.4744 -27.3255 -42.8337 Q-27.3255 -41.1619 -26.5364 -40.24 Q-25.7473 -39.3181 -24.2942 -39.3181 Q-23.388 -39.3181 -22.2473 -39.6462 L-22.2473 -38.7712 Q-23.138 -38.4275 -24.4348 -38.4275 Q-26.3255 -38.4275 -27.3567 -39.5837 Q-28.388 -40.74 -28.388 -42.8494 Q-28.388 -44.1775 -27.8958 -45.1697 Q-27.4036 -46.1619 -26.4661 -46.7009 Q-25.5286 -47.24 -24.263 -47.24 Q-22.9192 -47.24 -21.9036 -46.7556 L-22.3255 -45.8962 Q-23.3098 -46.3494 -24.2786 -46.3494 ZM-19.552 -38.5525 L-20.5208 -38.5525 L-20.5208 -47.6775 L-19.552 -47.6775 L-19.552 -38.5525 Z\"/><path style=\"stroke:none;\" d=\"M-65.2616 -35.3694 Q-66.6678 -35.3694 -67.4882 -34.4319 Q-68.3085 -33.4944 -68.3085 -31.8538 Q-68.3085 -30.1819 -67.5194 -29.26 Q-66.7303 -28.3381 -65.2772 -28.3381 Q-64.371 -28.3381 -63.2303 -28.6663 L-63.2303 -27.7913 Q-64.121 -27.4475 -65.4178 -27.4475 Q-67.3085 -27.4475 -68.3397 -28.6038 Q-69.371 -29.76 -69.371 -31.8694 Q-69.371 -33.1975 -68.8788 -34.1897 Q-68.3866 -35.1819 -67.4491 -35.7209 Q-66.5116 -36.26 -65.246 -36.26 Q-63.9022 -36.26 -62.8866 -35.7756 L-63.3085 -34.9163 Q-64.2928 -35.3694 -65.2616 -35.3694 ZM-60.535 -27.5725 L-61.5038 -27.5725 L-61.5038 -36.6975 L-60.535 -36.6975 L-60.535 -27.5725 Z\"/><path style=\"stroke:none;\" d=\"M-54.2786 5.6106 Q-55.6848 5.6106 -56.5052 6.5481 Q-57.3255 7.4856 -57.3255 9.1263 Q-57.3255 10.7981 -56.5364 11.72 Q-55.7473 12.6419 -54.2942 12.6419 Q-53.388 12.6419 -52.2473 12.3138 L-52.2473 13.1888 Q-53.138 13.5325 -54.4348 13.5325 Q-56.3255 13.5325 -57.3567 12.3763 Q-58.388 11.22 -58.388 9.1106 Q-58.388 7.7825 -57.8958 6.7903 Q-57.4036 5.7981 -56.4661 5.2591 Q-55.5286 4.72 -54.263 4.72 Q-52.9192 4.72 -51.9036 5.2044 L-52.3255 6.0638 Q-53.3098 5.6106 -54.2786 5.6106 ZM-49.552 13.4075 L-50.5208 13.4075 L-50.5208 4.2825 L-49.552 4.2825 L-49.552 13.4075 Z\"/><path style=\"stroke:none;\" d=\"M64.6444 -20.3694 Q63.2382 -20.3694 62.4178 -19.4319 Q61.5975 -18.4944 61.5975 -16.8537 Q61.5975 -15.1819 62.3866 -14.26 Q63.1757 -13.3381 64.6288 -13.3381 Q65.535 -13.3381 66.6757 -13.6662 L66.6757 -12.7912 Q65.785 -12.4475 64.4882 -12.4475 Q62.5975 -12.4475 61.5663 -13.6037 Q60.535 -14.76 60.535 -16.8694 Q60.535 -18.1975 61.0272 -19.1897 Q61.5194 -20.1819 62.4569 -20.7209 Q63.3944 -21.26 64.66 -21.26 Q66.0038 -21.26 67.0194 -20.7756 L66.5975 -19.9162 Q65.6132 -20.3694 64.6444 -20.3694 ZM69.371 -12.5725 L68.4022 -12.5725 L68.4022 -21.6975 L69.371 -21.6975 L69.371 -12.5725 Z\"/></g><g transform=\"translate(72,51)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-12.99 -1.51 L-12.99 -2.01 L-13.423 -2.26\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M16.3416 -12.8537 L15.2009 -12.8537 L10.5134 -20.0412 L10.4666 -20.0412 Q10.5603 -18.7756 10.5603 -17.7287 L10.5603 -12.8537 L9.6384 -12.8537 L9.6384 -21.4162 L10.7634 -21.4162 L15.4353 -14.26 L15.4822 -14.26 Q15.4822 -14.4162 15.4353 -15.2756 Q15.3884 -16.135 15.4041 -16.51 L15.4041 -21.4162 L16.3416 -21.4162 L16.3416 -12.8537 Z\"/><path style=\"fill:none;\" d=\"M-12.99 27.49 L-12.99 27.99 L-12.557 28.24\"/><path style=\"fill:none;\" d=\"M38.537 -2.26 L38.97 -2.01 L39.403 -2.26\"/><path style=\"fill:none;\" d=\"M12.557 42.74 L12.99 42.99 L13.423 42.74\"/><path style=\"fill:none;\" d=\"M38.97 27.49 L38.97 27.99 L38.537 28.24\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H3Cl4N/c7-5-3-1-2-4(11-5)6(8,9)10/h1-3H",
+    "inchiKey": "InChIKey=DCUJJWWUNKIJPH-UHFFFAOYSA-N",
+    "smile": "C(Cl)(Cl)(Cl)C=1N=C(Cl)C=CC1",
+    "canonicalSmile": "ClC=1N=C(C=CC1)C(Cl)(Cl)Cl",
+    "molecularFormula": "C<sub>6</sub>H<sub>3</sub>Cl<sub>4</sub>N",
+    "molecularMass": "230.91",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "136.0-137.5 \u00b0C @ Press: 11 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "63 \u00b0C",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "document/pt/document/11962695",
+            "sourceNumber": 1,
+            "source": "Johnston, H.; BE624800, 1963, CAplus"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "PhysProp data were obtained from Syracuse Research Corporation of Syracuse, New York (US)"
+        }
+    ],
+    "synonyms": [
+        "Pyridine, 2-chloro-6-(trichloromethyl)-",
+        "2-Chloro-6-(trichloromethyl)pyridine",
+        "N-Serve",
+        "Nitrapyrin",
+        "6-Chloro-2-(trichloromethyl)pyridine",
+        "CP",
+        "2-Trichloromethyl-6-chloropyridine",
+        "N-Serve 24E",
+        "Instinct GF 3181"
+    ],
+    "replacedRns": [
+        "1135442-91-9"
+    ],
+    "hasMolfile": true
+}

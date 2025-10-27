@@ -1,0 +1,54 @@
+{
+    "uri": "substance/pt/89725",
+    "rn": "89-72-5",
+    "name": "2-<em>sec</em>-Butylphenol",
+    "images": [
+        "<svg width=\"142\" viewBox=\"0 0 142 89\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"89\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"142\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"89\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"142\" viewBox=\"0 0 142 89\" style=\"fill:black;\" height=\"89\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(71,42)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-38.97\" y1=\"-12.99\" x2=\"37.5\" x1=\"22.5\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"-12.99\" x2=\"37.5\" x1=\"22.5\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"-12.99\" x2=\"-7.5\" x1=\"22.5\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-38.97\" x2=\"67.5\" x1=\"37.5\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"33.2424\" x2=\"-22.5\" x1=\"-10.8069\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"-12.99\" x2=\"-22.5\" x1=\"-7.5\" style=\"fill:none;\"/><line y2=\"9.49\" y1=\"-12.9901\" x2=\"-24.5207\" x1=\"-11.5415\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-12.99\" x2=\"-22.5\" x1=\"-7.5\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"12.99\" x2=\"-52.5\" x1=\"-22.5\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-38.97\" x2=\"-52.5\" x1=\"-22.5\" style=\"fill:none;\"/><line y2=\"-35.47\" y1=\"-35.47\" x2=\"-50.4793\" x1=\"-24.5207\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"12.99\" x2=\"-67.5\" x1=\"-52.5\" style=\"fill:none;\"/><line y2=\"-12.9901\" y1=\"9.49\" x2=\"-63.4585\" x1=\"-50.4793\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"-38.97\" x2=\"-67.5\" x1=\"-52.5\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M37.25 -38.537 L37.5 -38.97 L38 -38.97\"/></g><g transform=\"translate(71,42)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-3.5625 38.8997 Q-3.5625 40.9622 -4.6016 42.1419 Q-5.6406 43.3216 -7.4844 43.3216 Q-9.375 43.3216 -10.4062 42.1575 Q-11.4375 40.9934 -11.4375 38.8841 Q-11.4375 36.7903 -10.4062 35.6419 Q-9.375 34.4934 -7.4844 34.4934 Q-5.625 34.4934 -4.5938 35.6653 Q-3.5625 36.8372 -3.5625 38.8997 ZM-10.3906 38.8997 Q-10.3906 40.6341 -9.6484 41.5403 Q-8.9062 42.4466 -7.4844 42.4466 Q-6.0625 42.4466 -5.3359 41.5481 Q-4.6094 40.6497 -4.6094 38.8997 Q-4.6094 37.1653 -5.3359 36.2747 Q-6.0625 35.3841 -7.4844 35.3841 Q-8.9062 35.3841 -9.6484 36.2825 Q-10.3906 37.1809 -10.3906 38.8997 Z\"/><path style=\"stroke:none;\" d=\"M3.9531 43.1966 L2.9531 43.1966 L2.9531 39.1653 L-1.5625 39.1653 L-1.5625 43.1966 L-2.5625 43.1966 L-2.5625 34.6341 L-1.5625 34.6341 L-1.5625 38.2747 L2.9531 38.2747 L2.9531 34.6341 L3.9531 34.6341 L3.9531 43.1966 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-7.75 -12.557 L-7.5 -12.99 L-7 -12.99\"/><path style=\"fill:none; stroke:black;\" d=\"M-22.25 12.557 L-22.5 12.99 L-23 12.99\"/><path style=\"fill:none; stroke:black;\" d=\"M-22.25 -38.537 L-22.5 -38.97 L-23 -38.97\"/><path style=\"fill:none; stroke:black;\" d=\"M-52 12.99 L-52.5 12.99 L-52.75 12.557\"/><path style=\"fill:none; stroke:black;\" d=\"M-52 -38.97 L-52.5 -38.97 L-52.75 -38.537\"/><path style=\"fill:none; stroke:black;\" d=\"M-67.25 -12.557 L-67.5 -12.99 L-67.25 -13.423\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C10H14O/c1-3-8(2)9-6-4-5-7-10(9)11/h4-8,11H,3H2,1-2H3",
+    "inchiKey": "InChIKey=NGFPWHGISWUQOI-UHFFFAOYSA-N",
+    "smile": "C(CC)(C)C1=C(O)C=CC=C1",
+    "canonicalSmile": "OC=1C=CC=CC1C(C)CC",
+    "molecularFormula": "C<sub>10</sub>H<sub>14</sub>O",
+    "molecularMass": "150.22",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "224-237 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "14 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "98.04 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Phenol, 2-(1-methylpropyl)-",
+        "Phenol, <em>o</em>-<em>sec</em>-butyl-",
+        "2-(1-Methylpropyl)phenol",
+        "<em>o</em>-<em>sec</em>-Butylphenol",
+        "2-<em>sec</em>-Butylphenol",
+        "2-(2-Butyl)phenol",
+        "(\u00b1)-2-<em>sec</em>-Butylphenol",
+        "2-(Butan-2-yl)phenol",
+        "2-Butan-2-ylphenol"
+    ],
+    "replacedRns": [
+        "96346-15-5",
+        "28449-95-8"
+    ],
+    "hasMolfile": true
+}

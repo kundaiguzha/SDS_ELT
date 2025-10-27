@@ -1,0 +1,47 @@
+{
+    "uri": "substance/pt/565593",
+    "rn": "565-59-3",
+    "name": "2,3-Dimethylpentane",
+    "images": [
+        "<svg width=\"110\" viewBox=\"0 0 110 81\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"81\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"110\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"81\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"110\" viewBox=\"0 0 110 81\" style=\"fill:black;\" height=\"81\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(55,40)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"7.5\" y1=\"-7.5\" x2=\"-25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-7.5\" x2=\"25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-37.5\" y1=\"-7.5\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/><line y2=\"37.5\" y1=\"7.5\" x2=\"-25.98\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"-51.963\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"51.963\" x1=\"25.98\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M25.547 7.25 L25.98 7.5 L26.413 7.25\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C7H16/c1-5-7(4)6(2)3/h6-7H,5H2,1-4H3",
+    "inchiKey": "InChIKey=WGECXQBGLLYSFP-UHFFFAOYSA-N",
+    "smile": "C(C(C)C)(CC)C",
+    "canonicalSmile": "CCC(C)C(C)C",
+    "molecularFormula": "C<sub>7</sub>H<sub>16</sub>",
+    "molecularMass": "100.20",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "89-90 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.6913 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "document/pt/document/33330156",
+            "sourceNumber": 1,
+            "source": "Sicoli, Giuseppe; Chirality, (2008), 21(1), 183-198, CAplus"
+        },
+        {
+            "docUri": "document/pt/document/49378862",
+            "sourceNumber": 2,
+            "source": "Shi, Baoli; Journal of Molecular Liquids, (2017), 241, 486-488, CAplus"
+        }
+    ],
+    "synonyms": [
+        "Pentane, 2,3-dimethyl-",
+        "2,3-Dimethylpentane",
+        "3,4-Dimethylpentane",
+        "NSC 23696",
+        "(\u00b1)-2,3-Dimethylpentane"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

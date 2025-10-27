@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "7440-02-0",
+            "name": "Nickel",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"42\" width=\"16\" viewBox=\"0 0 16 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(8,8)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M1.7188 4.2812 L0.5781 4.2812 L-4.1094 -2.9062 L-4.1562 -2.9062 Q-4.0625 -1.6406 -4.0625 -0.5938 L-4.0625 4.2812 L-4.9844 4.2812 L-4.9844 -4.2812 L-3.8594 -4.2812 L0.8125 2.875 L0.8594 2.875 Q0.8594 2.7188 0.8125 1.8594 Q0.7656 1 0.7812 0.625 L0.7812 -4.2812 L1.7188 -4.2812 L1.7188 4.2812 ZM4.8906 4.2812 L3.9219 4.2812 L3.9219 -2.1406 L4.8906 -2.1406 L4.8906 4.2812 ZM3.8438 -3.875 Q3.8438 -4.2188 4.0078 -4.375 Q4.1719 -4.5312 4.4219 -4.5312 Q4.6562 -4.5312 4.8203 -4.3672 Q4.9844 -4.2031 4.9844 -3.875 Q4.9844 -3.5469 4.8203 -3.3906 Q4.6562 -3.2344 4.4219 -3.2344 Q4.1719 -3.2344 4.0078 -3.3906 Q3.8438 -3.5469 3.8438 -3.875 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

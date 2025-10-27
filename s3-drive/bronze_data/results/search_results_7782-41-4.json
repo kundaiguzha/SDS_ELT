@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "7782-41-4",
+            "name": "Fluorine",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"29\" width=\"41\" viewBox=\"0 0 41 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(20,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"10.6094\" x1=\"-10.8147\" style=\"fill:none;\"/></g><g transform=\"translate(20,7)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-16.3906 4.1562 L-17.3906 4.1562 L-17.3906 -4.4062 L-12.6094 -4.4062 L-12.6094 -3.5312 L-16.3906 -3.5312 L-16.3906 -0.3906 L-12.8438 -0.3906 L-12.8438 0.5 L-16.3906 0.5 L-16.3906 4.1562 Z\"/><path style=\"stroke:none;\" d=\"M13.6094 4.1562 L12.6094 4.1562 L12.6094 -4.4062 L17.3906 -4.4062 L17.3906 -3.5312 L13.6094 -3.5312 L13.6094 -0.3906 L17.1562 -0.3906 L17.1562 0.5 L13.6094 0.5 L13.6094 4.1562 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

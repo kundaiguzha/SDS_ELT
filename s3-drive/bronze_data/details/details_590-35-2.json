@@ -1,0 +1,54 @@
+{
+    "uri": "substance/pt/590352",
+    "rn": "590-35-2",
+    "name": "2,2-Dimethylpentane",
+    "images": [
+        "<svg width=\"111\" viewBox=\"0 0 111 66\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"66\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"111\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"66\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"111\" viewBox=\"0 0 111 66\" style=\"fill:black;\" height=\"66\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(55,33)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-22.5\" x1=\"7.5\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"22.5\" x1=\"7.5\" style=\"fill:none;\"/><line y2=\"30\" y1=\"0\" x2=\"-22.5\" x1=\"-22.5\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"-52.5\" x1=\"-22.5\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"0\" x2=\"-22.5\" x1=\"-22.5\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"52.5\" x1=\"22.5\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M7 -0 L7.5 0 L7.75 -0.433\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M22.25 -25.547 L22.5 -25.98 L23 -25.98\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C7H16/c1-5-6-7(2,3)4/h5-6H2,1-4H3",
+    "inchiKey": "InChIKey=CXOWYJMDMMMMJO-UHFFFAOYSA-N",
+    "smile": "C(C(C)(C)C)CC",
+    "canonicalSmile": "CCCC(C)(C)C",
+    "molecularFormula": "C<sub>7</sub>H<sub>16</sub>",
+    "molecularMass": "100.20",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "79.3 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-123.8 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "0.241 g/cm\u00b3",
+            "sourceNumber": 3
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "document/pt/document/25319266",
+            "sourceNumber": 1,
+            "source": "Mu, Lai-long; Fenzi Kexue Xuebao, (2002), 18(3), 162-168, CAplus"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "PhysProp data were obtained from Syracuse Research Corporation of Syracuse, New York (US)"
+        },
+        {
+            "docUri": "document/pt/document/48996954",
+            "sourceNumber": 3,
+            "source": "Mick, Jason R.; Journal of Chemical & Engineering Data, (2017), 62(6), 1806-1818, CAplus"
+        }
+    ],
+    "synonyms": [
+        "Pentane, 2,2-dimethyl-",
+        "2,2-Dimethylpentane"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

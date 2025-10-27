@@ -1,0 +1,188 @@
+Code,Hazard Class,Hazard Statement
+H200,Physical Hazards,Unstable explosive
+H201,Physical Hazards,Explosive; mass explosion hazard
+H202,Physical Hazards,Explosive; severe projection hazard
+H203,Physical Hazards,Explosive; fire blast or projection hazard
+H204,Physical Hazards,Fire or projection hazard
+H205,Physical Hazards,May mass explode in fire
+H220,Physical Hazards,Extremely flammable gas
+H221,Physical Hazards,Flammable gas
+H222,Physical Hazards,Extremely flammable aerosol
+H223,Physical Hazards,Flammable aerosol
+H224,Physical Hazards,Extremely flammable liquid and vapour
+H225,Physical Hazards,Highly flammable liquid and vapour
+H226,Physical Hazards,Flammable liquid and vapour
+H228,Physical Hazards,Flammable solid
+H240,Physical Hazards,Heating may cause an explosion
+H241,Physical Hazards,Heating may cause a fire or explosion
+H242,Physical Hazards,Heating may cause a fire
+H250,Physical Hazards,Catches fire spontaneously if exposed to air
+H251,Physical Hazards,Self-heating; may catch fire
+H252,Physical Hazards,Self-heating in large quantities; may catch fire
+H260,Physical Hazards,In contact with water releases flammable gases which may ignite spontaneously
+H261,Physical Hazards,In contact with water releases flammable gas
+H270,Physical Hazards,May cause or intensify fire; oxidiser
+H271,Physical Hazards,May cause fire or explosion; strong oxidiser
+H272,Physical Hazards,May intensify fire; oxidiser
+H280,Physical Hazards,Contains gas under pressure; may explode if heated
+H281,Physical Hazards,Contains refrigerated gas; may cause cryogenic burns or injury
+H290,Physical Hazards,May be corrosive to metals
+H300,Health Hazards,Fatal if swallowed
+H301,Health Hazards,Toxic if swallowed
+H302,Health Hazards,Harmful if swallowed
+H304,Health Hazards,May be fatal if swallowed and enters airways
+H310,Health Hazards,Fatal in contact with skin
+H311,Health Hazards,Toxic in contact with skin
+H312,Health Hazards,Harmful in contact with skin
+H314,Health Hazards,Causes severe skin burns and eye damage
+H315,Health Hazards,Causes skin irritation
+H317,Health Hazards,May cause an allergic skin reaction
+H318,Health Hazards,Causes serious eye damage
+H319,Health Hazards,Causes serious eye irritation
+H330,Health Hazards,Fatal if inhaled
+H331,Health Hazards,Toxic if inhaled
+H332,Health Hazards,Harmful if inhaled
+H334,Health Hazards,May cause allergy or asthma symptoms or breathing difficulties if inhaled
+H335,Health Hazards,May cause respiratory irritation
+H336,Health Hazards,May cause drowsiness or dizziness
+H340,Health Hazards,May cause genetic defects
+H341,Health Hazards,Suspected of causing genetic defects
+H350,Health Hazards,May cause cancer
+H351,Health Hazards,Suspected of causing cancer
+H360,Health Hazards,May damage fertility or the unborn child
+H361,Health Hazards,Suspected of damaging fertility or the unborn child
+H362,Health Hazards,May cause harm to breast-fed children
+H370,Health Hazards,Causes damage to organs
+H371,Health Hazards,May cause damage to organs
+H372,Health Hazards,Causes damage to organs through prolonged or repeated exposure
+H373,Health Hazards,May cause damage to organs through prolonged or repeated exposure
+H400,Environmental Hazards,Very toxic to aquatic life
+H410,Environmental Hazards,Very toxic to aquatic life with long lasting effects
+H411,Environmental Hazards,Toxic to aquatic life with long lasting effects
+H412,Environmental Hazards,Harmful to aquatic life with long lasting effects
+H413,Environmental Hazards,May cause long lasting harmful effects to aquatic life
+H420,Environmental Hazards,Harms public health and the environment by destroying ozone in the upper atmosphere
+P101,Precautionary Statements,If medical advice is needed have product container or label at hand
+P102,Precautionary Statements,Keep out of reach of children
+P103,Precautionary Statements,Read carefully and follow all instructions
+P201,Precautionary Statements,Obtain special instructions before use
+P202,Precautionary Statements,Do not handle until all safety precautions have been read and understood
+P210,Precautionary Statements,Keep away from heat hot surfaces sparks open flames and other ignition sources. No smoking
+P211,Precautionary Statements,Do not spray on an open flame or other ignition source
+P220,Precautionary Statements,Keep away from clothing and other combustible materials
+P221,Precautionary Statements,Take any precaution to avoid mixing with combustibles
+P222,Precautionary Statements,Do not allow contact with air
+P223,Precautionary Statements,Do not allow contact with water
+P230,Precautionary Statements,Keep wetted with water
+P231,Precautionary Statements,Handle and store contents under inert gas or liquid
+P232,Precautionary Statements,Protect from moisture
+P233,Precautionary Statements,Keep container tightly closed
+P234,Precautionary Statements,Keep only in original packaging
+P235,Precautionary Statements,Keep cool
+P240,Precautionary Statements,Ground and bond container and receiving equipment
+P241,Precautionary Statements,Use explosion-proof equipment
+P242,Precautionary Statements,Use non-sparking tools
+P243,Precautionary Statements,Take action to prevent static discharges
+P244,Precautionary Statements,Keep valves and fittings free from oil and grease
+P250,Precautionary Statements,Do not subject to grinding shock friction or impact
+P251,Precautionary Statements,Do not pierce or burn even after use
+P260,Precautionary Statements,Do not breathe dust fume gas mist vapours or spray
+P261,Precautionary Statements,Avoid breathing dust fume gas mist vapours or spray
+P262,Precautionary Statements,Do not get in eyes on skin or on clothing
+P263,Precautionary Statements,Avoid contact during pregnancy and while nursing
+P264,Precautionary Statements,Wash hands thoroughly after handling
+P270,Precautionary Statements,Do not eat drink or smoke when using this product
+P271,Precautionary Statements,Use only outdoors or in a well-ventilated area
+P272,Precautionary Statements,Contaminated work clothing should not be allowed out of the workplace
+P273,Precautionary Statements,Avoid release to the environment
+P280,Precautionary Statements,Wear protective gloves protective clothing eye protection face protection hearing protection
+P281,Precautionary Statements,Use personal protective equipment as required
+P282,Precautionary Statements,Wear cold insulating gloves and either face shield or eye protection
+P283,Precautionary Statements,Wear fire resistant or flame retardant clothing
+P284,Precautionary Statements,In case of inadequate ventilation wear respiratory protection
+P285,Precautionary Statements,In case of inadequate ventilation wear respiratory protection
+P231+P232,Precautionary Statements,Handle and store contents under inert gas or liquid. Protect from moisture
+P301,Precautionary Statements,IF SWALLOWED
+P302,Precautionary Statements,IF ON SKIN
+P303,Precautionary Statements,IF ON SKIN (or hair)
+P304,Precautionary Statements,IF INHALED
+P305,Precautionary Statements,IF IN EYES
+P306,Precautionary Statements,IF ON CLOTHING
+P308,Precautionary Statements,IF exposed or concerned
+P310,Precautionary Statements,Immediately call a POISON CENTER doctor or physician
+P311,Precautionary Statements,Call a POISON CENTER doctor or physician
+P312,Precautionary Statements,Call a POISON CENTER doctor or physician if you feel unwell
+P313,Precautionary Statements,Get medical advice or attention
+P314,Precautionary Statements,Get medical advice or attention if you feel unwell
+P315,Precautionary Statements,Get immediate medical advice or attention
+P320,Precautionary Statements,Specific treatment is urgent (see supplemental first aid instruction on this label)
+P321,Precautionary Statements,Specific treatment (see supplemental first aid instruction on this label)
+P330,Precautionary Statements,Rinse mouth
+P331,Precautionary Statements,Do NOT induce vomiting
+P332,Precautionary Statements,If skin irritation occurs
+P333,Precautionary Statements,If skin irritation or rash occurs
+P334,Precautionary Statements,Immerse in cool water or wrap in wet bandages
+P335,Precautionary Statements,Brush off loose particles from skin
+P336,Precautionary Statements,Thaw frosted parts with lukewarm water. Do not rub affected area
+P337,Precautionary Statements,If eye irritation persists
+P338,Precautionary Statements,Remove contact lenses if present and easy to do. Continue rinsing
+P340,Precautionary Statements,Remove person to fresh air and keep comfortable for breathing
+P342,Precautionary Statements,If experiencing respiratory symptoms
+P351,Precautionary Statements,Rinse cautiously with water for several minutes
+P352,Precautionary Statements,Wash with plenty of water
+P353,Precautionary Statements,Rinse skin with water or shower
+P360,Precautionary Statements,Rinse immediately contaminated clothing and skin with plenty of water before removing clothes
+P361,Precautionary Statements,Take off immediately all contaminated clothing
+P362,Precautionary Statements,Take off contaminated clothing
+P363,Precautionary Statements,Wash contaminated clothing before reuse
+P370,Precautionary Statements,In case of fire
+P371,Precautionary Statements,In case of major fire and large quantities
+P372,Precautionary Statements,Explosion risk
+P373,Precautionary Statements,Do NOT fight fire when fire reaches explosives
+P374,Precautionary Statements,Fight fire with normal precautions from a reasonable distance
+P375,Precautionary Statements,Fight fire remotely due to the risk of explosion
+P376,Precautionary Statements,Stop leak if safe to do so
+P377,Precautionary Statements,Leaking gas fire. Do not extinguish unless leak can be stopped safely
+P378,Precautionary Statements,Use water spray fog dry chemical CO2 or appropriate foam to extinguish
+P380,Precautionary Statements,Evacuate area
+P381,Precautionary Statements,In case of leakage eliminate all ignition sources
+P390,Precautionary Statements,Absorb spillage to prevent material damage
+P391,Precautionary Statements,Collect spillage
+P301+P310,Precautionary Statements,IF SWALLOWED: Immediately call a POISON CENTER doctor or physician
+P301+P312,Precautionary Statements,IF SWALLOWED: Call a POISON CENTER doctor or physician if you feel unwell
+P301+P330+P331,Precautionary Statements,IF SWALLOWED: Rinse mouth. Do NOT induce vomiting
+P302+P334,Precautionary Statements,IF ON SKIN: Immerse in cool water or wrap in wet bandages
+P302+P352,Precautionary Statements,IF ON SKIN: Wash with plenty of water
+P303+P361+P353,Precautionary Statements,IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water or shower
+P304+P340,Precautionary Statements,IF INHALED: Remove person to fresh air and keep comfortable for breathing
+P305+P351+P338,Precautionary Statements,IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do. Continue rinsing
+P306+P360,Precautionary Statements,IF ON CLOTHING: Rinse immediately contaminated clothing and skin with plenty of water before removing clothes
+P308+P313,Precautionary Statements,IF exposed or concerned: Get medical advice or attention
+P332+P313,Precautionary Statements,If skin irritation occurs: Get medical advice or attention
+P333+P313,Precautionary Statements,If skin irritation or rash occurs: Get medical advice or attention
+P337+P313,Precautionary Statements,If eye irritation persists: Get medical advice or attention
+P342+P311,Precautionary Statements,If experiencing respiratory symptoms: Call a POISON CENTER doctor or physician
+P370+P376,Precautionary Statements,In case of fire: Stop leak if safe to do so
+P370+P378,Precautionary Statements,In case of fire: Use water spray fog dry chemical CO2 or appropriate foam to extinguish
+P370+P380,Precautionary Statements,In case of fire: Evacuate area
+P370+P380+P375,Precautionary Statements,In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion
+P371+P380+P375,Precautionary Statements,In case of major fire and large quantities: Evacuate area. Fight fire remotely due to the risk of explosion
+P401,Precautionary Statements,Store in accordance with local regional national international regulations
+P402,Precautionary Statements,Store in a dry place
+P403,Precautionary Statements,Store in a well-ventilated place
+P404,Precautionary Statements,Store in a closed container
+P405,Precautionary Statements,Store locked up
+P406,Precautionary Statements,Store in corrosive resistant container with a resistant inner liner
+P407,Precautionary Statements,Maintain air gap between stacks or pallets
+P410,Precautionary Statements,Protect from sunlight
+P411,Precautionary Statements,Store at temperatures not exceeding degrees C or F
+P412,Precautionary Statements,Do not expose to temperatures exceeding 50 degrees C or 122 degrees F
+P413,Precautionary Statements,Store bulk masses greater than kg or lb at temperatures not exceeding degrees C or F
+P420,Precautionary Statements,Store separately
+P422,Precautionary Statements,Store contents under liquid or inert gas
+P402+P404,Precautionary Statements,Store in a dry place. Store in a closed container
+P403+P233,Precautionary Statements,Store in a well-ventilated place. Keep container tightly closed
+P403+P235,Precautionary Statements,Store in a well-ventilated place. Keep cool
+P410+P403,Precautionary Statements,Protect from sunlight. Store in a well-ventilated place
+P410+P412,Precautionary Statements,Protect from sunlight. Do not expose to temperatures exceeding 50 degrees C or 122 degrees F
+P501,Precautionary Statements,Dispose of contents and container in accordance with local regional national international regulations

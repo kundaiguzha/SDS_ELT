@@ -1,0 +1,57 @@
+{
+    "uri": "substance/pt/106445",
+    "rn": "106-44-5",
+    "name": "<em>p</em>-Cresol",
+    "images": [
+        "<svg width=\"137\" viewBox=\"0 0 137 59\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"59\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"137\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"59\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"137\" viewBox=\"0 0 137 59\" style=\"fill:black;\" height=\"59\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(63,29)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-30\" x1=\"-60\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"30\" x1=\"54.0625\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"22.48\" y1=\"-0.0001\" x2=\"-12.9793\" x1=\"-25.9585\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-22.48\" y1=\"-22.48\" x2=\"12.9793\" x1=\"-12.9793\" style=\"fill:none;\"/><line y2=\"0\" y1=\"25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-0.0001\" y1=\"22.48\" x2=\"25.9585\" x1=\"12.9793\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/></g><g transform=\"translate(63,29)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M63.9375 -0.0703 Q63.9375 1.9922 62.8984 3.1719 Q61.8594 4.3516 60.0156 4.3516 Q58.125 4.3516 57.0938 3.1875 Q56.0625 2.0234 56.0625 -0.0859 Q56.0625 -2.1797 57.0938 -3.3281 Q58.125 -4.4766 60.0156 -4.4766 Q61.875 -4.4766 62.9062 -3.3047 Q63.9375 -2.1328 63.9375 -0.0703 ZM57.1094 -0.0703 Q57.1094 1.6641 57.8516 2.5703 Q58.5938 3.4766 60.0156 3.4766 Q61.4375 3.4766 62.1641 2.5781 Q62.8906 1.6797 62.8906 -0.0703 Q62.8906 -1.8047 62.1641 -2.6953 Q61.4375 -3.5859 60.0156 -3.5859 Q58.5938 -3.5859 57.8516 -2.6875 Q57.1094 -1.7891 57.1094 -0.0703 Z\"/><path style=\"stroke:none;\" d=\"M71.4531 4.2266 L70.4531 4.2266 L70.4531 0.1953 L65.9375 0.1953 L65.9375 4.2266 L64.9375 4.2266 L64.9375 -4.3359 L65.9375 -4.3359 L65.9375 -0.6953 L70.4531 -0.6953 L70.4531 -4.3359 L71.4531 -4.3359 L71.4531 4.2266 Z\"/></g><g transform=\"translate(63,29)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-29.75 0.433 L-30 0 L-30.5 -0\"/><path style=\"fill:none;\" d=\"M-15.25 25.547 L-15 25.98 L-14.5 25.98\"/><path style=\"fill:none;\" d=\"M-15.25 -25.547 L-15 -25.98 L-14.5 -25.98\"/><path style=\"fill:none;\" d=\"M14.5 25.98 L15 25.98 L15.25 25.547\"/><path style=\"fill:none;\" d=\"M14.5 -25.98 L15 -25.98 L15.25 -25.547\"/><path style=\"fill:none;\" d=\"M29.75 0.433 L30 0 L30.5 0\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C7H8O/c1-6-2-4-7(8)5-3-6/h2-5,8H,1H3",
+    "inchiKey": "InChIKey=IWDCLRJOBJJRNH-UHFFFAOYSA-N",
+    "smile": "CC1=CC=C(O)C=C1",
+    "canonicalSmile": "OC1=CC=C(C=C1)C",
+    "molecularFormula": "C<sub>7</sub>H<sub>8</sub>O",
+    "molecularMass": "108.14",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "201.8 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "35.5 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.0185 g/cm\u00b3 @ Temp: 40 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Phenol, 4-methyl-",
+        "<em>p</em>-Cresol",
+        "4-Methylphenol",
+        "4-Cresol",
+        "<em>p</em>-Cresylic acid",
+        "<em>p</em>-Hydroxytoluene",
+        "<em>p</em>-Methylphenol",
+        "<em>p</em>-Oxytoluene",
+        "<em>p</em>-Methylhydroxybenzene",
+        "<em>p</em>-Toluol",
+        "4-Hydroxytoluene",
+        "<em>p</em>-Tolyl alcohol",
+        "1-Hydroxy-4-methylbenzene",
+        "NSC 3696",
+        "1-Methyl-4-hydroxybenzene"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

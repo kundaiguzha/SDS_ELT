@@ -1,0 +1,60 @@
+{
+    "uri": "substance/pt/75650",
+    "rn": "75-65-0",
+    "name": "<em>tert</em>-Butanol",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 70\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"70\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"70\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"17\" width=\"66\" viewBox=\"0 0 66 70\" style=\"fill:black;\" height=\"70\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(33,33)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-30\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"0\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"30\" x1=\"0\" style=\"fill:none;\"/><line y2=\"23.5234\" y1=\"0\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/></g><g transform=\"translate(33,33)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M3.9375 29.9297 Q3.9375 31.9922 2.8984 33.1719 Q1.8594 34.3516 0.0156 34.3516 Q-1.875 34.3516 -2.9062 33.1875 Q-3.9375 32.0234 -3.9375 29.9141 Q-3.9375 27.8203 -2.9062 26.6719 Q-1.875 25.5234 0.0156 25.5234 Q1.875 25.5234 2.9062 26.6953 Q3.9375 27.8672 3.9375 29.9297 ZM-2.8906 29.9297 Q-2.8906 31.6641 -2.1484 32.5703 Q-1.4062 33.4766 0.0156 33.4766 Q1.4375 33.4766 2.1641 32.5781 Q2.8906 31.6797 2.8906 29.9297 Q2.8906 28.1953 2.1641 27.3047 Q1.4375 26.4141 0.0156 26.4141 Q-1.4062 26.4141 -2.1484 27.3125 Q-2.8906 28.2109 -2.8906 29.9297 Z\"/><path style=\"stroke:none;\" d=\"M11.4531 34.2266 L10.4531 34.2266 L10.4531 30.1953 L5.9375 30.1953 L5.9375 34.2266 L4.9375 34.2266 L4.9375 25.6641 L5.9375 25.6641 L5.9375 29.3047 L10.4531 29.3047 L10.4531 25.6641 L11.4531 25.6641 L11.4531 34.2266 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C4H10O/c1-4(2,3)5/h5H,1-3H3",
+    "inchiKey": "InChIKey=DKGAVHZHDRPRBM-UHFFFAOYSA-N",
+    "smile": "C(C)(C)(C)O",
+    "canonicalSmile": "OC(C)(C)C",
+    "molecularFormula": "C<sub>4</sub>H<sub>10</sub>O",
+    "molecularMass": "74.12",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "82.41 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "25.7 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.8 g/cm\u00b3",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "2-Propanol, 2-methyl-",
+        "<em>tert</em>-Butyl alcohol",
+        "2-Methyl-2-propanol",
+        "<em>tert</em>-Butanol",
+        "1,1-Dimethylethanol",
+        "Trimethylcarbinol",
+        "Trimethylmethanol",
+        "<em>t</em>-Butanol",
+        "t-Butanol",
+        "2-Hydroxy-2-methylpropane",
+        "Tert-Bu-OH",
+        "2-Methylpropan-2-ol",
+        "t-BuOH"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

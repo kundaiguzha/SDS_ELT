@@ -1,0 +1,55 @@
+{
+    "uri": "substance/pt/542881",
+    "rn": "542-88-1",
+    "name": "Chloromethyl ether",
+    "images": [
+        "<svg width=\"119\" viewBox=\"0 0 119 26\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"26\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"119\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"26\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"119\" viewBox=\"0 0 119 26\" style=\"fill:black;\" height=\"26\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(59,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"7.5\" y1=\"-4.3112\" x2=\"-25.98\" x1=\"-5.523\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-4.3214\" x2=\"25.98\" x1=\"5.5054\" style=\"fill:none;\"/><line y2=\"-3.9496\" y1=\"7.5\" x2=\"-45.8129\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-4.0517\" y1=\"7.5\" x2=\"45.9899\" x1=\"25.98\" style=\"fill:none;\"/></g><g transform=\"translate(59,15)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M3.9375 -7.5703 Q3.9375 -5.5078 2.8984 -4.3281 Q1.8594 -3.1484 0.0156 -3.1484 Q-1.875 -3.1484 -2.9062 -4.3125 Q-3.9375 -5.4766 -3.9375 -7.5859 Q-3.9375 -9.6797 -2.9062 -10.8281 Q-1.875 -11.9766 0.0156 -11.9766 Q1.875 -11.9766 2.9062 -10.8047 Q3.9375 -9.6328 3.9375 -7.5703 ZM-2.8906 -7.5703 Q-2.8906 -5.8359 -2.1484 -4.9297 Q-1.4062 -4.0234 0.0156 -4.0234 Q1.4375 -4.0234 2.1641 -4.9219 Q2.8906 -5.8203 2.8906 -7.5703 Q2.8906 -9.3047 2.1641 -10.1953 Q1.4375 -11.0859 0.0156 -11.0859 Q-1.4062 -11.0859 -2.1484 -10.1875 Q-2.8906 -9.2891 -2.8906 -7.5703 Z\"/></g><g transform=\"translate(59,15)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-25.547 7.25 L-25.98 7.5 L-26.413 7.25\"/><path style=\"fill:none;\" d=\"M25.547 7.25 L25.98 7.5 L26.413 7.25\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M-52.2716 -10.8594 Q-53.6778 -10.8594 -54.4982 -9.9219 Q-55.3185 -8.9844 -55.3185 -7.3438 Q-55.3185 -5.6719 -54.5294 -4.75 Q-53.7403 -3.8281 -52.2872 -3.8281 Q-51.381 -3.8281 -50.2403 -4.1562 L-50.2403 -3.2812 Q-51.131 -2.9375 -52.4278 -2.9375 Q-54.3185 -2.9375 -55.3497 -4.0938 Q-56.381 -5.25 -56.381 -7.3594 Q-56.381 -8.6875 -55.8888 -9.6797 Q-55.3966 -10.6719 -54.4591 -11.2109 Q-53.5216 -11.75 -52.256 -11.75 Q-50.9122 -11.75 -49.8966 -11.2656 L-50.3185 -10.4062 Q-51.3028 -10.8594 -52.2716 -10.8594 ZM-47.545 -3.0625 L-48.5138 -3.0625 L-48.5138 -12.1875 L-47.545 -12.1875 L-47.545 -3.0625 Z\"/><path style=\"fill:rgb(0,138,0); stroke:none;\" d=\"M51.6544 -10.8594 Q50.2482 -10.8594 49.4278 -9.9219 Q48.6075 -8.9844 48.6075 -7.3438 Q48.6075 -5.6719 49.3966 -4.75 Q50.1857 -3.8281 51.6388 -3.8281 Q52.545 -3.8281 53.6857 -4.1562 L53.6857 -3.2812 Q52.795 -2.9375 51.4982 -2.9375 Q49.6075 -2.9375 48.5763 -4.0938 Q47.545 -5.25 47.545 -7.3594 Q47.545 -8.6875 48.0372 -9.6797 Q48.5294 -10.6719 49.4669 -11.2109 Q50.4044 -11.75 51.67 -11.75 Q53.0138 -11.75 54.0294 -11.2656 L53.6075 -10.4062 Q52.6232 -10.8594 51.6544 -10.8594 ZM56.381 -3.0625 L55.4122 -3.0625 L55.4122 -12.1875 L56.381 -12.1875 L56.381 -3.0625 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H4Cl2O/c3-1-5-2-4/h1-2H2",
+    "inchiKey": "InChIKey=HRQGCQVOJVTVLU-UHFFFAOYSA-N",
+    "smile": "O(CCl)CCl",
+    "canonicalSmile": "ClCOCCl",
+    "molecularFormula": "C<sub>2</sub>H<sub>4</sub>Cl<sub>2</sub>O",
+    "molecularMass": "114.96",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "106 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-41.5 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.323 g/cm\u00b3 @ Temp: 15 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Methane, 1,1\u2032-oxybis[1-chloro-",
+        "Ether, bis(chloromethyl)",
+        "Methane, oxybis[chloro-",
+        "1,1\u2032-Oxybis[1-chloromethane]",
+        "Bis(chloromethyl) ether",
+        "Chloromethyl ether",
+        "<em>sym</em>-Dichloromethyl ether",
+        "Dichlorodimethyl ether",
+        "\u03b1,\u03b1\u2032-Dichlorodimethyl ether",
+        "Monochloromethyl ether",
+        "Oxybis[chloromethane]",
+        "BCME",
+        "MeSH ID: D001725"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

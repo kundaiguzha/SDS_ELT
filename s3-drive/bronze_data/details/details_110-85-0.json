@@ -1,0 +1,67 @@
+{
+    "uri": "substance/pt/110850",
+    "rn": "110-85-0",
+    "name": "Piperazine",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 86\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"86\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"86\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"16\" width=\"67\" viewBox=\"0 0 67 86\" style=\"fill:black;\" height=\"86\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(34,43)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-20.0917\" y1=\"0\" x2=\"-18.3997\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"9.6484\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"15\" x1=\"-9.6484\" style=\"fill:none;\"/><line y2=\"0\" y1=\"19.8417\" x2=\"30\" x1=\"18.544\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-29.75 0.433 L-30 0 L-29.75 -0.433\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 25.547 L-15 25.98 L-14.5 25.98\"/></g><g transform=\"translate(34,43)\" style=\"stroke-linecap:butt; fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-11.6484 -21.8237 L-12.7891 -21.8237 L-17.4766 -29.0112 L-17.5234 -29.0112 Q-17.4297 -27.7456 -17.4297 -26.6987 L-17.4297 -21.8237 L-18.3516 -21.8237 L-18.3516 -30.3862 L-17.2266 -30.3862 L-12.5547 -23.23 L-12.5078 -23.23 Q-12.5078 -23.3862 -12.5547 -24.2456 Q-12.6016 -25.105 -12.5859 -25.48 L-12.5859 -30.3862 L-11.6484 -30.3862 L-11.6484 -21.8237 Z\"/><path style=\"stroke:none;\" d=\"M-11.7422 -31.3862 L-12.7422 -31.3862 L-12.7422 -35.4175 L-17.2578 -35.4175 L-17.2578 -31.3862 L-18.2578 -31.3862 L-18.2578 -39.9487 L-17.2578 -39.9487 L-17.2578 -36.3081 L-12.7422 -36.3081 L-12.7422 -39.9487 L-11.7422 -39.9487 L-11.7422 -31.3862 Z\"/><path style=\"stroke:none;\" d=\"M18.3516 30.1362 L17.2109 30.1362 L12.5234 22.9487 L12.4766 22.9487 Q12.5703 24.2144 12.5703 25.2612 L12.5703 30.1362 L11.6484 30.1362 L11.6484 21.5737 L12.7734 21.5737 L17.4453 28.73 L17.4922 28.73 Q17.4922 28.5737 17.4453 27.7144 Q17.3984 26.855 17.4141 26.48 L17.4141 21.5737 L18.3516 21.5737 L18.3516 30.1362 Z\"/><path style=\"stroke:none;\" d=\"M18.2578 39.6987 L17.2578 39.6987 L17.2578 35.6675 L12.7422 35.6675 L12.7422 39.6987 L11.7422 39.6987 L11.7422 31.1362 L12.7422 31.1362 L12.7422 34.7769 L17.2578 34.7769 L17.2578 31.1362 L18.2578 31.1362 L18.2578 39.6987 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M14.5 -25.98 L15 -25.98 L15.25 -25.547\"/><path style=\"fill:none; stroke:black;\" d=\"M29.75 0.433 L30 0 L29.75 -0.433\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C4H10N2/c1-2-6-4-3-5-1/h5-6H,1-4H2",
+    "inchiKey": "InChIKey=GLUUGHFHXGJENI-UHFFFAOYSA-N",
+    "smile": "C1CNCCN1",
+    "canonicalSmile": "N1CCNCC1",
+    "molecularFormula": "C<sub>4</sub>H<sub>10</sub>N<sub>2</sub>",
+    "molecularMass": "86.14",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "146 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "106 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.1 g/cm\u00b3",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Piperazine",
+        "Antiren",
+        "1,4-Diazacyclohexane",
+        "Diethylenediamine",
+        "Dispermine",
+        "Hexahydropyrazine",
+        "Lumbrical",
+        "Piperazidine",
+        "Pyrazine, hexahydro-",
+        "Pyrazine hexahydride",
+        "Pipersol",
+        "1,4-Piperazine",
+        "Wurmirazin",
+        "Worm-A-Ton",
+        "Eraverm",
+        "Uvilon",
+        "Vermex",
+        "NSC 474",
+        "Tetrahydro-1,4-diazine"
+    ],
+    "replacedRns": [
+        "8017-90-1",
+        "8027-81-4",
+        "81546-15-8",
+        "854880-15-2",
+        "861800-35-3"
+    ],
+    "hasMolfile": true
+}

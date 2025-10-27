@@ -1,0 +1,58 @@
+{
+    "uri": "substance/pt/75047",
+    "rn": "75-04-7",
+    "name": "Ethylamine",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 26\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"26\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"26\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"13\" width=\"74\" viewBox=\"0 0 74 26\" style=\"fill:black;\" height=\"26\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(29,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"7.5\" x2=\"-25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-4.5649\" y1=\"7.5\" x2=\"20.8964\" x1=\"0\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-0.433 7.25 L0 7.5 L0.433 7.25\"/></g><g transform=\"translate(29,15)\" style=\"stroke-linecap:butt; fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M29.3316 -3.3438 L28.1909 -3.3438 L23.5034 -10.5312 L23.4566 -10.5312 Q23.5503 -9.2656 23.5503 -8.2188 L23.5503 -3.3438 L22.6284 -3.3438 L22.6284 -11.9062 L23.7534 -11.9062 L28.4253 -4.75 L28.4722 -4.75 Q28.4722 -4.9062 28.4253 -5.7656 Q28.3784 -6.625 28.3941 -7 L28.3941 -11.9062 L29.3316 -11.9062 L29.3316 -3.3438 Z\"/><path style=\"stroke:none;\" d=\"M36.8472 -3.3438 L35.8472 -3.3438 L35.8472 -7.375 L31.3316 -7.375 L31.3316 -3.3438 L30.3316 -3.3438 L30.3316 -11.9062 L31.3316 -11.9062 L31.3316 -8.2656 L35.8472 -8.2656 L35.8472 -11.9062 L36.8472 -11.9062 L36.8472 -3.3438 Z\"/><path style=\"stroke:none;\" d=\"M41.5972 -1.5344 L37.8472 -1.5344 L37.8472 -2.0969 L39.3472 -3.6125 Q40.0347 -4.3 40.2534 -4.5969 Q40.4722 -4.8938 40.5816 -5.175 Q40.6909 -5.4563 40.6909 -5.7844 Q40.6909 -6.2375 40.4175 -6.5031 Q40.1441 -6.7688 39.6441 -6.7688 Q39.3003 -6.7688 38.98 -6.6516 Q38.6597 -6.5344 38.2691 -6.2375 L37.9253 -6.675 Q38.7066 -7.3313 39.6441 -7.3313 Q40.4409 -7.3313 40.9019 -6.9172 Q41.3628 -6.5031 41.3628 -5.8156 Q41.3628 -5.2688 41.0581 -4.7375 Q40.7534 -4.2063 39.9097 -3.3937 L38.6597 -2.175 L38.6597 -2.1437 L41.5972 -2.1437 L41.5972 -1.5344 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H7N/c1-2-3/h2-3H2,1H3",
+    "inchiKey": "InChIKey=QUSNBJAOOMFDIB-UHFFFAOYSA-N",
+    "smile": "C(C)N",
+    "canonicalSmile": "NCC",
+    "molecularFormula": "C<sub>2</sub>H<sub>7</sub>N",
+    "molecularMass": "45.08",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "16.6 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-81 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "0.689 g/cm\u00b3 @ Temp: 15 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethanamine",
+        "Ethylamine",
+        "Aminoethane",
+        "Monoethylamine",
+        "<em>n</em>-Ethylamine",
+        "1-Aminoethane",
+        "R 631"
+    ],
+    "replacedRns": [
+        "43031-21-6",
+        "85404-22-4",
+        "85404-16-6"
+    ],
+    "hasMolfile": true
+}

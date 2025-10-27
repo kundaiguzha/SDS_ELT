@@ -1,0 +1,56 @@
+{
+    "uri": "substance/pt/110496",
+    "rn": "110-49-6",
+    "name": "Ethylene glycol monomethyl ether acetate",
+    "images": [
+        "<svg width=\"162\" viewBox=\"0 0 162 60\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"60\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"162\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"60\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"162\" viewBox=\"0 0 162 60\" style=\"fill:black;\" height=\"60\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(81,30)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"-19.3214\" x2=\"0\" x1=\"-20.4746\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-19.3114\" x2=\"-51.963\" x1=\"-31.5032\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"-77.943\" x1=\"-51.963\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5104\" x2=\"-53.713\" x1=\"-53.713\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5103\" x2=\"-50.213\" x1=\"-50.213\" style=\"fill:none;\"/><line y2=\"-10.7412\" y1=\"-22.5\" x2=\"46.3487\" x1=\"25.98\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-10.726\" x2=\"77.943\" x1=\"57.5505\" style=\"fill:none;\"/></g><g transform=\"translate(81,30)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-22.0425 -22.5703 Q-22.0425 -20.5078 -23.0816 -19.3281 Q-24.1206 -18.1484 -25.9644 -18.1484 Q-27.855 -18.1484 -28.8862 -19.3125 Q-29.9175 -20.4766 -29.9175 -22.5859 Q-29.9175 -24.6797 -28.8862 -25.8281 Q-27.855 -26.9766 -25.9644 -26.9766 Q-24.105 -26.9766 -23.0737 -25.8047 Q-22.0425 -24.6328 -22.0425 -22.5703 ZM-28.8706 -22.5703 Q-28.8706 -20.8359 -28.1284 -19.9297 Q-27.3862 -19.0234 -25.9644 -19.0234 Q-24.5425 -19.0234 -23.8159 -19.9219 Q-23.0894 -20.8203 -23.0894 -22.5703 Q-23.0894 -24.3047 -23.8159 -25.1953 Q-24.5425 -26.0859 -25.9644 -26.0859 Q-27.3862 -26.0859 -28.1284 -25.1875 Q-28.8706 -24.2891 -28.8706 -22.5703 Z\"/></g><g transform=\"translate(81,30)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-0.433 -7.75 L0 -7.5 L0.433 -7.75\"/><path style=\"fill:none;\" d=\"M-51.53 -7.75 L-51.963 -7.5 L-52.396 -7.75\"/><path style=\"fill:none;\" d=\"M25.547 -22.25 L25.98 -22.5 L26.413 -22.25\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M-48.0255 22.4297 Q-48.0255 24.4922 -49.0646 25.6719 Q-50.1036 26.8516 -51.9474 26.8516 Q-53.838 26.8516 -54.8693 25.6875 Q-55.9005 24.5234 -55.9005 22.4141 Q-55.9005 20.3203 -54.8693 19.1719 Q-53.838 18.0234 -51.9474 18.0234 Q-50.088 18.0234 -49.0568 19.1953 Q-48.0255 20.3672 -48.0255 22.4297 ZM-54.8536 22.4297 Q-54.8536 24.1641 -54.1114 25.0703 Q-53.3693 25.9766 -51.9474 25.9766 Q-50.5255 25.9766 -49.7989 25.0781 Q-49.0724 24.1797 -49.0724 22.4297 Q-49.0724 20.6953 -49.7989 19.8047 Q-50.5255 18.9141 -51.9474 18.9141 Q-53.3693 18.9141 -54.1114 19.8125 Q-54.8536 20.7109 -54.8536 22.4297 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M55.9005 -7.5703 Q55.9005 -5.5078 54.8614 -4.3281 Q53.8224 -3.1484 51.9786 -3.1484 Q50.088 -3.1484 49.0568 -4.3125 Q48.0255 -5.4766 48.0255 -7.5859 Q48.0255 -9.6797 49.0568 -10.8281 Q50.088 -11.9766 51.9786 -11.9766 Q53.838 -11.9766 54.8693 -10.8047 Q55.9005 -9.6328 55.9005 -7.5703 ZM49.0724 -7.5703 Q49.0724 -5.8359 49.8146 -4.9297 Q50.5568 -4.0234 51.9786 -4.0234 Q53.4005 -4.0234 54.1271 -4.9219 Q54.8536 -5.8203 54.8536 -7.5703 Q54.8536 -9.3047 54.1271 -10.1953 Q53.4005 -11.0859 51.9786 -11.0859 Q50.5568 -11.0859 49.8146 -10.1875 Q49.0724 -9.2891 49.0724 -7.5703 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C5H10O3/c1-5(6)8-4-3-7-2/h3-4H2,1-2H3",
+    "inchiKey": "InChIKey=XLLIQLLCWZCATF-UHFFFAOYSA-N",
+    "smile": "O(CCOC)C(C)=O",
+    "canonicalSmile": "O=C(OCCOC)C",
+    "molecularFormula": "C<sub>5</sub>H<sub>10</sub>O<sub>3</sub>",
+    "molecularMass": "118.13",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "145 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-65.1 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.0074 g/cm\u00b3 @ Temp: 19 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethanol, 2-methoxy-, 1-acetate",
+        "Ethanol, 2-methoxy-, acetate",
+        "Glycol monomethyl ether acetate",
+        "2-Methoxyethyl acetate",
+        "Methyl Cellosolve acetate",
+        "Methyl glycol acetate",
+        "\u03b2-Methoxyethyl acetate",
+        "Ethylene glycol methyl ether acetate",
+        "2-Methoxyethanol acetate",
+        "Ethylene glycol acetate monomethyl ether",
+        "Acetyl methyl cellosolve",
+        "Ethylene glycol monomethyl ether acetate",
+        "1-Acetoxy-2-methoxyethane",
+        "MC acetate"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

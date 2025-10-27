@@ -1,0 +1,52 @@
+{
+    "uri": "substance/pt/7726956",
+    "rn": "7726-95-6",
+    "name": "Bromine",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"26\" width=\"47\" viewBox=\"0 0 47 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(24,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"7.3311\" x1=\"-8.1274\" style=\"fill:none;\"/></g><g transform=\"translate(24,7)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-20.6689 -4.4062 L-18.2471 -4.4062 Q-16.5439 -4.4062 -15.7783 -3.8984 Q-15.0127 -3.3906 -15.0127 -2.2969 Q-15.0127 -1.5312 -15.4346 -1.0312 Q-15.8564 -0.5312 -16.6846 -0.3906 L-16.6846 -0.3281 Q-14.7314 0 -14.7314 1.7188 Q-14.7314 2.8594 -15.5049 3.5078 Q-16.2783 4.1562 -17.6689 4.1562 L-20.6689 4.1562 L-20.6689 -4.4062 ZM-19.6689 -0.75 L-18.0283 -0.75 Q-16.9658 -0.75 -16.5049 -1.0781 Q-16.0439 -1.4062 -16.0439 -2.1875 Q-16.0439 -2.9062 -16.5596 -3.2266 Q-17.0752 -3.5469 -18.2002 -3.5469 L-19.6689 -3.5469 L-19.6689 -0.75 ZM-19.6689 0.0938 L-19.6689 3.3125 L-17.8721 3.3125 Q-16.8408 3.3125 -16.3174 2.9062 Q-15.7939 2.5 -15.7939 1.6406 Q-15.7939 0.8438 -16.333 0.4688 Q-16.8721 0.0938 -17.9658 0.0938 L-19.6689 0.0938 ZM-10.0967 -2.3906 Q-9.6748 -2.3906 -9.3311 -2.3125 L-9.4717 -1.4062 Q-9.8623 -1.5 -10.1748 -1.5 Q-10.9561 -1.5 -11.5107 -0.8672 Q-12.0654 -0.2344 -12.0654 0.7031 L-12.0654 4.1562 L-13.0342 4.1562 L-13.0342 -2.2656 L-12.2373 -2.2656 L-12.1123 -1.0781 L-12.0654 -1.0781 Q-11.7217 -1.7031 -11.2139 -2.0469 Q-10.7061 -2.3906 -10.0967 -2.3906 Z\"/><path style=\"stroke:none;\" d=\"M9.3311 -4.4062 L11.7529 -4.4062 Q13.4561 -4.4062 14.2217 -3.8984 Q14.9873 -3.3906 14.9873 -2.2969 Q14.9873 -1.5312 14.5654 -1.0312 Q14.1436 -0.5312 13.3154 -0.3906 L13.3154 -0.3281 Q15.2686 0 15.2686 1.7188 Q15.2686 2.8594 14.4951 3.5078 Q13.7217 4.1562 12.3311 4.1562 L9.3311 4.1562 L9.3311 -4.4062 ZM10.3311 -0.75 L11.9717 -0.75 Q13.0342 -0.75 13.4951 -1.0781 Q13.9561 -1.4062 13.9561 -2.1875 Q13.9561 -2.9062 13.4404 -3.2266 Q12.9248 -3.5469 11.7998 -3.5469 L10.3311 -3.5469 L10.3311 -0.75 ZM10.3311 0.0938 L10.3311 3.3125 L12.1279 3.3125 Q13.1592 3.3125 13.6826 2.9062 Q14.2061 2.5 14.2061 1.6406 Q14.2061 0.8438 13.667 0.4688 Q13.1279 0.0938 12.0342 0.0938 L10.3311 0.0938 ZM19.9033 -2.3906 Q20.3252 -2.3906 20.6689 -2.3125 L20.5283 -1.4062 Q20.1377 -1.5 19.8252 -1.5 Q19.0439 -1.5 18.4893 -0.8672 Q17.9346 -0.2344 17.9346 0.7031 L17.9346 4.1562 L16.9658 4.1562 L16.9658 -2.2656 L17.7627 -2.2656 L17.8877 -1.0781 L17.9346 -1.0781 Q18.2783 -1.7031 18.7861 -2.0469 Q19.2939 -2.3906 19.9033 -2.3906 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/Br2/c1-2",
+    "inchiKey": "InChIKey=GDTBXPJZTBHREO-UHFFFAOYSA-N",
+    "smile": "BrBr",
+    "canonicalSmile": "BrBr",
+    "molecularFormula": "Br<sub>2</sub>",
+    "molecularMass": "159.81",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "58.78 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-7.25 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "3.11 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Bromine",
+        "Dibromine",
+        "Diatomic bromine",
+        "Bromine element",
+        "Bromine molecule (Br<sub>2</sub>)",
+        "Bromitize Plus",
+        "ABWS 20",
+        "MeSH ID: D001966"
+    ],
+    "replacedRns": [
+        "23724-81-4"
+    ],
+    "hasMolfile": true
+}

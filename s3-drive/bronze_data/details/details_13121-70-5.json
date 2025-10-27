@@ -1,0 +1,54 @@
+{
+    "uri": "substance/pt/13121705",
+    "rn": "13121-70-5",
+    "name": "Cyhexatin",
+    "images": [
+        "<svg width=\"187\" viewBox=\"0 0 187 131\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"131\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"187\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"131\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"187\" viewBox=\"0 0 187 131\" style=\"fill:black;\" height=\"131\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(94,67)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-53.6484\" y1=\"-35.8388\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-30\" x2=\"-30\" x1=\"-8.1316\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-30\" x2=\"30\" x1=\"8.1836\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-23.6916\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-4.02\" y1=\"-30\" x2=\"-45\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-55.98\" y1=\"-30\" x2=\"-45\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-4.02\" y1=\"-4.02\" x2=\"-75\" x1=\"-45\" style=\"fill:none;\"/><line y2=\"-55.98\" y1=\"-55.98\" x2=\"-75\" x1=\"-45\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-4.02\" x2=\"-90\" x1=\"-75\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-55.98\" x2=\"-90\" x1=\"-75\" style=\"fill:none;\"/><line y2=\"-4.02\" y1=\"-30\" x2=\"45\" x1=\"30\" style=\"fill:none;\"/><line y2=\"-55.98\" y1=\"-30\" x2=\"45\" x1=\"30\" style=\"fill:none;\"/><line y2=\"-4.02\" y1=\"-4.02\" x2=\"75\" x1=\"45\" style=\"fill:none;\"/><line y2=\"-55.98\" y1=\"-55.98\" x2=\"75\" x1=\"45\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-4.02\" x2=\"90\" x1=\"75\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-55.98\" x2=\"90\" x1=\"75\" style=\"fill:none;\"/><line y2=\"15\" y1=\"0\" x2=\"-25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"15\" y1=\"0\" x2=\"25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"45\" y1=\"15\" x2=\"-25.98\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"45\" y1=\"15\" x2=\"25.98\" x1=\"25.98\" style=\"fill:none;\"/><line y2=\"60\" y1=\"45\" x2=\"0\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"60\" y1=\"45\" x2=\"0\" x1=\"25.98\" style=\"fill:none;\"/><path style=\"stroke-linecap:square; stroke:none;\" d=\"M-0.793 -28.0625 Q-0.793 -26.9375 -1.6133 -26.2969 Q-2.4336 -25.6562 -3.8398 -25.6562 Q-5.3711 -25.6562 -6.1836 -26.0625 L-6.1836 -27.0156 Q-5.6523 -26.7969 -5.0352 -26.6641 Q-4.418 -26.5312 -3.8086 -26.5312 Q-2.8086 -26.5312 -2.3086 -26.9141 Q-1.8086 -27.2969 -1.8086 -27.9688 Q-1.8086 -28.4062 -1.9883 -28.6953 Q-2.168 -28.9844 -2.582 -29.2266 Q-2.9961 -29.4688 -3.8555 -29.7656 Q-5.043 -30.1875 -5.5586 -30.7734 Q-6.0742 -31.3594 -6.0742 -32.3125 Q-6.0742 -33.2969 -5.332 -33.8828 Q-4.5898 -34.4688 -3.3555 -34.4688 Q-2.0898 -34.4688 -1.0117 -34 L-1.3242 -33.1406 Q-2.3867 -33.5781 -3.3867 -33.5781 Q-4.1836 -33.5781 -4.6289 -33.2422 Q-5.0742 -32.9062 -5.0742 -32.2969 Q-5.0742 -31.8594 -4.9102 -31.5703 Q-4.7461 -31.2812 -4.3555 -31.0469 Q-3.9648 -30.8125 -3.1523 -30.5156 Q-1.8086 -30.0469 -1.3008 -29.4922 Q-0.793 -28.9375 -0.793 -28.0625 ZM5.1992 -25.7812 L5.1992 -29.9375 Q5.1992 -30.7188 4.8477 -31.1094 Q4.4961 -31.5 3.7305 -31.5 Q2.7148 -31.5 2.2461 -30.9531 Q1.7773 -30.4062 1.7773 -29.1562 L1.7773 -25.7812 L0.8086 -25.7812 L0.8086 -32.2031 L1.6055 -32.2031 L1.7617 -31.3281 L1.8086 -31.3281 Q2.1055 -31.7969 2.6445 -32.0625 Q3.1836 -32.3281 3.8398 -32.3281 Q5.0117 -32.3281 5.5977 -31.7656 Q6.1836 -31.2031 6.1836 -29.9688 L6.1836 -25.7812 L5.1992 -25.7812 Z\"/></g><g transform=\"translate(94,67)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M3.9375 -60.0703 Q3.9375 -58.0078 2.8984 -56.8281 Q1.8594 -55.6484 0.0156 -55.6484 Q-1.875 -55.6484 -2.9062 -56.8125 Q-3.9375 -57.9766 -3.9375 -60.0859 Q-3.9375 -62.1797 -2.9062 -63.3281 Q-1.875 -64.4766 0.0156 -64.4766 Q1.875 -64.4766 2.9062 -63.3047 Q3.9375 -62.1328 3.9375 -60.0703 ZM-2.8906 -60.0703 Q-2.8906 -58.3359 -2.1484 -57.4297 Q-1.4062 -56.5234 0.0156 -56.5234 Q1.4375 -56.5234 2.1641 -57.4219 Q2.8906 -58.3203 2.8906 -60.0703 Q2.8906 -61.8047 2.1641 -62.6953 Q1.4375 -63.5859 0.0156 -63.5859 Q-1.4062 -63.5859 -2.1484 -62.6875 Q-2.8906 -61.7891 -2.8906 -60.0703 Z\"/><path style=\"stroke:none;\" d=\"M11.4531 -55.7734 L10.4531 -55.7734 L10.4531 -59.8047 L5.9375 -59.8047 L5.9375 -55.7734 L4.9375 -55.7734 L4.9375 -64.3359 L5.9375 -64.3359 L5.9375 -60.6953 L10.4531 -60.6953 L10.4531 -64.3359 L11.4531 -64.3359 L11.4531 -55.7734 Z\"/></g><g transform=\"translate(94,67)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-44.75 -4.453 L-45 -4.02 L-45.5 -4.02\"/><path style=\"fill:none;\" d=\"M-44.75 -55.547 L-45 -55.98 L-45.5 -55.98\"/><path style=\"fill:none;\" d=\"M-74.5 -4.02 L-75 -4.02 L-75.25 -4.453\"/><path style=\"fill:none;\" d=\"M-74.5 -55.98 L-75 -55.98 L-75.25 -55.547\"/><path style=\"fill:none;\" d=\"M-89.75 -29.567 L-90 -30 L-89.75 -30.433\"/><path style=\"fill:none;\" d=\"M44.75 -4.453 L45 -4.02 L45.5 -4.02\"/><path style=\"fill:none;\" d=\"M44.75 -55.547 L45 -55.98 L45.5 -55.98\"/><path style=\"fill:none;\" d=\"M74.5 -4.02 L75 -4.02 L75.25 -4.453\"/><path style=\"fill:none;\" d=\"M74.5 -55.98 L75 -55.98 L75.25 -55.547\"/><path style=\"fill:none;\" d=\"M89.75 -29.567 L90 -30 L89.75 -30.433\"/><path style=\"fill:none;\" d=\"M-25.547 14.75 L-25.98 15 L-25.98 15.5\"/><path style=\"fill:none;\" d=\"M25.547 14.75 L25.98 15 L25.98 15.5\"/><path style=\"fill:none;\" d=\"M-25.98 44.5 L-25.98 45 L-25.547 45.25\"/><path style=\"fill:none;\" d=\"M25.98 44.5 L25.98 45 L25.547 45.25\"/><path style=\"fill:none;\" d=\"M-0.433 59.75 L0 60 L0.433 59.75\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/3C6H11.H2O.Sn/c3*1-2-4-6-5-3-1;;/h3*1H,2-6H2;1H2;/q;;;;+1/p-1",
+    "inchiKey": "InChIKey=WCMMILVIRZAPLE-UHFFFAOYSA-M",
+    "smile": "[Sn](O)(C1CCCCC1)(C2CCCCC2)C3CCCCC3",
+    "canonicalSmile": "O[Sn](C1CCCCC1)(C2CCCCC2)C3CCCCC3",
+    "molecularFormula": "C<sub>18</sub>H<sub>34</sub>OSn",
+    "molecularMass": "385.17",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "196 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Stannane, tricyclohexylhydroxy-",
+        "Tin, tricyclohexylhydroxy-",
+        "Tricyclohexylhydroxystannane",
+        "Plictran",
+        "Tricyclohexyltin hydroxide",
+        "Tricyclohexylhydroxytin",
+        "Plyctran",
+        "M 3180",
+        "Cyhexatin",
+        "Hydroxytricyclohexylstannane",
+        "Dowco 213",
+        "Tricyclohexylstannanol",
+        "Tricyclohexylstannyl hydroxide",
+        "Redran 25PB",
+        "Pliktran",
+        "Acarex",
+        "Acarstin",
+        "Acarstin L",
+        "NSC 179742",
+        "Sipcatin",
+        "Pennstyl",
+        "Hokko Cyhexatin"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

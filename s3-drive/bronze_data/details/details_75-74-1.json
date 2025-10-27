@@ -1,0 +1,46 @@
+{
+    "uri": "substance/pt/75741",
+    "rn": "75-74-1",
+    "name": "Tetramethyllead",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 66\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"66\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"66\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"17\" width=\"66\" viewBox=\"0 0 66 66\" style=\"fill:black;\" height=\"66\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(33,33)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-30\" x1=\"-8.3701\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"30\" x1=\"8.3701\" style=\"fill:none;\"/><line y2=\"30\" y1=\"6.5218\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-6.6308\" x2=\"0\" x1=\"0\" style=\"fill:none;\"/><path style=\"stroke-linecap:square; stroke:none;\" d=\"M-0.9326 -1.6406 Q-0.9326 -0.3281 -1.8232 0.3672 Q-2.7139 1.0625 -4.3545 1.0625 L-5.3701 1.0625 L-5.3701 4.4375 L-6.3701 4.4375 L-6.3701 -4.125 L-4.1357 -4.125 Q-0.9326 -4.125 -0.9326 -1.6406 ZM-5.3701 0.2188 L-4.4639 0.2188 Q-3.1514 0.2188 -2.5576 -0.2109 Q-1.9639 -0.6406 -1.9639 -1.5938 Q-1.9639 -2.4375 -2.5186 -2.8516 Q-3.0732 -3.2656 -4.2607 -3.2656 L-5.3701 -3.2656 L-5.3701 0.2188 ZM3.6982 -2.0938 Q4.9639 -2.0938 5.667 -1.2266 Q6.3701 -0.3594 6.3701 1.2188 Q6.3701 2.7969 5.667 3.6797 Q4.9639 4.5625 3.6982 4.5625 Q3.0732 4.5625 2.5576 4.3281 Q2.042 4.0938 1.6826 3.6094 L1.6201 3.6094 L1.417 4.4375 L0.7139 4.4375 L0.7139 -4.6875 L1.6826 -4.6875 L1.6826 -2.4688 Q1.6826 -1.7188 1.6357 -1.125 L1.6826 -1.125 Q2.3701 -2.0938 3.6982 -2.0938 ZM3.5576 -1.2812 Q2.5732 -1.2812 2.1279 -0.7109 Q1.6826 -0.1406 1.6826 1.2188 Q1.6826 2.5781 2.1357 3.1562 Q2.5889 3.7344 3.5889 3.7344 Q4.4795 3.7344 4.917 3.0859 Q5.3545 2.4375 5.3545 1.2031 Q5.3545 -0.0469 4.917 -0.6641 Q4.4795 -1.2812 3.5576 -1.2812 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/4CH3.Pb/h4*1H3;",
+    "inchiKey": "InChIKey=XOOGZRUBTYCLHG-UHFFFAOYSA-N",
+    "smile": "[Pb](C)(C)(C)C",
+    "canonicalSmile": "C[Pb](C)(C)C",
+    "molecularFormula": "C<sub>4</sub>H<sub>12</sub>Pb",
+    "molecularMass": "267.36",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "110 \u00b0C @ Press: 10 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-27.5 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "199.5 g/cm\u00b3",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Plumbane, tetramethyl-",
+        "Lead, tetramethyl-",
+        "Tetramethylplumbane",
+        "Tetramethyllead"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

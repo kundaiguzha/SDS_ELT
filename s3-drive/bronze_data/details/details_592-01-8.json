@@ -1,0 +1,50 @@
+{
+    "uri": "substance/pt/592018",
+    "rn": "592-01-8",
+    "name": "Calcium cyanide",
+    "images": [
+        "<svg width=\"133\" viewBox=\"0 0 133 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"133\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"133\" viewBox=\"0 0 133 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(66,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-30\" x1=\"-8.2695\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"30\" x1=\"8.2695\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"-54.6484\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"-54.6484\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"-54.6484\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"54.6484\" x1=\"30\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"54.6484\" x1=\"30\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"54.6484\" x1=\"30\" style=\"fill:none;\"/><path style=\"stroke-linecap:square; stroke:none;\" d=\"M-2.1602 -3.5781 Q-3.5664 -3.5781 -4.3867 -2.6406 Q-5.207 -1.7031 -5.207 -0.0625 Q-5.207 1.6094 -4.418 2.5312 Q-3.6289 3.4531 -2.1758 3.4531 Q-1.2695 3.4531 -0.1289 3.125 L-0.1289 4 Q-1.0195 4.3438 -2.3164 4.3438 Q-4.207 4.3438 -5.2383 3.1875 Q-6.2695 2.0312 -6.2695 -0.0781 Q-6.2695 -1.4062 -5.7773 -2.3984 Q-5.2852 -3.3906 -4.3477 -3.9297 Q-3.4102 -4.4688 -2.1445 -4.4688 Q-0.8008 -4.4688 0.2148 -3.9844 L-0.207 -3.125 Q-1.1914 -3.5781 -2.1602 -3.5781 ZM5.5508 4.2188 L5.3477 3.2969 L5.3008 3.2969 Q4.832 3.9062 4.3555 4.125 Q3.8789 4.3438 3.1602 4.3438 Q2.207 4.3438 1.6602 3.8438 Q1.1133 3.3438 1.1133 2.4375 Q1.1133 0.5 4.2227 0.4062 L5.3164 0.375 L5.3164 -0.0312 Q5.3164 -0.7812 4.9961 -1.1406 Q4.6758 -1.5 3.957 -1.5 Q3.1445 -1.5 2.1445 -1.0156 L1.832 -1.7656 Q2.3164 -2.0156 2.8789 -2.1641 Q3.4414 -2.3125 4.0195 -2.3125 Q5.1602 -2.3125 5.7148 -1.8047 Q6.2695 -1.2969 6.2695 -0.1719 L6.2695 4.2188 L5.5508 4.2188 ZM3.3477 3.5312 Q4.2539 3.5312 4.7773 3.0312 Q5.3008 2.5312 5.3008 1.6406 L5.3008 1.0625 L4.3164 1.0938 Q3.1602 1.1406 2.6523 1.4609 Q2.1445 1.7812 2.1445 2.4531 Q2.1445 2.9844 2.457 3.2578 Q2.7695 3.5312 3.3477 3.5312 Z\"/></g><g transform=\"translate(66,7)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-56.6484 4.1562 L-57.7891 4.1562 L-62.4766 -3.0312 L-62.5234 -3.0312 Q-62.4297 -1.7656 -62.4297 -0.7188 L-62.4297 4.1562 L-63.3516 4.1562 L-63.3516 -4.4062 L-62.2266 -4.4062 L-57.5547 2.75 L-57.5078 2.75 Q-57.5078 2.5938 -57.5547 1.7344 Q-57.6016 0.875 -57.5859 0.5 L-57.5859 -4.4062 L-56.6484 -4.4062 L-56.6484 4.1562 Z\"/><path style=\"stroke:none;\" d=\"M63.3516 4.1562 L62.2109 4.1562 L57.5234 -3.0312 L57.4766 -3.0312 Q57.5703 -1.7656 57.5703 -0.7188 L57.5703 4.1562 L56.6484 4.1562 L56.6484 -4.4062 L57.7734 -4.4062 L62.4453 2.75 L62.4922 2.75 Q62.4922 2.5938 62.4453 1.7344 Q62.3984 0.875 62.4141 0.5 L62.4141 -4.4062 L63.3516 -4.4062 L63.3516 4.1562 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/2CN.Ca/c2*1-2;",
+    "inchiKey": "InChIKey=OEYMAKISKGNYAV-UHFFFAOYSA-N",
+    "smile": "[Ca](C#N)C#N",
+    "canonicalSmile": "N#C[Ca]C#N",
+    "molecularFormula": "C<sub>2</sub>CaN<sub>2</sub>",
+    "molecularMass": "92.11",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "1190 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.8 g/cm\u00b3",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "document/pt/document/15866008",
+            "sourceNumber": 1,
+            "source": "Koniger, Anton; DE837705, 1952, CAplus"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Calcium cyanide (Ca(CN)<sub>2</sub>)",
+        "Calcium cyanide",
+        "Cyanogas",
+        "Calcid",
+        "Calcyan",
+        "NSC 74784"
+    ],
+    "replacedRns": [
+        "18724-70-4"
+    ],
+    "hasMolfile": true
+}

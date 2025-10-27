@@ -1,0 +1,57 @@
+{
+    "uri": "substance/pt/107051",
+    "rn": "107-05-1",
+    "name": "Allyl chloride",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 29\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"29\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"29\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"5\" width=\"89\" viewBox=\"0 0 89 29\" style=\"fill:black;\" height=\"29\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(42,14)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"7.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"-38.97\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-10.5311\" y1=\"3.4585\" x2=\"-37.22\" x1=\"-12.9899\" style=\"fill:none;\"/><line y2=\"4.2527\" y1=\"-7.5\" x2=\"33.3457\" x1=\"12.99\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 7.25 L-12.99 7.5 L-13.423 7.25\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 -7.25 L12.99 -7.5 L13.423 -7.25\"/></g><g transform=\"translate(42,14)\" style=\"stroke-linecap:butt; fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M38.6614 4.1406 Q37.2552 4.1406 36.4348 5.0781 Q35.6145 6.0156 35.6145 7.6562 Q35.6145 9.3281 36.4036 10.25 Q37.1927 11.1719 38.6458 11.1719 Q39.552 11.1719 40.6927 10.8438 L40.6927 11.7188 Q39.802 12.0625 38.5052 12.0625 Q36.6145 12.0625 35.5833 10.9062 Q34.552 9.75 34.552 7.6406 Q34.552 6.3125 35.0442 5.3203 Q35.5364 4.3281 36.4739 3.7891 Q37.4114 3.25 38.677 3.25 Q40.0208 3.25 41.0364 3.7344 L40.6145 4.5938 Q39.6302 4.1406 38.6614 4.1406 ZM43.388 11.9375 L42.4192 11.9375 L42.4192 2.8125 L43.388 2.8125 L43.388 11.9375 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C3H5Cl/c1-2-3-4/h2H,1,3H2",
+    "inchiKey": "InChIKey=OSDWBNJEKMUWAV-UHFFFAOYSA-N",
+    "smile": "C(CCl)=C",
+    "canonicalSmile": "ClCC=C",
+    "molecularFormula": "C<sub>3</sub>H<sub>5</sub>Cl",
+    "molecularMass": "76.52",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "44-45 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-135 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "0.938 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "1-Propene, 3-chloro-",
+        "Propene, 3-chloro-",
+        "3-Chloro-1-propene",
+        "Allyl chloride",
+        "1-Chloro-2-propene",
+        "3-Chloropropylene",
+        "3-Chloropropene",
+        "2-Propenyl chloride",
+        "NSC 20939",
+        "HCO 1260ZF"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

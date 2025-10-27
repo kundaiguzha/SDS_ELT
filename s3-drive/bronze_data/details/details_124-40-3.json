@@ -1,0 +1,48 @@
+{
+    "uri": "substance/pt/124403",
+    "rn": "124-40-3",
+    "name": "Dimethylamine",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 35\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"35\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"35\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"21\" width=\"58\" viewBox=\"0 0 58 35\" style=\"fill:black;\" height=\"35\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(29,11)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"4.5649\" x2=\"-25.98\" x1=\"-5.0836\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"4.5649\" x2=\"25.98\" x1=\"5.0836\" style=\"fill:none;\"/></g><g transform=\"translate(29,11)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M3.3516 11.6562 L2.2109 11.6562 L-2.4766 4.4688 L-2.5234 4.4688 Q-2.4297 5.7344 -2.4297 6.7812 L-2.4297 11.6562 L-3.3516 11.6562 L-3.3516 3.0938 L-2.2266 3.0938 L2.4453 10.25 L2.4922 10.25 Q2.4922 10.0938 2.4453 9.2344 Q2.3984 8.375 2.4141 8 L2.4141 3.0938 L3.3516 3.0938 L3.3516 11.6562 Z\"/><path style=\"stroke:none;\" d=\"M3.2578 21.2188 L2.2578 21.2188 L2.2578 17.1875 L-2.2578 17.1875 L-2.2578 21.2188 L-3.2578 21.2188 L-3.2578 12.6562 L-2.2578 12.6562 L-2.2578 16.2969 L2.2578 16.2969 L2.2578 12.6562 L3.2578 12.6562 L3.2578 21.2188 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H7N/c1-3-2/h3H,1-2H3",
+    "inchiKey": "InChIKey=ROSDSFDQCJNGOL-UHFFFAOYSA-N",
+    "smile": "N(C)C",
+    "canonicalSmile": "N(C)C",
+    "molecularFormula": "C<sub>2</sub>H<sub>7</sub>N",
+    "molecularMass": "45.08",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "6.8 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-92.2 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.6804 g/cm\u00b3 @ Temp: 0 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Methanamine, <em>N</em>-methyl-",
+        "Dimethylamine",
+        "<em>N</em>-Methylmethanamine",
+        "<em>N</em>,<em>N</em>-Dimethylamine",
+        "NSC 8650",
+        "<em>N</em>-Methyl methanamine"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

@@ -1,0 +1,69 @@
+{
+    "uri": "substance/pt/60297",
+    "rn": "60-29-7",
+    "name": "Diethyl ether",
+    "images": [
+        "<svg width=\"110\" viewBox=\"0 0 110 26\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"26\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"110\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"26\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"110\" viewBox=\"0 0 110 26\" style=\"fill:black;\" height=\"26\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(55,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"7.5\" y1=\"-4.3112\" x2=\"-25.98\" x1=\"-5.523\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-4.3214\" x2=\"25.98\" x1=\"5.5054\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"-51.963\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"51.963\" x1=\"25.98\" style=\"fill:none;\"/></g><g transform=\"translate(55,15)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M3.9375 -7.5703 Q3.9375 -5.5078 2.8984 -4.3281 Q1.8594 -3.1484 0.0156 -3.1484 Q-1.875 -3.1484 -2.9062 -4.3125 Q-3.9375 -5.4766 -3.9375 -7.5859 Q-3.9375 -9.6797 -2.9062 -10.8281 Q-1.875 -11.9766 0.0156 -11.9766 Q1.875 -11.9766 2.9062 -10.8047 Q3.9375 -9.6328 3.9375 -7.5703 ZM-2.8906 -7.5703 Q-2.8906 -5.8359 -2.1484 -4.9297 Q-1.4062 -4.0234 0.0156 -4.0234 Q1.4375 -4.0234 2.1641 -4.9219 Q2.8906 -5.8203 2.8906 -7.5703 Q2.8906 -9.3047 2.1641 -10.1953 Q1.4375 -11.0859 0.0156 -11.0859 Q-1.4062 -11.0859 -2.1484 -10.1875 Q-2.8906 -9.2891 -2.8906 -7.5703 Z\"/></g><g transform=\"translate(55,15)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-25.547 7.25 L-25.98 7.5 L-26.413 7.25\"/><path style=\"fill:none;\" d=\"M25.547 7.25 L25.98 7.5 L26.413 7.25\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C4H10O/c1-3-5-4-2/h3-4H2,1-2H3",
+    "inchiKey": "InChIKey=RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+    "smile": "O(CC)CC",
+    "canonicalSmile": "O(CC)CC",
+    "molecularFormula": "C<sub>4</sub>H<sub>10</sub>O",
+    "molecularMass": "74.12",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "2.2 \u00b0C @ Press: 200 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-116 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "0.7134 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethane, 1,1\u2032-oxybis-",
+        "Ether",
+        "Ethyl ether",
+        "1,1\u2032-Oxybis[ethane]",
+        "Anaesthetic ether",
+        "Anesthesia ether",
+        "Anesthetic ether",
+        "Diethyl ether",
+        "Diethyl oxide",
+        "Ethoxyethane",
+        "Pronarcol",
+        "3-Oxapentane",
+        "Sulfuric ether",
+        "Ethyl oxide",
+        "NSC 100036",
+        "R 610",
+        "MeSH ID: D004986"
+    ],
+    "replacedRns": [
+        "7578-39-4",
+        "74446-43-8",
+        "927820-24-4",
+        "1480389-44-3"
+    ],
+    "hasMolfile": true
+}

@@ -1,0 +1,72 @@
+{
+    "uri": "substance/pt/110805",
+    "rn": "110-80-5",
+    "name": "Glycol monoethyl ether",
+    "images": [
+        "<svg width=\"148\" viewBox=\"0 0 148 30\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"30\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"148\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"30\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"148\" viewBox=\"0 0 148 30\" style=\"fill:black;\" height=\"30\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(79,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"4.2586\" y1=\"-7.5\" x2=\"7.3759\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-7.5\" x2=\"-38.97\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"4.274\" x2=\"38.97\" x1=\"18.5775\" style=\"fill:none;\"/><line y2=\"-4.3216\" y1=\"7.5\" x2=\"-59.4475\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-7.5\" x2=\"64.953\" x1=\"38.97\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 -7.25 L-12.99 -7.5 L-13.423 -7.25\"/></g><g transform=\"translate(79,15)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M16.9275 7.4297 Q16.9275 9.4922 15.8884 10.6719 Q14.8494 11.8516 13.0056 11.8516 Q11.115 11.8516 10.0837 10.6875 Q9.0525 9.5234 9.0525 7.4141 Q9.0525 5.3203 10.0837 4.1719 Q11.115 3.0234 13.0056 3.0234 Q14.865 3.0234 15.8962 4.1953 Q16.9275 5.3672 16.9275 7.4297 ZM10.0994 7.4297 Q10.0994 9.1641 10.8416 10.0703 Q11.5837 10.9766 13.0056 10.9766 Q14.4275 10.9766 15.1541 10.0781 Q15.8806 9.1797 15.8806 7.4297 Q15.8806 5.6953 15.1541 4.8047 Q14.4275 3.9141 13.0056 3.9141 Q11.5837 3.9141 10.8416 4.8125 Q10.0994 5.7109 10.0994 7.4297 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-38.537 7.25 L-38.97 7.5 L-39.403 7.25\"/><path style=\"fill:none; stroke:black;\" d=\"M38.537 -7.25 L38.97 -7.5 L39.403 -7.25\"/><path style=\"stroke:none;\" d=\"M-61.0155 -7.5703 Q-61.0155 -5.5078 -62.0546 -4.3281 Q-63.0936 -3.1484 -64.9374 -3.1484 Q-66.828 -3.1484 -67.8593 -4.3125 Q-68.8905 -5.4766 -68.8905 -7.5859 Q-68.8905 -9.6797 -67.8593 -10.8281 Q-66.828 -11.9766 -64.9374 -11.9766 Q-63.078 -11.9766 -62.0468 -10.8047 Q-61.0155 -9.6328 -61.0155 -7.5703 ZM-67.8436 -7.5703 Q-67.8436 -5.8359 -67.1014 -4.9297 Q-66.3593 -4.0234 -64.9374 -4.0234 Q-63.5155 -4.0234 -62.7889 -4.9219 Q-62.0624 -5.8203 -62.0624 -7.5703 Q-62.0624 -9.3047 -62.7889 -10.1953 Q-63.5155 -11.0859 -64.9374 -11.0859 Q-66.3593 -11.0859 -67.1014 -10.1875 Q-67.8436 -9.2891 -67.8436 -7.5703 Z\"/><path style=\"stroke:none;\" d=\"M-69.8905 -3.2734 L-70.8905 -3.2734 L-70.8905 -7.3047 L-75.4061 -7.3047 L-75.4061 -3.2734 L-76.4061 -3.2734 L-76.4061 -11.8359 L-75.4061 -11.8359 L-75.4061 -8.1953 L-70.8905 -8.1953 L-70.8905 -11.8359 L-69.8905 -11.8359 L-69.8905 -3.2734 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C4H10O2/c1-2-6-4-3-5/h5H,2-4H2,1H3",
+    "inchiKey": "InChIKey=ZNQVEEAIQZEUHB-UHFFFAOYSA-N",
+    "smile": "C(OCC)CO",
+    "canonicalSmile": "OCCOCC",
+    "molecularFormula": "C<sub>4</sub>H<sub>10</sub>O<sub>2</sub>",
+    "molecularMass": "90.12",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "135.6 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-70 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "0.931 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethanol, 2-ethoxy-",
+        "2-Ethoxyethanol",
+        "Emkanol",
+        "Ethylene glycol monoethyl ether",
+        "Glycol monoethyl ether",
+        "Oxitol",
+        "Poly-Solv EE",
+        "Cellosolve",
+        "Ethoxyethanol",
+        "\u03b2-Ethoxyethanol",
+        "Ethylene glycol ethyl ether",
+        "Ethyl Cellosolve",
+        "2-Ethoxyethyl alcohol",
+        "Ektasolve EE",
+        "Dowanol EE",
+        "Bikanol E 1",
+        "Solvid",
+        "Monoethylene glycol ethyl ether",
+        "Ethyl 2-hydroxyethyl ether",
+        "Shihozoru MG",
+        "NSC 8837",
+        "Seahosol MG",
+        "2-Ethoxyethan-1-ol"
+    ],
+    "replacedRns": [
+        "96231-36-6"
+    ],
+    "hasMolfile": true
+}

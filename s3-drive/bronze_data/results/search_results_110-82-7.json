@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "110-82-7",
+            "name": "Cyclohexane",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 59\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"59\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"59\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"16\" width=\"67\" viewBox=\"0 0 67 59\" style=\"fill:black;\" height=\"59\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(34,29)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"0\" y1=\"25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-29.75 0.433 L-30 0 L-29.75 -0.433\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 25.547 L-15 25.98 L-14.5 25.98\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -25.547 L-15 -25.98 L-14.5 -25.98\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 25.98 L15 25.98 L15.25 25.547\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 -25.98 L15 -25.98 L15.25 -25.547\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M29.75 0.433 L30 0 L29.75 -0.433\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "uri": "substance/pt/540590",
+    "rn": "540-59-0",
+    "name": "1,2-Dichloroethylene",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 30\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"30\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"30\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"3\" width=\"93\" viewBox=\"0 0 93 30\" style=\"fill:black;\" height=\"30\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(46,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"7.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-9.5207\" y1=\"3.4585\" x2=\"9.49\" x1=\"-12.9901\" style=\"fill:none;\"/><line y2=\"-3.9492\" y1=\"7.5\" x2=\"-32.82\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"4.2527\" y1=\"-7.5\" x2=\"33.3457\" x1=\"12.99\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 7.25 L-12.99 7.5 L-13.423 7.25\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 -7.25 L12.99 -7.5 L13.423 -7.25\"/></g><g transform=\"translate(46,15)\" style=\"stroke-linecap:butt; fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-39.2786 -10.8594 Q-40.6848 -10.8594 -41.5052 -9.9219 Q-42.3255 -8.9844 -42.3255 -7.3438 Q-42.3255 -5.6719 -41.5364 -4.75 Q-40.7473 -3.8281 -39.2942 -3.8281 Q-38.388 -3.8281 -37.2473 -4.1562 L-37.2473 -3.2812 Q-38.138 -2.9375 -39.4348 -2.9375 Q-41.3255 -2.9375 -42.3567 -4.0938 Q-43.388 -5.25 -43.388 -7.3594 Q-43.388 -8.6875 -42.8958 -9.6797 Q-42.4036 -10.6719 -41.4661 -11.2109 Q-40.5286 -11.75 -39.263 -11.75 Q-37.9192 -11.75 -36.9036 -11.2656 L-37.3255 -10.4062 Q-38.3098 -10.8594 -39.2786 -10.8594 ZM-34.552 -3.0625 L-35.5208 -3.0625 L-35.5208 -12.1875 L-34.552 -12.1875 L-34.552 -3.0625 Z\"/><path style=\"stroke:none;\" d=\"M38.6614 4.1406 Q37.2552 4.1406 36.4348 5.0781 Q35.6145 6.0156 35.6145 7.6562 Q35.6145 9.3281 36.4036 10.25 Q37.1927 11.1719 38.6458 11.1719 Q39.552 11.1719 40.6927 10.8438 L40.6927 11.7188 Q39.802 12.0625 38.5052 12.0625 Q36.6145 12.0625 35.5833 10.9062 Q34.552 9.75 34.552 7.6406 Q34.552 6.3125 35.0442 5.3203 Q35.5364 4.3281 36.4739 3.7891 Q37.4114 3.25 38.677 3.25 Q40.0208 3.25 41.0364 3.7344 L40.6145 4.5938 Q39.6302 4.1406 38.6614 4.1406 ZM43.388 11.9375 L42.4192 11.9375 L42.4192 2.8125 L43.388 2.8125 L43.388 11.9375 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H2Cl2/c3-1-2-4/h1-2H",
+    "inchiKey": "InChIKey=KFUSEUYYWQURPO-UHFFFAOYSA-N",
+    "smile": "C(=CCl)Cl",
+    "canonicalSmile": "ClC=CCl",
+    "molecularFormula": "C<sub>2</sub>H<sub>2</sub>Cl<sub>2</sub>",
+    "molecularMass": "96.94",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "~55 \u00b0C (approx)",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-50 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "~1.28 g/cm\u00b3 (approx)",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethene, 1,2-dichloro-",
+        "Ethylene, 1,2-dichloro-",
+        "1,2-Dichloroethene",
+        "1,2-Dichloroethylene",
+        "Dioform",
+        "Acetylene dichloride",
+        "<em>sym</em>-Dichloroethylene",
+        "HCFO-1130",
+        "Ethyl dichloride"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

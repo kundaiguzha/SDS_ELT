@@ -1,0 +1,62 @@
+{
+    "uri": "substance/pt/68122",
+    "rn": "68-12-2",
+    "name": "Dimethylformamide",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 52\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"52\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"52\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"6\" width=\"87\" viewBox=\"0 0 87 52\" style=\"fill:black;\" height=\"52\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(42,26)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-22.5\" y1=\"-10.4351\" x2=\"12.99\" x1=\"-7.9064\" style=\"fill:none;\"/><line y2=\"22.5\" y1=\"-1.3438\" x2=\"-12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-10.4351\" x2=\"-38.97\" x1=\"-18.0736\" style=\"fill:none;\"/><line y2=\"-10.7414\" y1=\"-22.5\" x2=\"33.3559\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-7.7103\" y1=\"-18.4585\" x2=\"31.6058\" x1=\"12.9899\" style=\"fill:none;\"/></g><g transform=\"translate(42,26)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-9.6384 -3.3438 L-10.7791 -3.3438 L-15.4666 -10.5312 L-15.5134 -10.5312 Q-15.4197 -9.2656 -15.4197 -8.2188 L-15.4197 -3.3438 L-16.3416 -3.3438 L-16.3416 -11.9062 L-15.2166 -11.9062 L-10.5447 -4.75 L-10.4978 -4.75 Q-10.4978 -4.9062 -10.5447 -5.7656 Q-10.5916 -6.625 -10.5759 -7 L-10.5759 -11.9062 L-9.6384 -11.9062 L-9.6384 -3.3438 Z\"/></g><g transform=\"translate(42,26)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M12.557 -22.25 L12.99 -22.5 L13.423 -22.25\"/><path transform=\"translate(-0.875,1.5155)\" style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M42.9075 -7.5703 Q42.9075 -5.5078 41.8684 -4.3281 Q40.8294 -3.1484 38.9856 -3.1484 Q37.095 -3.1484 36.0638 -4.3125 Q35.0325 -5.4766 35.0325 -7.5859 Q35.0325 -9.6797 36.0638 -10.8281 Q37.095 -11.9766 38.9856 -11.9766 Q40.845 -11.9766 41.8763 -10.8047 Q42.9075 -9.6328 42.9075 -7.5703 ZM36.0794 -7.5703 Q36.0794 -5.8359 36.8216 -4.9297 Q37.5638 -4.0234 38.9856 -4.0234 Q40.4075 -4.0234 41.1341 -4.9219 Q41.8606 -5.8203 41.8606 -7.5703 Q41.8606 -9.3047 41.1341 -10.1953 Q40.4075 -11.0859 38.9856 -11.0859 Q37.5638 -11.0859 36.8216 -10.1875 Q36.0794 -9.2891 36.0794 -7.5703 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C3H7NO/c1-4(2)3-5/h3H,1-2H3",
+    "inchiKey": "InChIKey=ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+    "smile": "N(C=O)(C)C",
+    "canonicalSmile": "O=CN(C)C",
+    "molecularFormula": "C<sub>3</sub>H<sub>7</sub>NO",
+    "molecularMass": "73.09",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "153 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-61 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.9445 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Formamide, <em>N</em>,<em>N</em>-dimethyl-",
+        "<em>N</em>,<em>N</em>-Dimethylformamide",
+        "Dimethylformamide",
+        "DMF",
+        "<em>N</em>-Formyldimethylamine",
+        "DMFA",
+        "DMF (amide)",
+        "<em>N</em>,<em>N</em>-Dimethylmethanamide",
+        "<em>N</em>,<em>N</em>-Dimethylformaldehyde",
+        "Virodene-P 058",
+        "NSC 5356",
+        "D 165635",
+        "MeSH ID: D004126",
+        "PHR 1553",
+        "D 0722"
+    ],
+    "replacedRns": [
+        "114057-15-7",
+        "15175-63-0",
+        "15175-77-6",
+        "33513-42-7"
+    ],
+    "hasMolfile": true
+}

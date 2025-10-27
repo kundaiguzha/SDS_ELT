@@ -1,0 +1,50 @@
+{
+    "uri": "substance/pt/106354",
+    "rn": "106-35-4",
+    "name": "3-Heptanone",
+    "images": [
+        "<svg width=\"162\" viewBox=\"0 0 162 56\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"56\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"162\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"56\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"162\" viewBox=\"0 0 162 56\" style=\"fill:black;\" height=\"56\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(81,26)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-22.5\" y1=\"-7.5\" x2=\"0\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"-51.963\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5103\" x2=\"-27.73\" x1=\"-27.73\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5104\" x2=\"-24.23\" x1=\"-24.23\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"25.98\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"-77.943\" x1=\"-51.963\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"51.963\" x1=\"25.98\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"77.943\" x1=\"51.963\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-25.547 -7.75 L-25.98 -7.5 L-26.413 -7.75\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-0.433 -22.25 L0 -22.5 L0.433 -22.25\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-51.53 -22.25 L-51.963 -22.5 L-52.396 -22.25\"/></g><g transform=\"translate(81,26)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-22.0425 22.4297 Q-22.0425 24.4922 -23.0816 25.6719 Q-24.1206 26.8516 -25.9644 26.8516 Q-27.855 26.8516 -28.8862 25.6875 Q-29.9175 24.5234 -29.9175 22.4141 Q-29.9175 20.3203 -28.8862 19.1719 Q-27.855 18.0234 -25.9644 18.0234 Q-24.105 18.0234 -23.0737 19.1953 Q-22.0425 20.3672 -22.0425 22.4297 ZM-28.8706 22.4297 Q-28.8706 24.1641 -28.1284 25.0703 Q-27.3862 25.9766 -25.9644 25.9766 Q-24.5425 25.9766 -23.8159 25.0781 Q-23.0894 24.1797 -23.0894 22.4297 Q-23.0894 20.6953 -23.8159 19.8047 Q-24.5425 18.9141 -25.9644 18.9141 Q-27.3862 18.9141 -28.1284 19.8125 Q-28.8706 20.7109 -28.8706 22.4297 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M25.547 -7.75 L25.98 -7.5 L26.413 -7.75\"/><path style=\"fill:none; stroke:black;\" d=\"M51.53 -22.25 L51.963 -22.5 L52.396 -22.25\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C7H14O/c1-3-5-6-7(8)4-2/h3-6H2,1-2H3",
+    "inchiKey": "InChIKey=NGAZZOYFWWSOGK-UHFFFAOYSA-N",
+    "smile": "C(CCCC)(CC)=O",
+    "canonicalSmile": "O=C(CC)CCCC",
+    "molecularFormula": "C<sub>7</sub>H<sub>14</sub>O",
+    "molecularMass": "114.19",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "147 \u00b0C @ Press: 765 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-39 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.8183 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "3-Heptanone",
+        "<em>n</em>-Butyl ethyl ketone",
+        "Ethyl butyl ketone",
+        "Butyl ethyl ketone",
+        "Ethyl <em>n</em>-butyl ketone",
+        "3-Oxoheptane",
+        "NSC 8448",
+        "5-Heptanone"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

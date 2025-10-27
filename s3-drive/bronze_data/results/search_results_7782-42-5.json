@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "7782-42-5",
+            "name": "Graphite",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"44\" width=\"12\" viewBox=\"0 0 12 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(6,7)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M0.8672 -3.5781 Q-0.5391 -3.5781 -1.3594 -2.6406 Q-2.1797 -1.7031 -2.1797 -0.0625 Q-2.1797 1.6094 -1.3906 2.5312 Q-0.6016 3.4531 0.8516 3.4531 Q1.7578 3.4531 2.8984 3.125 L2.8984 4 Q2.0078 4.3438 0.7109 4.3438 Q-1.1797 4.3438 -2.2109 3.1875 Q-3.2422 2.0312 -3.2422 -0.0781 Q-3.2422 -1.4062 -2.75 -2.3984 Q-2.2578 -3.3906 -1.3203 -3.9297 Q-0.3828 -4.4688 0.8828 -4.4688 Q2.2266 -4.4688 3.2422 -3.9844 L2.8203 -3.125 Q1.8359 -3.5781 0.8672 -3.5781 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

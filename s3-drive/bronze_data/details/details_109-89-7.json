@@ -1,0 +1,49 @@
+{
+    "uri": "substance/pt/109897",
+    "rn": "109-89-7",
+    "name": "Diethylamine",
+    "images": [
+        "<svg width=\"110\" viewBox=\"0 0 110 36\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"36\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"110\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"36\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"110\" viewBox=\"0 0 110 36\" style=\"fill:black;\" height=\"36\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(55,24)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"7.5\" y1=\"-4.5649\" x2=\"-25.98\" x1=\"-5.0836\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-4.5649\" x2=\"25.98\" x1=\"5.0836\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"-51.963\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"51.963\" x1=\"25.98\" style=\"fill:none;\"/></g><g transform=\"translate(55,24)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M3.3516 -3.3438 L2.2109 -3.3438 L-2.4766 -10.5312 L-2.5234 -10.5312 Q-2.4297 -9.2656 -2.4297 -8.2188 L-2.4297 -3.3438 L-3.3516 -3.3438 L-3.3516 -11.9062 L-2.2266 -11.9062 L2.4453 -4.75 L2.4922 -4.75 Q2.4922 -4.9062 2.4453 -5.7656 Q2.3984 -6.625 2.4141 -7 L2.4141 -11.9062 L3.3516 -11.9062 L3.3516 -3.3438 Z\"/><path style=\"stroke:none;\" d=\"M3.2578 -12.9062 L2.2578 -12.9062 L2.2578 -16.9375 L-2.2578 -16.9375 L-2.2578 -12.9062 L-3.2578 -12.9062 L-3.2578 -21.4688 L-2.2578 -21.4688 L-2.2578 -17.8281 L2.2578 -17.8281 L2.2578 -21.4688 L3.2578 -21.4688 L3.2578 -12.9062 Z\"/></g><g transform=\"translate(55,24)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-25.547 7.25 L-25.98 7.5 L-26.413 7.25\"/><path style=\"fill:none;\" d=\"M25.547 7.25 L25.98 7.5 L26.413 7.25\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C4H11N/c1-3-5-4-2/h5H,3-4H2,1-2H3",
+    "inchiKey": "InChIKey=HPNMFZURTQLUMO-UHFFFAOYSA-N",
+    "smile": "N(CC)CC",
+    "canonicalSmile": "N(CC)CC",
+    "molecularFormula": "C<sub>4</sub>H<sub>11</sub>N",
+    "molecularMass": "73.14",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "55.5 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-50 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.7074 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethanamine, <em>N</em>-ethyl-",
+        "Diethylamine",
+        "<em>N</em>-Ethylethanamine",
+        "<em>N</em>,<em>N</em>-Diethylamine",
+        "DEA"
+    ],
+    "replacedRns": [
+        "1637232-73-5"
+    ],
+    "hasMolfile": true
+}

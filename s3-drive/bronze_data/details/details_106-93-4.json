@@ -1,0 +1,71 @@
+{
+    "uri": "substance/pt/106934",
+    "rn": "106-93-4",
+    "name": "1,2-Dibromoethane",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 30\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"30\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"30\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"2\" width=\"95\" viewBox=\"0 0 95 30\" style=\"fill:black;\" height=\"30\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(48,15)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"7.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-4.2834\" y1=\"7.5\" x2=\"-33.3989\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"3.2269\" y1=\"-7.5\" x2=\"31.569\" x1=\"12.99\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 7.25 L-12.99 7.5 L-13.423 7.25\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 -7.25 L12.99 -7.5 L13.423 -7.25\"/></g><g transform=\"translate(48,15)\" style=\"stroke-linecap:butt; fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-44.6389 -11.9062 L-42.2171 -11.9062 Q-40.5139 -11.9062 -39.7483 -11.3984 Q-38.9827 -10.8906 -38.9827 -9.7969 Q-38.9827 -9.0312 -39.4046 -8.5312 Q-39.8264 -8.0312 -40.6546 -7.8906 L-40.6546 -7.8281 Q-38.7014 -7.5 -38.7014 -5.7812 Q-38.7014 -4.6406 -39.4749 -3.9922 Q-40.2483 -3.3438 -41.6389 -3.3438 L-44.6389 -3.3438 L-44.6389 -11.9062 ZM-43.6389 -8.25 L-41.9983 -8.25 Q-40.9358 -8.25 -40.4749 -8.5781 Q-40.0139 -8.9062 -40.0139 -9.6875 Q-40.0139 -10.4062 -40.5296 -10.7266 Q-41.0452 -11.0469 -42.1702 -11.0469 L-43.6389 -11.0469 L-43.6389 -8.25 ZM-43.6389 -7.4062 L-43.6389 -4.1875 L-41.8421 -4.1875 Q-40.8108 -4.1875 -40.2874 -4.5938 Q-39.7639 -5 -39.7639 -5.8594 Q-39.7639 -6.6562 -40.303 -7.0312 Q-40.8421 -7.4062 -41.9358 -7.4062 L-43.6389 -7.4062 ZM-34.0667 -9.8906 Q-33.6448 -9.8906 -33.3011 -9.8125 L-33.4417 -8.9062 Q-33.8323 -9 -34.1448 -9 Q-34.9261 -9 -35.4807 -8.3672 Q-36.0354 -7.7344 -36.0354 -6.7969 L-36.0354 -3.3438 L-37.0042 -3.3438 L-37.0042 -9.7656 L-36.2073 -9.7656 L-36.0823 -8.5781 L-36.0354 -8.5781 Q-35.6917 -9.2031 -35.1839 -9.5469 Q-34.6761 -9.8906 -34.0667 -9.8906 Z\"/><path style=\"stroke:none;\" d=\"M33.3011 3.0938 L35.7229 3.0938 Q37.4261 3.0938 38.1917 3.6016 Q38.9573 4.1094 38.9573 5.2031 Q38.9573 5.9688 38.5354 6.4688 Q38.1136 6.9688 37.2854 7.1094 L37.2854 7.1719 Q39.2386 7.5 39.2386 9.2188 Q39.2386 10.3594 38.4651 11.0078 Q37.6917 11.6562 36.3011 11.6562 L33.3011 11.6562 L33.3011 3.0938 ZM34.3011 6.75 L35.9417 6.75 Q37.0042 6.75 37.4651 6.4219 Q37.9261 6.0938 37.9261 5.3125 Q37.9261 4.5938 37.4104 4.2734 Q36.8948 3.9531 35.7698 3.9531 L34.3011 3.9531 L34.3011 6.75 ZM34.3011 7.5938 L34.3011 10.8125 L36.0979 10.8125 Q37.1292 10.8125 37.6526 10.4062 Q38.1761 10 38.1761 9.1406 Q38.1761 8.3438 37.637 7.9688 Q37.0979 7.5938 36.0042 7.5938 L34.3011 7.5938 ZM43.8733 5.1094 Q44.2952 5.1094 44.6389 5.1875 L44.4983 6.0938 Q44.1077 6 43.7952 6 Q43.0139 6 42.4593 6.6328 Q41.9046 7.2656 41.9046 8.2031 L41.9046 11.6562 L40.9358 11.6562 L40.9358 5.2344 L41.7327 5.2344 L41.8577 6.4219 L41.9046 6.4219 Q42.2483 5.7969 42.7561 5.4531 Q43.2639 5.1094 43.8733 5.1094 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H4Br2/c3-1-2-4/h1-2H2",
+    "inchiKey": "InChIKey=PAAZPARNPHGIKF-UHFFFAOYSA-N",
+    "smile": "C(CBr)Br",
+    "canonicalSmile": "BrCCBr",
+    "molecularFormula": "C<sub>2</sub>H<sub>4</sub>Br<sub>2</sub>",
+    "molecularMass": "187.86",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "131-132 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "9.97 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "2.2 g/cm\u00b3",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethane, 1,2-dibromo-",
+        "1,2-Dibromoethane",
+        "Bromofume",
+        "<em>sym</em>-Dibromoethane",
+        "\u03b1,\u03b2-Dibromoethane",
+        "Dowfume W 8",
+        "Glycol dibromide",
+        "Iscobrome D",
+        "Soilfume",
+        "Aadibroom",
+        "Dowfume W 85",
+        "Nefis",
+        "Sanhyuum",
+        "Ethylene dibromide",
+        "Ethylene bromide",
+        "EDB",
+        "Soilbrom",
+        "\u03b1,\u03c9-Dibromoethane",
+        "Edabrom",
+        "MeSH ID: D015946"
+    ],
+    "replacedRns": [
+        "8003-07-4",
+        "56729-21-6",
+        "625084-37-9"
+    ],
+    "hasMolfile": true
+}

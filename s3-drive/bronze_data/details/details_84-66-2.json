@@ -1,0 +1,63 @@
+{
+    "uri": "substance/pt/84662",
+    "rn": "84-66-2",
+    "name": "Diethyl phthalate",
+    "images": [
+        "<svg width=\"216\" viewBox=\"0 0 216 115\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"115\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"216\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"115\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"216\" viewBox=\"0 0 216 115\" style=\"fill:black;\" height=\"115\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(108,59)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-25.98\" y1=\"-25.98\" x2=\"-54.0625\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-45.4399\" y1=\"-24.23\" x2=\"-16.7451\" x1=\"-28.9896\" style=\"fill:none;\"/><line y2=\"-47.1898\" y1=\"-25.98\" x2=\"-19.7763\" x1=\"-32.0207\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-31.7078\" x2=\"-75\" x1=\"-63.3067\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-51.963\" x2=\"-105\" x1=\"-75\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"54.0625\" x1=\"30\" style=\"fill:none;\"/><line y2=\"-47.202\" y1=\"-25.98\" x2=\"19.7692\" x1=\"32.0207\" style=\"fill:none;\"/><line y2=\"-45.4521\" y1=\"-24.23\" x2=\"16.7381\" x1=\"28.9896\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"15\" x1=\"30\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-31.7019\" x2=\"75\" x1=\"63.3033\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-51.963\" x2=\"105\" x1=\"75\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"12.9793\" x1=\"-12.9793\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"-30\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"25.98\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"48.4631\" y1=\"25.9802\" x2=\"-12.9791\" x1=\"-25.9585\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"25.98\" x2=\"15\" x1=\"30\" style=\"fill:none;\"/><line y2=\"48.4631\" y1=\"25.9802\" x2=\"12.9791\" x1=\"25.9585\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"51.963\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-30.5 -25.98 L-30 -25.98 L-29.75 -25.547\"/></g><g transform=\"translate(108,59)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-56.0625 -26.0503 Q-56.0625 -23.9878 -57.1016 -22.8081 Q-58.1406 -21.6284 -59.9844 -21.6284 Q-61.875 -21.6284 -62.9062 -22.7925 Q-63.9375 -23.9566 -63.9375 -26.0659 Q-63.9375 -28.1597 -62.9062 -29.3081 Q-61.875 -30.4566 -59.9844 -30.4566 Q-58.125 -30.4566 -57.0938 -29.2847 Q-56.0625 -28.1128 -56.0625 -26.0503 ZM-62.8906 -26.0503 Q-62.8906 -24.3159 -62.1484 -23.4097 Q-61.4062 -22.5034 -59.9844 -22.5034 Q-58.5625 -22.5034 -57.8359 -23.4019 Q-57.1094 -24.3003 -57.1094 -26.0503 Q-57.1094 -27.7847 -57.8359 -28.6753 Q-58.5625 -29.5659 -59.9844 -29.5659 Q-61.4062 -29.5659 -62.1484 -28.6675 Q-62.8906 -27.7691 -62.8906 -26.0503 Z\"/><path style=\"stroke:none;\" d=\"M-11.0625 -52.0333 Q-11.0625 -49.9708 -12.1016 -48.7911 Q-13.1406 -47.6114 -14.9844 -47.6114 Q-16.875 -47.6114 -17.9062 -48.7755 Q-18.9375 -49.9396 -18.9375 -52.0489 Q-18.9375 -54.1427 -17.9062 -55.2911 Q-16.875 -56.4396 -14.9844 -56.4396 Q-13.125 -56.4396 -12.0938 -55.2677 Q-11.0625 -54.0958 -11.0625 -52.0333 ZM-17.8906 -52.0333 Q-17.8906 -50.2989 -17.1484 -49.3927 Q-16.4062 -48.4864 -14.9844 -48.4864 Q-13.5625 -48.4864 -12.8359 -49.3849 Q-12.1094 -50.2833 -12.1094 -52.0333 Q-12.1094 -53.7677 -12.8359 -54.6583 Q-13.5625 -55.5489 -14.9844 -55.5489 Q-16.4062 -55.5489 -17.1484 -54.6505 Q-17.8906 -53.7521 -17.8906 -52.0333 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-74.75 -51.53 L-75 -51.963 L-75.5 -51.963\"/><path style=\"fill:none; stroke:black;\" d=\"M30.5 -25.98 L30 -25.98 L29.75 -25.547\"/><path style=\"stroke:none;\" d=\"M63.9375 -26.0503 Q63.9375 -23.9878 62.8984 -22.8081 Q61.8594 -21.6284 60.0156 -21.6284 Q58.125 -21.6284 57.0938 -22.7925 Q56.0625 -23.9566 56.0625 -26.0659 Q56.0625 -28.1597 57.0938 -29.3081 Q58.125 -30.4566 60.0156 -30.4566 Q61.875 -30.4566 62.9062 -29.2847 Q63.9375 -28.1128 63.9375 -26.0503 ZM57.1094 -26.0503 Q57.1094 -24.3159 57.8516 -23.4097 Q58.5938 -22.5034 60.0156 -22.5034 Q61.4375 -22.5034 62.1641 -23.4019 Q62.8906 -24.3003 62.8906 -26.0503 Q62.8906 -27.7847 62.1641 -28.6753 Q61.4375 -29.5659 60.0156 -29.5659 Q58.5938 -29.5659 57.8516 -28.6675 Q57.1094 -27.7691 57.1094 -26.0503 Z\"/><path style=\"stroke:none;\" d=\"M18.9375 -52.0333 Q18.9375 -49.9708 17.8984 -48.7911 Q16.8594 -47.6114 15.0156 -47.6114 Q13.125 -47.6114 12.0938 -48.7755 Q11.0625 -49.9396 11.0625 -52.0489 Q11.0625 -54.1427 12.0938 -55.2911 Q13.125 -56.4396 15.0156 -56.4396 Q16.875 -56.4396 17.9062 -55.2677 Q18.9375 -54.0958 18.9375 -52.0333 ZM12.1094 -52.0333 Q12.1094 -50.2989 12.8516 -49.3927 Q13.5938 -48.4864 15.0156 -48.4864 Q16.4375 -48.4864 17.1641 -49.3849 Q17.8906 -50.2833 17.8906 -52.0333 Q17.8906 -53.7677 17.1641 -54.6583 Q16.4375 -55.5489 15.0156 -55.5489 Q13.5938 -55.5489 12.8516 -54.6505 Q12.1094 -53.7521 12.1094 -52.0333 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M74.75 -51.53 L75 -51.963 L75.5 -51.963\"/><path style=\"fill:none; stroke:black;\" d=\"M-14.5 0 L-15 0 L-15.25 -0.433\"/><path style=\"fill:none; stroke:black;\" d=\"M14.5 -0 L15 0 L15.25 -0.433\"/><path style=\"fill:none; stroke:black;\" d=\"M-29.75 25.547 L-30 25.98 L-29.75 26.413\"/><path style=\"fill:none; stroke:black;\" d=\"M29.75 25.547 L30 25.98 L29.75 26.413\"/><path style=\"fill:none; stroke:black;\" d=\"M-15.25 51.53 L-15 51.963 L-14.5 51.963\"/><path style=\"fill:none; stroke:black;\" d=\"M15.25 51.53 L15 51.963 L14.5 51.963\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C12H14O4/c1-3-15-11(13)9-7-5-6-8-10(9)12(14)16-4-2/h5-8H,3-4H2,1-2H3",
+    "inchiKey": "InChIKey=FLKPEMZONWLCSK-UHFFFAOYSA-N",
+    "smile": "C(OCC)(=O)C1=C(C(OCC)=O)C=CC=C1",
+    "canonicalSmile": "O=C(OCC)C=1C=CC=CC1C(=O)OCC",
+    "molecularFormula": "C<sub>12</sub>H<sub>14</sub>O<sub>4</sub>",
+    "molecularMass": "222.24",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "298 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-40.5 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.120 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "1,2-Benzenedicarboxylic acid, 1,2-diethyl ester",
+        "Phthalic acid, diethyl ester",
+        "1,2-Benzenedicarboxylic acid, diethyl ester",
+        "Anozol",
+        "Ethyl phthalate",
+        "Neantine",
+        "Palatinol A",
+        "Phthalol",
+        "Placidol E",
+        "Solvanol",
+        "Diethyl phthalate",
+        "Unimoll DA",
+        "<em>o</em>-Benzenedicarboxylic acid diethyl ester",
+        "Diethyl 1,2-benzenedicarboxylate",
+        "<em>o</em>-Bis(ethoxycarbonyl)benzene",
+        "DEP",
+        "NSC 8905",
+        "1,2-Benzodioic acid diethyl ester",
+        "1,2-Diethyl benzene-1,2-dicarboxylate"
+    ],
+    "replacedRns": [
+        "1431865-87-0"
+    ],
+    "hasMolfile": true
+}

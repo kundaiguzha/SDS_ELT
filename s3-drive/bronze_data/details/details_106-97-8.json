@@ -1,0 +1,54 @@
+{
+    "uri": "substance/pt/106978",
+    "rn": "106-97-8",
+    "name": "Butane",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 22\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"22\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"22\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"8\" width=\"84\" viewBox=\"0 0 84 22\" style=\"fill:black;\" height=\"22\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(42,11)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"7.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"-38.97\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-7.5\" x2=\"38.97\" x1=\"12.99\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 7.25 L-12.99 7.5 L-13.423 7.25\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 -7.25 L12.99 -7.5 L13.423 -7.25\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C4H10/c1-3-4-2/h3-4H2,1-2H3",
+    "inchiKey": "InChIKey=IJDNQMDRQITEOD-UHFFFAOYSA-N",
+    "smile": "C(CC)C",
+    "canonicalSmile": "CCCC",
+    "molecularFormula": "C<sub>4</sub>H<sub>10</sub>",
+    "molecularMass": "58.12",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "-0.50 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-138.2 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.5788 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Butane",
+        "<em>n</em>-Butane",
+        "Diethyl",
+        "Liquefied petroleum gas",
+        "LPG",
+        "R 600",
+        "R 600 (alkane)",
+        "A 21",
+        "HC 600 (hydrocarbon)",
+        "HC 600",
+        "A 21 (blowing agent)",
+        "A 17"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

@@ -1,0 +1,47 @@
+{
+    "uri": "substance/pt/2238075",
+    "rn": "2238-07-5",
+    "name": "2,2\u2032-[Oxybis(methylene)]bis[oxirane]",
+    "images": [
+        "<svg width=\"175\" viewBox=\"0 0 175 52\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"52\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"175\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"52\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"175\" viewBox=\"0 0 175 52\" style=\"fill:black;\" height=\"52\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(89,24)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-8.7314\" y1=\"-20.49\" x2=\"-5.6141\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-5.49\" y1=\"-20.49\" x2=\"-51.963\" x1=\"-25.98\" style=\"fill:none;\"/><line y2=\"-20.49\" y1=\"-8.716\" x2=\"25.98\" x1=\"5.5875\" style=\"fill:none;\"/><line y2=\"-5.49\" y1=\"-20.49\" x2=\"51.963\" x1=\"25.98\" style=\"fill:none;\"/><line y2=\"20.49\" y1=\"-5.49\" x2=\"-66.963\" x1=\"-51.963\" style=\"fill:none;\"/><line y2=\"-5.49\" y1=\"-5.49\" x2=\"-76.0255\" x1=\"-51.963\" style=\"fill:none;\"/><line y2=\"0.1457\" y1=\"20.49\" x2=\"-78.7091\" x1=\"-66.963\" style=\"fill:none;\"/><line y2=\"-5.49\" y1=\"-5.49\" x2=\"81.963\" x1=\"51.963\" style=\"fill:none;\"/><line y2=\"14.7624\" y1=\"-5.49\" x2=\"63.6561\" x1=\"51.963\" style=\"fill:none;\"/><line y2=\"14.7683\" y1=\"-5.49\" x2=\"70.2665\" x1=\"81.963\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-25.547 -20.24 L-25.98 -20.49 L-26.413 -20.24\"/></g><g transform=\"translate(89,24)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M3.9375 -5.5603 Q3.9375 -3.4978 2.8984 -2.3181 Q1.8594 -1.1384 0.0156 -1.1384 Q-1.875 -1.1384 -2.9062 -2.3025 Q-3.9375 -3.4666 -3.9375 -5.5759 Q-3.9375 -7.6697 -2.9062 -8.8181 Q-1.875 -9.9666 0.0156 -9.9666 Q1.875 -9.9666 2.9062 -8.7947 Q3.9375 -7.6228 3.9375 -5.5603 ZM-2.8906 -5.5603 Q-2.8906 -3.8259 -2.1484 -2.9197 Q-1.4062 -2.0134 0.0156 -2.0134 Q1.4375 -2.0134 2.1641 -2.9119 Q2.8906 -3.8103 2.8906 -5.5603 Q2.8906 -7.2947 2.1641 -8.1853 Q1.4375 -9.0759 0.0156 -9.0759 Q-1.4062 -9.0759 -2.1484 -8.1775 Q-2.8906 -7.2791 -2.8906 -5.5603 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M25.547 -20.24 L25.98 -20.49 L26.413 -20.24\"/><path style=\"fill:none; stroke:black;\" d=\"M-66.713 20.057 L-66.963 20.49 L-67.213 20.057\"/><path style=\"stroke:none;\" d=\"M-78.0255 -5.5603 Q-78.0255 -3.4978 -79.0646 -2.3181 Q-80.1036 -1.1384 -81.9474 -1.1384 Q-83.838 -1.1384 -84.8692 -2.3025 Q-85.9005 -3.4666 -85.9005 -5.5759 Q-85.9005 -7.6697 -84.8692 -8.8181 Q-83.838 -9.9666 -81.9474 -9.9666 Q-80.088 -9.9666 -79.0567 -8.7947 Q-78.0255 -7.6228 -78.0255 -5.5603 ZM-84.8536 -5.5603 Q-84.8536 -3.8259 -84.1114 -2.9197 Q-83.3692 -2.0134 -81.9474 -2.0134 Q-80.5255 -2.0134 -79.7989 -2.9119 Q-79.0724 -3.8103 -79.0724 -5.5603 Q-79.0724 -7.2947 -79.7989 -8.1853 Q-80.5255 -9.0759 -81.9474 -9.0759 Q-83.3692 -9.0759 -84.1114 -8.1775 Q-84.8536 -7.2791 -84.8536 -5.5603 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M81.463 -5.49 L81.963 -5.49 L81.713 -5.057\"/><path style=\"stroke:none;\" d=\"M70.9005 20.4197 Q70.9005 22.4822 69.8614 23.6619 Q68.8224 24.8416 66.9786 24.8416 Q65.088 24.8416 64.0567 23.6775 Q63.0255 22.5134 63.0255 20.4041 Q63.0255 18.3103 64.0567 17.1619 Q65.088 16.0134 66.9786 16.0134 Q68.838 16.0134 69.8692 17.1853 Q70.9005 18.3572 70.9005 20.4197 ZM64.0724 20.4197 Q64.0724 22.1541 64.8146 23.0603 Q65.5567 23.9666 66.9786 23.9666 Q68.4005 23.9666 69.1271 23.0681 Q69.8536 22.1697 69.8536 20.4197 Q69.8536 18.6853 69.1271 17.7947 Q68.4005 16.9041 66.9786 16.9041 Q65.5567 16.9041 64.8146 17.8025 Q64.0724 18.7009 64.0724 20.4197 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H10O3/c1(5-3-8-5)7-2-6-4-9-6/h5-6H,1-4H2",
+    "inchiKey": "InChIKey=GYZLOYUZLJXAJU-UHFFFAOYSA-N",
+    "smile": "C(OCC1CO1)C2CO2",
+    "canonicalSmile": "O(CC1OC1)CC2OC2",
+    "molecularFormula": "C<sub>6</sub>H<sub>10</sub>O<sub>3</sub>",
+    "molecularMass": "130.14",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "260 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.1195 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Oxirane, 2,2\u2032-[oxybis(methylene)]bis-",
+        "Ether, bis(2,3-epoxypropyl)",
+        "2,2\u2032-[Oxybis(methylene)]bis[oxirane]",
+        "Diglycidyl ether",
+        "NSC 54739",
+        "Bis(2,3-epoxypropyl) ether",
+        "Di-2,3-epoxypropyl ether",
+        "1,2,6,7-Diepoxy-4-oxaheptane"
+    ],
+    "replacedRns": [
+        "186354-95-0"
+    ],
+    "hasMolfile": true
+}

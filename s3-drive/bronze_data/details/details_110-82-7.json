@@ -1,0 +1,49 @@
+{
+    "uri": "substance/pt/110827",
+    "rn": "110-82-7",
+    "name": "Cyclohexane",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 59\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"59\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"59\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"16\" width=\"67\" viewBox=\"0 0 67 59\" style=\"fill:black;\" height=\"59\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(34,29)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"0\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"25.98\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"0\" y1=\"25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-25.98\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-29.75 0.433 L-30 0 L-29.75 -0.433\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 25.547 L-15 25.98 L-14.5 25.98\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -25.547 L-15 -25.98 L-14.5 -25.98\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 25.98 L15 25.98 L15.25 25.547\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 -25.98 L15 -25.98 L15.25 -25.547\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M29.75 0.433 L30 0 L29.75 -0.433\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H12/c1-2-4-6-5-3-1/h1-6H2",
+    "inchiKey": "InChIKey=XDTMQSROBMDMFD-UHFFFAOYSA-N",
+    "smile": "C1CCCCC1",
+    "canonicalSmile": "C1CCCCC1",
+    "molecularFormula": "C<sub>6</sub>H<sub>12</sub>",
+    "molecularMass": "84.16",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "80.7 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "6.47 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.7781 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Cyclohexane",
+        "Benzene, hexahydro-",
+        "Hexahydrobenzene",
+        "Hexamethylene",
+        "Hexanaphthene",
+        "NSC 406835",
+        "Cactus Solvent CHX"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

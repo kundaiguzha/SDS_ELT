@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "7440-43-9",
+            "name": "Cadmium",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"40\" width=\"19\" viewBox=\"0 0 19 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(10,8)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M-2.4727 -3.3594 Q-3.8789 -3.3594 -4.6992 -2.4219 Q-5.5195 -1.4844 -5.5195 0.1562 Q-5.5195 1.8281 -4.7305 2.75 Q-3.9414 3.6719 -2.4883 3.6719 Q-1.582 3.6719 -0.4414 3.3438 L-0.4414 4.2188 Q-1.332 4.5625 -2.6289 4.5625 Q-4.5195 4.5625 -5.5508 3.4062 Q-6.582 2.25 -6.582 0.1406 Q-6.582 -1.1875 -6.0898 -2.1797 Q-5.5977 -3.1719 -4.6602 -3.7109 Q-3.7227 -4.25 -2.457 -4.25 Q-1.1133 -4.25 -0.0977 -3.7656 L-0.5195 -2.9062 Q-1.5039 -3.3594 -2.4727 -3.3594 ZM5.6602 3.5781 L5.5977 3.5781 Q4.9258 4.5625 3.582 4.5625 Q2.332 4.5625 1.6289 3.6953 Q0.9258 2.8281 0.9258 1.25 Q0.9258 -0.3438 1.6289 -1.2266 Q2.332 -2.1094 3.582 -2.1094 Q4.8945 -2.1094 5.5977 -1.1562 L5.6758 -1.1562 L5.6289 -1.6094 L5.5977 -2.0625 L5.5977 -4.6875 L6.582 -4.6875 L6.582 4.4375 L5.7852 4.4375 L5.6602 3.5781 ZM3.707 3.7344 Q4.707 3.7344 5.1523 3.1953 Q5.5977 2.6562 5.5977 1.4531 L5.5977 1.25 Q5.5977 -0.125 5.1445 -0.7031 Q4.6914 -1.2812 3.707 -1.2812 Q2.8477 -1.2812 2.3945 -0.6172 Q1.9414 0.0469 1.9414 1.25 Q1.9414 2.4844 2.3867 3.1094 Q2.832 3.7344 3.707 3.7344 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

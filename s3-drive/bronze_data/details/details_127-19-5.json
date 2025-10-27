@@ -1,0 +1,52 @@
+{
+    "uri": "substance/pt/127195",
+    "rn": "127-19-5",
+    "name": "Dimethylacetamide",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 85\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"85\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"85\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"8\" width=\"84\" viewBox=\"0 0 84 85\" style=\"fill:black;\" height=\"85\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(42,40)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-4.5649\" y1=\"7.5\" x2=\"-7.9064\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"7.5\" x2=\"38.97\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"31.0234\" y1=\"6.4896\" x2=\"11.24\" x1=\"11.24\" style=\"fill:none;\"/><line y2=\"31.0234\" y1=\"6.4896\" x2=\"14.74\" x1=\"14.74\" style=\"fill:none;\"/><line y2=\"-37.5\" y1=\"-13.9062\" x2=\"-12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"7.5\" y1=\"-4.5649\" x2=\"-38.97\" x1=\"-18.0736\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 7.25 L12.99 7.5 L13.423 7.25\"/></g><g transform=\"translate(42,40)\" style=\"stroke-linecap:butt; fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-9.6384 -3.3438 L-10.7791 -3.3438 L-15.4666 -10.5312 L-15.5134 -10.5312 Q-15.4197 -9.2656 -15.4197 -8.2188 L-15.4197 -3.3438 L-16.3416 -3.3438 L-16.3416 -11.9062 L-15.2166 -11.9062 L-10.5447 -4.75 L-10.4978 -4.75 Q-10.4978 -4.9062 -10.5447 -5.7656 Q-10.5916 -6.625 -10.5759 -7 L-10.5759 -11.9062 L-9.6384 -11.9062 L-9.6384 -3.3438 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M16.9275 37.4297 Q16.9275 39.4922 15.8884 40.6719 Q14.8494 41.8516 13.0056 41.8516 Q11.115 41.8516 10.0837 40.6875 Q9.0525 39.5234 9.0525 37.4141 Q9.0525 35.3203 10.0837 34.1719 Q11.115 33.0234 13.0056 33.0234 Q14.865 33.0234 15.8962 34.1953 Q16.9275 35.3672 16.9275 37.4297 ZM10.0994 37.4297 Q10.0994 39.1641 10.8416 40.0703 Q11.5837 40.9766 13.0056 40.9766 Q14.4275 40.9766 15.1541 40.0781 Q15.8806 39.1797 15.8806 37.4297 Q15.8806 35.6953 15.1541 34.8047 Q14.4275 33.9141 13.0056 33.9141 Q11.5837 33.9141 10.8416 34.8125 Q10.0994 35.7109 10.0994 37.4297 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C4H9NO/c1-4(6)5(2)3/h1-3H3",
+    "inchiKey": "InChIKey=FXHOOIRPVKKKFG-UHFFFAOYSA-N",
+    "smile": "C(N(C)C)(C)=O",
+    "canonicalSmile": "O=C(N(C)C)C",
+    "molecularFormula": "C<sub>4</sub>H<sub>9</sub>NO",
+    "molecularMass": "87.12",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "163-165 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-18.59 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.9366 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Acetamide, <em>N</em>,<em>N</em>-dimethyl-",
+        "<em>N</em>,<em>N</em>-Dimethylacetamide",
+        "Acetdimethylamide",
+        "Dimethylacetamide",
+        "Dimethylamide acetate",
+        "DMA",
+        "<em>N</em>,<em>N</em>-Dimethylethanamide",
+        "DMAc",
+        "NSC 3138",
+        "Ejjyxa 2"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

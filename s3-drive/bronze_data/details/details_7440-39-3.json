@@ -1,0 +1,45 @@
+{
+    "uri": "substance/pt/7440393",
+    "rn": "7440-39-3",
+    "name": "Barium",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"41\" width=\"18\" viewBox=\"0 0 18 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(9,7)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M-6.1533 -4.4062 L-3.7314 -4.4062 Q-2.0283 -4.4062 -1.2627 -3.8984 Q-0.4971 -3.3906 -0.4971 -2.2969 Q-0.4971 -1.5312 -0.9189 -1.0312 Q-1.3408 -0.5312 -2.1689 -0.3906 L-2.1689 -0.3281 Q-0.2158 0 -0.2158 1.7188 Q-0.2158 2.8594 -0.9893 3.5078 Q-1.7627 4.1562 -3.1533 4.1562 L-6.1533 4.1562 L-6.1533 -4.4062 ZM-5.1533 -0.75 L-3.5127 -0.75 Q-2.4502 -0.75 -1.9893 -1.0781 Q-1.5283 -1.4062 -1.5283 -2.1875 Q-1.5283 -2.9062 -2.0439 -3.2266 Q-2.5596 -3.5469 -3.6846 -3.5469 L-5.1533 -3.5469 L-5.1533 -0.75 ZM-5.1533 0.0938 L-5.1533 3.3125 L-3.3564 3.3125 Q-2.3252 3.3125 -1.8018 2.9062 Q-1.2783 2.5 -1.2783 1.6406 Q-1.2783 0.8438 -1.8174 0.4688 Q-2.3564 0.0938 -3.4502 0.0938 L-5.1533 0.0938 ZM5.4346 4.1562 L5.2314 3.2344 L5.1846 3.2344 Q4.7158 3.8438 4.2393 4.0625 Q3.7627 4.2812 3.0439 4.2812 Q2.0908 4.2812 1.5439 3.7812 Q0.9971 3.2812 0.9971 2.375 Q0.9971 0.4375 4.1064 0.3438 L5.2002 0.3125 L5.2002 -0.0938 Q5.2002 -0.8438 4.8799 -1.2031 Q4.5596 -1.5625 3.8408 -1.5625 Q3.0283 -1.5625 2.0283 -1.0781 L1.7158 -1.8281 Q2.2002 -2.0781 2.7627 -2.2266 Q3.3252 -2.375 3.9033 -2.375 Q5.0439 -2.375 5.5986 -1.8672 Q6.1533 -1.3594 6.1533 -0.2344 L6.1533 4.1562 L5.4346 4.1562 ZM3.2314 3.4688 Q4.1377 3.4688 4.6611 2.9688 Q5.1846 2.4688 5.1846 1.5781 L5.1846 1 L4.2002 1.0312 Q3.0439 1.0781 2.5361 1.3984 Q2.0283 1.7188 2.0283 2.3906 Q2.0283 2.9219 2.3408 3.1953 Q2.6533 3.4688 3.2314 3.4688 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/Ba",
+    "inchiKey": "InChIKey=DSAJWYNOEDNPEQ-UHFFFAOYSA-N",
+    "smile": "[Ba]",
+    "canonicalSmile": "[Ba]",
+    "molecularFormula": "Ba",
+    "molecularMass": "137.33",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "1897 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "727 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "3.62 g/cm\u00b3",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Barium",
+        "Barium element",
+        "MeSH ID: D001464"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

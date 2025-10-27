@@ -1,0 +1,57 @@
+{
+    "uri": "substance/pt/151508",
+    "rn": "151-50-8",
+    "name": "Potassium cyanide",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"14\" width=\"72\" viewBox=\"0 0 72 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(36,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-24.9669\" x1=\"0\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"24.6484\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"24.6484\" x1=\"0\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"24.6484\" x1=\"-0\" style=\"fill:none;\"/><path style=\"stroke-linecap:square; stroke:none;\" d=\"M-26.9062 4.1562 L-28.0781 4.1562 L-31.1875 0 L-32.0938 0.7969 L-32.0938 4.1562 L-33.0938 4.1562 L-33.0938 -4.4062 L-32.0938 -4.4062 L-32.0938 -0.1562 L-28.2031 -4.4062 L-27.0312 -4.4062 L-30.4688 -0.6875 L-26.9062 4.1562 Z\"/></g><g transform=\"translate(36,7)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M33.3516 4.1562 L32.2109 4.1562 L27.5234 -3.0312 L27.4766 -3.0312 Q27.5703 -1.7656 27.5703 -0.7188 L27.5703 4.1562 L26.6484 4.1562 L26.6484 -4.4062 L27.7734 -4.4062 L32.4453 2.75 L32.4922 2.75 Q32.4922 2.5938 32.4453 1.7344 Q32.3984 0.875 32.4141 0.5 L32.4141 -4.4062 L33.3516 -4.4062 L33.3516 4.1562 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/CN.K/c1-2;",
+    "inchiKey": "InChIKey=YUZRZFQHUCKACF-UHFFFAOYSA-N",
+    "smile": "C([K])#N",
+    "canonicalSmile": "N#C[K]",
+    "molecularFormula": "CKN",
+    "molecularMass": "65.12",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "1625 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "634 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "1.55 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Potassium cyanide (K(CN))",
+        "Potassium cyanide",
+        "Feratox",
+        "Potassiumcyanide",
+        "MeSH ID: D011190"
+    ],
+    "replacedRns": [
+        "15745-74-1",
+        "60195-52-0",
+        "133708-36-8",
+        "946438-26-2"
+    ],
+    "hasMolfile": true
+}

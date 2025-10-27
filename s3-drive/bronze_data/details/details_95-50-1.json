@@ -1,0 +1,50 @@
+{
+    "uri": "substance/pt/95501",
+    "rn": "95-50-1",
+    "name": "1,2-Dichlorobenzene",
+    "images": [
+        "<svg width=\"101\" viewBox=\"0 0 101 89\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"89\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"101\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"89\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"101\" viewBox=\"0 0 101 89\" style=\"fill:black;\" height=\"89\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(49,42)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-12.99\" y1=\"-12.99\" x2=\"15\" x1=\"38.582\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"33.3744\" x2=\"0\" x1=\"11.7693\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"-12.99\" x2=\"0\" x1=\"15\" style=\"fill:none;\"/><line y2=\"9.49\" y1=\"-12.9901\" x2=\"-2.0207\" x1=\"10.9585\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-12.99\" x2=\"0\" x1=\"15\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"12.99\" x2=\"-30\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-38.97\" x2=\"-30\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-35.47\" y1=\"-35.47\" x2=\"-27.9793\" x1=\"-2.0207\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"12.99\" x2=\"-45\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-12.9901\" y1=\"9.49\" x2=\"-40.9585\" x1=\"-27.9793\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"-38.97\" x2=\"-45\" x1=\"-30\" style=\"fill:none;\"/></g><g transform=\"translate(49,42)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M44.6914 -16.3494 Q43.2852 -16.3494 42.4648 -15.4119 Q41.6445 -14.4744 41.6445 -12.8337 Q41.6445 -11.1619 42.4336 -10.24 Q43.2227 -9.3181 44.6758 -9.3181 Q45.582 -9.3181 46.7227 -9.6462 L46.7227 -8.7712 Q45.832 -8.4275 44.5352 -8.4275 Q42.6445 -8.4275 41.6133 -9.5837 Q40.582 -10.74 40.582 -12.8494 Q40.582 -14.1775 41.0742 -15.1697 Q41.5664 -16.1619 42.5039 -16.7009 Q43.4414 -17.24 44.707 -17.24 Q46.0508 -17.24 47.0664 -16.7556 L46.6445 -15.8962 Q45.6602 -16.3494 44.6914 -16.3494 ZM49.418 -8.5525 L48.4492 -8.5525 L48.4492 -17.6775 L49.418 -17.6775 L49.418 -8.5525 Z\"/><path style=\"stroke:none;\" d=\"M14.6914 35.6106 Q13.2852 35.6106 12.4648 36.5481 Q11.6445 37.4856 11.6445 39.1263 Q11.6445 40.7981 12.4336 41.72 Q13.2227 42.6419 14.6758 42.6419 Q15.582 42.6419 16.7227 42.3138 L16.7227 43.1888 Q15.832 43.5325 14.5352 43.5325 Q12.6445 43.5325 11.6133 42.3763 Q10.582 41.22 10.582 39.1106 Q10.582 37.7825 11.0742 36.7903 Q11.5664 35.7981 12.5039 35.2591 Q13.4414 34.72 14.707 34.72 Q16.0508 34.72 17.0664 35.2044 L16.6445 36.0638 Q15.6602 35.6106 14.6914 35.6106 ZM19.418 43.4075 L18.4492 43.4075 L18.4492 34.2825 L19.418 34.2825 L19.418 43.4075 Z\"/></g><g transform=\"translate(49,42)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M14.75 -12.557 L15 -12.99 L15.5 -12.99\"/><path style=\"fill:none;\" d=\"M0.25 12.557 L0 12.99 L-0.5 12.99\"/><path style=\"fill:none;\" d=\"M0.25 -38.537 L0 -38.97 L-0.5 -38.97\"/><path style=\"fill:none;\" d=\"M-29.5 12.99 L-30 12.99 L-30.25 12.557\"/><path style=\"fill:none;\" d=\"M-29.5 -38.97 L-30 -38.97 L-30.25 -38.537\"/><path style=\"fill:none;\" d=\"M-44.75 -12.557 L-45 -12.99 L-44.75 -13.423\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H4Cl2/c7-5-3-1-2-4-6(5)8/h1-4H",
+    "inchiKey": "InChIKey=RFFLAFLAYFXFSW-UHFFFAOYSA-N",
+    "smile": "ClC1=C(Cl)C=CC=C1",
+    "canonicalSmile": "ClC=1C=CC=CC1Cl",
+    "molecularFormula": "C<sub>6</sub>H<sub>4</sub>Cl<sub>2</sub>",
+    "molecularMass": "147.00",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "180.1 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-16.7 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.3059 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Benzene, 1,2-dichloro-",
+        "Benzene, <em>o</em>-dichloro-",
+        "1,2-Dichlorobenzene",
+        "Cloroben",
+        "<em>o</em>-Dichlorobenzene",
+        "Dowtherm E",
+        "Dilatin DB",
+        "NSC 60644"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

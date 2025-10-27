@@ -1,0 +1,76 @@
+{
+    "uri": "substance/pt/106898",
+    "rn": "106-89-8",
+    "name": "Epichlorohydrin",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 49\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"49\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"49\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"2\" width=\"96\" viewBox=\"0 0 96 49\" style=\"fill:black;\" height=\"49\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(48,24)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-8.7373\" y1=\"-20.49\" x2=\"35.3557\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-5.49\" y1=\"-20.49\" x2=\"-10.98\" x1=\"15\" style=\"fill:none;\"/><line y2=\"20.49\" y1=\"-5.49\" x2=\"-25.98\" x1=\"-10.98\" style=\"fill:none;\"/><line y2=\"-5.49\" y1=\"-5.49\" x2=\"-35.0425\" x1=\"-10.98\" style=\"fill:none;\"/><line y2=\"0.1457\" y1=\"20.49\" x2=\"-37.7261\" x1=\"-25.98\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M15.433 -20.24 L15 -20.49 L14.567 -20.24\"/></g><g transform=\"translate(48,24)\" style=\"stroke-linecap:butt; fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M40.6714 -8.8494 Q39.2652 -8.8494 38.4448 -7.9119 Q37.6245 -6.9744 37.6245 -5.3337 Q37.6245 -3.6619 38.4136 -2.74 Q39.2027 -1.8181 40.6558 -1.8181 Q41.562 -1.8181 42.7027 -2.1462 L42.7027 -1.2712 Q41.812 -0.9275 40.5152 -0.9275 Q38.6245 -0.9275 37.5933 -2.0837 Q36.562 -3.24 36.562 -5.3494 Q36.562 -6.6775 37.0542 -7.6697 Q37.5464 -8.6619 38.4839 -9.2009 Q39.4214 -9.74 40.687 -9.74 Q42.0308 -9.74 43.0464 -9.2556 L42.6245 -8.3962 Q41.6402 -8.8494 40.6714 -8.8494 ZM45.398 -1.0525 L44.4292 -1.0525 L44.4292 -10.1775 L45.398 -10.1775 L45.398 -1.0525 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M-25.73 20.057 L-25.98 20.49 L-26.23 20.057\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M-37.0425 -5.5603 Q-37.0425 -3.4978 -38.0816 -2.3181 Q-39.1206 -1.1384 -40.9644 -1.1384 Q-42.855 -1.1384 -43.8863 -2.3025 Q-44.9175 -3.4666 -44.9175 -5.5759 Q-44.9175 -7.6697 -43.8863 -8.8181 Q-42.855 -9.9666 -40.9644 -9.9666 Q-39.105 -9.9666 -38.0738 -8.7947 Q-37.0425 -7.6228 -37.0425 -5.5603 ZM-43.8706 -5.5603 Q-43.8706 -3.8259 -43.1284 -2.9197 Q-42.3863 -2.0134 -40.9644 -2.0134 Q-39.5425 -2.0134 -38.8159 -2.9119 Q-38.0894 -3.8103 -38.0894 -5.5603 Q-38.0894 -7.2947 -38.8159 -8.1853 Q-39.5425 -9.0759 -40.9644 -9.0759 Q-42.3863 -9.0759 -43.1284 -8.1775 Q-43.8706 -7.2791 -43.8706 -5.5603 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C3H5ClO/c4-1-3-2-5-3/h3H,1-2H2",
+    "inchiKey": "InChIKey=BRLQWZUYTZBJKN-UHFFFAOYSA-N",
+    "smile": "C(Cl)C1CO1",
+    "canonicalSmile": "ClCC1OC1",
+    "molecularFormula": "C<sub>3</sub>H<sub>5</sub>ClO",
+    "molecularMass": "92.52",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "117.9 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-25.6 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.1750 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Oxirane, 2-(chloromethyl)-",
+        "Propane, 1-chloro-2,3-epoxy-",
+        "Oxirane, (chloromethyl)-",
+        "2-(Chloromethyl)oxirane",
+        "1-Chloro-2,3-epoxypropane",
+        "3-Chloro-1,2-epoxypropane",
+        "Epichlorohydrin",
+        "\u03b3-Chloropropylene oxide",
+        "3-Chloro-1,2-propylene oxide",
+        "\u03b1-Epichlorohydrin",
+        "(Chloromethyl)ethylene oxide",
+        "1,2-Epoxy-3-chloropropane",
+        "2,3-Epoxypropyl chloride",
+        "(Chloromethyl)oxirane",
+        "Chloropropylene oxide",
+        "3-Chloropropene-1,2-oxide",
+        "Glycidyl chloride",
+        "Glycerol epichlorohydrin",
+        "3-Chloropropylene oxide",
+        "J 006",
+        "<em>dl</em>-\u03b1-Epichlorohydrin",
+        "(<em>RS</em>)-Epichlorhydrin",
+        "(\u00b1)-Epichlorohydrin",
+        "NSC 6747",
+        "Epoxychloropropane",
+        "Epicerol",
+        "10: PN: WO2017021334 SEQID: 16 claimed sequence",
+        "3-Chloropropylene epoxide",
+        "MeSH ID: D004811"
+    ],
+    "replacedRns": [
+        "109351-74-8",
+        "9009-12-5",
+        "13403-37-7",
+        "36250-81-4"
+    ],
+    "hasMolfile": true
+}

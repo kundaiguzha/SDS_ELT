@@ -1,0 +1,62 @@
+{
+    "uri": "substance/pt/111159",
+    "rn": "111-15-9",
+    "name": "Glycol monoethyl ether acetate",
+    "images": [
+        "<svg width=\"188\" viewBox=\"0 0 188 60\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"60\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"188\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"60\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"188\" viewBox=\"0 0 188 60\" style=\"fill:black;\" height=\"60\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(94,30)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-19.3214\" y1=\"-7.5\" x2=\"-33.4646\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-19.3114\" x2=\"-64.953\" x1=\"-44.4932\" style=\"fill:none;\"/><line y2=\"-10.7414\" y1=\"-22.5\" x2=\"33.3559\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"-90.933\" x1=\"-64.953\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5104\" x2=\"-66.703\" x1=\"-66.703\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5103\" x2=\"-63.203\" x1=\"-63.203\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-10.7258\" x2=\"64.953\" x1=\"44.5577\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"90.933\" x1=\"64.953\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-13.423 -7.75 L-12.99 -7.5 L-12.557 -7.75\"/></g><g transform=\"translate(94,30)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-35.0325 -22.5703 Q-35.0325 -20.5078 -36.0716 -19.3281 Q-37.1106 -18.1484 -38.9544 -18.1484 Q-40.845 -18.1484 -41.8763 -19.3125 Q-42.9075 -20.4766 -42.9075 -22.5859 Q-42.9075 -24.6797 -41.8763 -25.8281 Q-40.845 -26.9766 -38.9544 -26.9766 Q-37.095 -26.9766 -36.0638 -25.8047 Q-35.0325 -24.6328 -35.0325 -22.5703 ZM-41.8606 -22.5703 Q-41.8606 -20.8359 -41.1184 -19.9297 Q-40.3763 -19.0234 -38.9544 -19.0234 Q-37.5325 -19.0234 -36.8059 -19.9219 Q-36.0794 -20.8203 -36.0794 -22.5703 Q-36.0794 -24.3047 -36.8059 -25.1953 Q-37.5325 -26.0859 -38.9544 -26.0859 Q-40.3763 -26.0859 -41.1184 -25.1875 Q-41.8606 -24.2891 -41.8606 -22.5703 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M12.557 -22.25 L12.99 -22.5 L13.423 -22.25\"/><path style=\"fill:none; stroke:black;\" d=\"M-64.52 -7.75 L-64.953 -7.5 L-65.386 -7.75\"/><path style=\"stroke:none;\" d=\"M42.9075 -7.5703 Q42.9075 -5.5078 41.8684 -4.3281 Q40.8294 -3.1484 38.9856 -3.1484 Q37.095 -3.1484 36.0638 -4.3125 Q35.0325 -5.4766 35.0325 -7.5859 Q35.0325 -9.6797 36.0638 -10.8281 Q37.095 -11.9766 38.9856 -11.9766 Q40.845 -11.9766 41.8763 -10.8047 Q42.9075 -9.6328 42.9075 -7.5703 ZM36.0794 -7.5703 Q36.0794 -5.8359 36.8216 -4.9297 Q37.5638 -4.0234 38.9856 -4.0234 Q40.4075 -4.0234 41.1341 -4.9219 Q41.8606 -5.8203 41.8606 -7.5703 Q41.8606 -9.3047 41.1341 -10.1953 Q40.4075 -11.0859 38.9856 -11.0859 Q37.5638 -11.0859 36.8216 -10.1875 Q36.0794 -9.2891 36.0794 -7.5703 Z\"/><path style=\"stroke:none;\" d=\"M-61.0155 22.4297 Q-61.0155 24.4922 -62.0546 25.6719 Q-63.0936 26.8516 -64.9374 26.8516 Q-66.828 26.8516 -67.8593 25.6875 Q-68.8905 24.5234 -68.8905 22.4141 Q-68.8905 20.3203 -67.8593 19.1719 Q-66.828 18.0234 -64.9374 18.0234 Q-63.078 18.0234 -62.0468 19.1953 Q-61.0155 20.3672 -61.0155 22.4297 ZM-67.8436 22.4297 Q-67.8436 24.1641 -67.1014 25.0703 Q-66.3593 25.9766 -64.9374 25.9766 Q-63.5155 25.9766 -62.7889 25.0781 Q-62.0624 24.1797 -62.0624 22.4297 Q-62.0624 20.6953 -62.7889 19.8047 Q-63.5155 18.9141 -64.9374 18.9141 Q-66.3593 18.9141 -67.1014 19.8125 Q-67.8436 20.7109 -67.8436 22.4297 Z\"/><path style=\"fill:none; stroke:black;\" d=\"M64.52 -22.25 L64.953 -22.5 L65.386 -22.25\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H12O3/c1-3-8-4-5-9-6(2)7/h3-5H2,1-2H3",
+    "inchiKey": "InChIKey=SVONRAPFKPVNKG-UHFFFAOYSA-N",
+    "smile": "C(OC(C)=O)COCC",
+    "canonicalSmile": "O=C(OCCOCC)C",
+    "molecularFormula": "C<sub>6</sub>H<sub>12</sub>O<sub>3</sub>",
+    "molecularMass": "132.16",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "156 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-61.7 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.975 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Ethanol, 2-ethoxy-, 1-acetate",
+        "Ethanol, 2-ethoxy-, acetate",
+        "\u03b2-Ethoxyethyl acetate",
+        "2-Ethoxyethyl acetate",
+        "Ethylene glycol ethyl ether acetate",
+        "Ethylene glycol monoethyl ether acetate",
+        "Glycol monoethyl ether acetate",
+        "Poly-Solv EE acetate",
+        "Cellosolve acetate",
+        "<em>O</em>-Ethylglycol acetate",
+        "Oxitol acetate",
+        "2-Ethoxyethanol acetate",
+        "Ethyl cellosolve acetate",
+        "Ethylene glycol monoethyl ether monoacetate",
+        "1-Acetoxy-2-ethoxyethane",
+        "Ethylene glycol acetate monoethyl ether",
+        "NSC 8658",
+        "2-Ethyloxyethyl acetate",
+        "Ethyl glycol acetate",
+        "2-Ethyl ether acetate"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

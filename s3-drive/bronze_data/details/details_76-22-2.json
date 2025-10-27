@@ -1,0 +1,64 @@
+{
+    "uri": "substance/pt/76222",
+    "rn": "76-22-2",
+    "name": "(\u00b1)-Camphor",
+    "images": [
+        "<svg width=\"137\" viewBox=\"0 0 137 91\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"91\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"137\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"91\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"137\" viewBox=\"0 0 137 91\" style=\"fill:black;\" height=\"91\" class=\"cas-substance-single-component-image\"><svg><g><clipPath id=\"clipPath_4440701c94954c3299b1183be08021301\" clipPathUnits=\"userSpaceOnUse\"><path d=\"M-18.3456 -11.6523 L13.3593 -0.6268 L11.3886 5.0403 L-20.3163 -5.9852 L-18.3456 -11.6523 ZM0.384 -34.1719 L-48.7932 -2.1197 L-26.952 31.3909 L22.2252 -0.6613 L0.384 -34.1719 Z\"/></clipPath><g transform=\"translate(66,46)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-15.369\" y1=\"-32.844\" x2=\"8.163\" x1=\"32.547\" style=\"fill:none;\"/><line y2=\"12.588\" y1=\"42.321\" x2=\"-34.731\" x1=\"-30.726\" style=\"fill:none;\"/><line y2=\"12.588\" y1=\"3.438\" x2=\"-34.731\" x1=\"-63.3\" style=\"fill:none;\"/><line y2=\"-4.728\" y1=\"0.632\" x2=\"28.5387\" x1=\"57.7117\" style=\"fill:none;\"/><line y2=\"-1.2854\" y1=\"4.0743\" x2=\"27.9077\" x1=\"57.0792\" style=\"fill:none;\"/><line y2=\"12.588\" y1=\"-15.369\" x2=\"-34.731\" x1=\"8.163\" style=\"fill:none; clip-path:url(#clipPath_4440701c94954c3299b1183be08021301);\"/><line y2=\"-1.983\" y1=\"-15.369\" x2=\"33.795\" x1=\"8.163\" style=\"fill:none;\"/><line y2=\"-42.321\" y1=\"-15.369\" x2=\"3.978\" x1=\"8.163\" style=\"fill:none;\"/><line y2=\"-7.587\" y1=\"12.588\" x2=\"-15.789\" x1=\"-34.731\" style=\"fill:none;\"/><line y2=\"0.975\" y1=\"-1.983\" x2=\"8.832\" x1=\"33.795\" style=\"fill:none;\"/><line y2=\"-38.145\" y1=\"-42.321\" x2=\"-18.672\" x1=\"3.978\" style=\"fill:none;\"/><line y2=\"0.975\" y1=\"-7.587\" x2=\"8.832\" x1=\"-15.789\" style=\"fill:none;\"/><line y2=\"-38.145\" y1=\"-7.587\" x2=\"-18.672\" x1=\"-15.789\" style=\"fill:none;\"/></g><g transform=\"translate(66,46)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M67.2375 3.3677 Q67.2375 5.4302 66.1984 6.6099 Q65.1594 7.7896 63.3156 7.7896 Q61.425 7.7896 60.3937 6.6255 Q59.3625 5.4614 59.3625 3.3521 Q59.3625 1.2583 60.3937 0.1099 Q61.425 -1.0386 63.3156 -1.0386 Q65.175 -1.0386 66.2062 0.1333 Q67.2375 1.3052 67.2375 3.3677 ZM60.4094 3.3677 Q60.4094 5.1021 61.1516 6.0083 Q61.8937 6.9146 63.3156 6.9146 Q64.7375 6.9146 65.4641 6.0161 Q66.1906 5.1177 66.1906 3.3677 Q66.1906 1.6333 65.4641 0.7427 Q64.7375 -0.1479 63.3156 -0.1479 Q61.8937 -0.1479 61.1516 0.7505 Q60.4094 1.6489 60.4094 3.3677 Z\"/></g><g transform=\"translate(66,46)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M33.3518 -2.2145 L33.795 -1.983 L33.2985 -1.9242\"/><path style=\"fill:none;\" d=\"M4.0547 -41.8269 L3.978 -42.321 L3.4863 -42.2303\"/><path style=\"fill:none;\" d=\"M9.3285 0.9162 L8.832 0.975 L8.3597 0.8108\"/><path style=\"fill:none;\" d=\"M-18.1803 -38.2357 L-18.672 -38.145 L-18.625 -37.6472\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C10H16O/c1-9(2)7-4-5-10(9,3)8(11)6-7/h7H,4-6H2,1-3H3",
+    "inchiKey": "InChIKey=DSSYKIVIOFKYAU-UHFFFAOYSA-N",
+    "smile": "CC12C(C)(C)C(CC1=O)CC2",
+    "canonicalSmile": "O=C1CC2CCC1(C)C2(C)C",
+    "molecularFormula": "C<sub>10</sub>H<sub>16</sub>O",
+    "molecularMass": "152.23",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "204 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "179 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.992 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Bicyclo[2.2.1]heptan-2-one, 1,7,7-trimethyl-",
+        "Camphor",
+        "1,7,7-Trimethylbicyclo[2.2.1]heptan-2-one",
+        "2-Bornanone",
+        "1,7,7-Trimethylbicyclo[2.2.1]-2-heptanone",
+        "Root bark oil",
+        "Spirit of camphor",
+        "1,7,7-Trimethylnorcamphor",
+        "2-Camphanone",
+        "Alphanon",
+        "(\u00b1)-Camphor",
+        "<em>dl</em>-Camphor",
+        "<span class=\"text-smallcaps\">DL</span>-Camphor",
+        "Racemic camphor",
+        "Borneo camphor",
+        "HCXL 8899",
+        "MeSH ID: D002164"
+    ],
+    "replacedRns": [
+        "8013-55-6",
+        "8022-77-3",
+        "21368-68-3",
+        "48113-22-0"
+    ],
+    "hasMolfile": true
+}

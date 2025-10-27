@@ -1,0 +1,107 @@
+{
+    "uri": "substance/pt/10049044",
+    "rn": "10049-04-4",
+    "name": "Chlorine dioxide",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"11\" width=\"78\" viewBox=\"0 0 78 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(41,8)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-24.0625\" x1=\"-6.418\" style=\"fill:none;\"/><line y2=\"1.75\" y1=\"1.75\" x2=\"24.0625\" x1=\"6.418\" style=\"fill:none;\"/><line y2=\"-1.75\" y1=\"-1.75\" x2=\"24.0625\" x1=\"6.418\" style=\"fill:none;\"/></g><g transform=\"translate(41,8)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-0.3086 -3.3594 Q-1.7148 -3.3594 -2.5352 -2.4219 Q-3.3555 -1.4844 -3.3555 0.1562 Q-3.3555 1.8281 -2.5664 2.75 Q-1.7773 3.6719 -0.3242 3.6719 Q0.582 3.6719 1.7227 3.3438 L1.7227 4.2188 Q0.832 4.5625 -0.4648 4.5625 Q-2.3555 4.5625 -3.3867 3.4062 Q-4.418 2.25 -4.418 0.1406 Q-4.418 -1.1875 -3.9258 -2.1797 Q-3.4336 -3.1719 -2.4961 -3.7109 Q-1.5586 -4.25 -0.293 -4.25 Q1.0508 -4.25 2.0664 -3.7656 L1.6445 -2.9062 Q0.6602 -3.3594 -0.3086 -3.3594 ZM4.418 4.4375 L3.4492 4.4375 L3.4492 -4.6875 L4.418 -4.6875 L4.418 4.4375 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M-26.0625 -0.0703 Q-26.0625 1.9922 -27.1016 3.1719 Q-28.1406 4.3516 -29.9844 4.3516 Q-31.875 4.3516 -32.9062 3.1875 Q-33.9375 2.0234 -33.9375 -0.0859 Q-33.9375 -2.1797 -32.9062 -3.3281 Q-31.875 -4.4766 -29.9844 -4.4766 Q-28.125 -4.4766 -27.0938 -3.3047 Q-26.0625 -2.1328 -26.0625 -0.0703 ZM-32.8906 -0.0703 Q-32.8906 1.6641 -32.1484 2.5703 Q-31.4062 3.4766 -29.9844 3.4766 Q-28.5625 3.4766 -27.8359 2.5781 Q-27.1094 1.6797 -27.1094 -0.0703 Q-27.1094 -1.8047 -27.8359 -2.6953 Q-28.5625 -3.5859 -29.9844 -3.5859 Q-31.4062 -3.5859 -32.1484 -2.6875 Q-32.8906 -1.7891 -32.8906 -0.0703 Z\"/><circle style=\"fill:black; stroke:none;\" r=\"1\" cy=\"0\" cx=\"-37.4141\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M33.9375 -0.0703 Q33.9375 1.9922 32.8984 3.1719 Q31.8594 4.3516 30.0156 4.3516 Q28.125 4.3516 27.0938 3.1875 Q26.0625 2.0234 26.0625 -0.0859 Q26.0625 -2.1797 27.0938 -3.3281 Q28.125 -4.4766 30.0156 -4.4766 Q31.875 -4.4766 32.9062 -3.3047 Q33.9375 -2.1328 33.9375 -0.0703 ZM27.1094 -0.0703 Q27.1094 1.6641 27.8516 2.5703 Q28.5938 3.4766 30.0156 3.4766 Q31.4375 3.4766 32.1641 2.5781 Q32.8906 1.6797 32.8906 -0.0703 Q32.8906 -1.8047 32.1641 -2.6953 Q31.4375 -3.5859 30.0156 -3.5859 Q28.5938 -3.5859 27.8516 -2.6875 Q27.1094 -1.7891 27.1094 -0.0703 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "",
+    "inchiKey": "",
+    "smile": "",
+    "canonicalSmile": "",
+    "molecularFormula": "ClO<sub>2</sub>",
+    "molecularMass": "",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "11 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-59 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.6 g/cm\u00b3 @ Temp: 0 \u00b0C",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Chlorine oxide (ClO<sub>2</sub>)",
+        "Chlorine dioxide",
+        "Chlorine(IV) oxide",
+        "Chlorine peroxide",
+        "Chloroperoxyl",
+        "Doxcide 50",
+        "Chloryl radical",
+        "Anthium Dioxcide",
+        "Alcide",
+        "EZ Flow",
+        "Purogene",
+        "Alcide allay",
+        "Biologen",
+        "Biotalk",
+        "Oslon",
+        "Anthium 200",
+        "Carnelron",
+        "Dura Klor",
+        "Diklor",
+        "Chlorine dioxide (OClO)",
+        "Chlorine dioxide radical",
+        "RenNew D",
+        "Aqua Care",
+        "RetarDEX",
+        "RetarDEX (oxidizing agent)",
+        "Oxine",
+        "Biosukegawa 1000",
+        "Purite",
+        "Dioxiclear",
+        "Oxine (bactericide)",
+        "OcuPure",
+        "Clidox",
+        "MicroClear",
+        "Vibrex",
+        "Luxianfeng",
+        "Selectrocide",
+        "FermaSure",
+        "Clidox-S",
+        "Zns-Clordioxy",
+        "Ar-Dez Sniper"
+    ],
+    "replacedRns": [
+        "1333-81-9",
+        "24518-47-6",
+        "56310-06-6",
+        "69049-77-0",
+        "70134-37-1",
+        "72061-90-6",
+        "74296-11-0",
+        "77546-17-9",
+        "77546-18-0",
+        "93085-22-4",
+        "155808-17-6",
+        "744149-53-9",
+        "807261-60-5",
+        "1002158-67-9",
+        "1014743-76-0",
+        "1018807-91-4",
+        "1428979-52-5",
+        "2511304-83-7",
+        "2511308-12-4"
+    ],
+    "hasMolfile": true
+}

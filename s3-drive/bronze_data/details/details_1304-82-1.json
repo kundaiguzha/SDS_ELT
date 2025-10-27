@@ -1,0 +1,60 @@
+{
+    "uri": "substance/pt/1304821",
+    "rn": "1304-82-1",
+    "name": "Bismuth telluride",
+    "images": [],
+    "inchi": "",
+    "inchiKey": "",
+    "smile": "",
+    "canonicalSmile": "",
+    "molecularFormula": "Bi<sub>2</sub>Te<sub>3</sub>",
+    "molecularMass": "",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "1172 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "588 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "7.7 g/cm\u00b3",
+            "sourceNumber": 3
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "document/pt/document/21199987",
+            "sourceNumber": 1,
+            "source": "Ustyugov, G. P.; Izvestiya Akademii Nauk SSSR, Neorganicheskie Materialy, (1969), 5(1), 166-7, CAplus"
+        },
+        {
+            "docUri": "document/pt/document/31514243",
+            "sourceNumber": 2,
+            "source": "Mastrovito, Christine; Journal of Solid State Chemistry, (2007), 180(11), 3262-3270, CAplus"
+        },
+        {
+            "docUri": "document/pt/document/51124005",
+            "sourceNumber": 3,
+            "source": "Yoo, Chung-Yul; Energy (Oxford, United Kingdom), (2018), 152, 834-839, CAplus"
+        }
+    ],
+    "synonyms": [
+        "Bismuth telluride (Bi<sub>2</sub>Te<sub>3</sub>)",
+        "Bismuth sesquitelluride",
+        "Bismuth telluride",
+        "Bismuth(3+) telluride",
+        "Dibismuth tritelluride"
+    ],
+    "replacedRns": [
+        "1269232-64-5",
+        "2097007-51-5",
+        "2227602-46-0",
+        "2323616-59-5"
+    ],
+    "hasMolfile": false
+}

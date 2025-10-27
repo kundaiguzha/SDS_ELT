@@ -1,0 +1,58 @@
+{
+    "uri": "substance/pt/105464",
+    "rn": "105-46-4",
+    "name": "<em>sec</em>-Butyl acetate",
+    "images": [
+        "<svg width=\"136\" viewBox=\"0 0 136 60\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"60\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"136\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"60\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"136\" viewBox=\"0 0 136 60\" style=\"fill:black;\" height=\"60\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(68,30)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-19.3214\" y1=\"-7.5\" x2=\"-7.4846\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"38.97\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"22.5\" y1=\"-7.5\" x2=\"12.99\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-19.3112\" x2=\"-38.97\" x1=\"-18.513\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"64.953\" x1=\"38.97\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"-64.953\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5103\" x2=\"-40.72\" x1=\"-40.72\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-8.5104\" x2=\"-37.22\" x1=\"-37.22\" style=\"fill:none;\"/></g><g transform=\"translate(68,30)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-9.0525 -22.5703 Q-9.0525 -20.5078 -10.0916 -19.3281 Q-11.1306 -18.1484 -12.9744 -18.1484 Q-14.865 -18.1484 -15.8962 -19.3125 Q-16.9275 -20.4766 -16.9275 -22.5859 Q-16.9275 -24.6797 -15.8962 -25.8281 Q-14.865 -26.9766 -12.9744 -26.9766 Q-11.115 -26.9766 -10.0837 -25.8047 Q-9.0525 -24.6328 -9.0525 -22.5703 ZM-15.8806 -22.5703 Q-15.8806 -20.8359 -15.1384 -19.9297 Q-14.3962 -19.0234 -12.9744 -19.0234 Q-11.5525 -19.0234 -10.8259 -19.9219 Q-10.0994 -20.8203 -10.0994 -22.5703 Q-10.0994 -24.3047 -10.8259 -25.1953 Q-11.5525 -26.0859 -12.9744 -26.0859 Q-14.3962 -26.0859 -15.1384 -25.1875 Q-15.8806 -24.2891 -15.8806 -22.5703 Z\"/></g><g transform=\"translate(68,30)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M38.537 -22.25 L38.97 -22.5 L39.403 -22.25\"/><path style=\"fill:none;\" d=\"M-38.537 -7.75 L-38.97 -7.5 L-39.403 -7.75\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M-35.0325 22.4297 Q-35.0325 24.4922 -36.0716 25.6719 Q-37.1106 26.8516 -38.9544 26.8516 Q-40.845 26.8516 -41.8763 25.6875 Q-42.9075 24.5234 -42.9075 22.4141 Q-42.9075 20.3203 -41.8763 19.1719 Q-40.845 18.0234 -38.9544 18.0234 Q-37.095 18.0234 -36.0638 19.1953 Q-35.0325 20.3672 -35.0325 22.4297 ZM-41.8606 22.4297 Q-41.8606 24.1641 -41.1184 25.0703 Q-40.3763 25.9766 -38.9544 25.9766 Q-37.5325 25.9766 -36.8059 25.0781 Q-36.0794 24.1797 -36.0794 22.4297 Q-36.0794 20.6953 -36.8059 19.8047 Q-37.5325 18.9141 -38.9544 18.9141 Q-40.3763 18.9141 -41.1184 19.8125 Q-41.8606 20.7109 -41.8606 22.4297 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C6H12O2/c1-4-5(2)8-6(3)7/h5H,4H2,1-3H3",
+    "inchiKey": "InChIKey=DCKVNWZUADLDEH-UHFFFAOYSA-N",
+    "smile": "C(OC(C)=O)(CC)C",
+    "canonicalSmile": "O=C(OC(C)CC)C",
+    "molecularFormula": "C<sub>6</sub>H<sub>12</sub>O<sub>2</sub>",
+    "molecularMass": "116.16",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "112 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-98.9 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.8748 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Acetic acid, 1-methylpropyl ester",
+        "<em>sec</em>-Butyl alcohol acetate",
+        "Acetic acid, <em>sec</em>-butyl ester",
+        "<em>sec</em>-Butyl alcohol, ester with AcOH",
+        "<em>sec</em>-Butyl acetate",
+        "2-Butyl acetate",
+        "1-Methylpropyl acetate",
+        "2-Acetoxybutane",
+        "(\u00b1)-<em>sec</em>-Butyl acetate",
+        "(\u00b1)-2-Butyl acetate",
+        "NSC 8034",
+        "<em>sec</em>-Butyl ethanoate",
+        "Ultrasolve M 1200",
+        "Acetic acid sec-butyl ester"
+    ],
+    "replacedRns": [
+        "116698-48-7"
+    ],
+    "hasMolfile": true
+}

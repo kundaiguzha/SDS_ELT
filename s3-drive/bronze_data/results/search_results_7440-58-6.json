@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "7440-58-6",
+            "name": "Hafnium",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"41\" width=\"18\" viewBox=\"0 0 18 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(9,8)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M0.3857 4.4688 L-0.6143 4.4688 L-0.6143 0.4375 L-5.1299 0.4375 L-5.1299 4.4688 L-6.1299 4.4688 L-6.1299 -4.0938 L-5.1299 -4.0938 L-5.1299 -0.4531 L-0.6143 -0.4531 L-0.6143 -4.0938 L0.3857 -4.0938 L0.3857 4.4688 ZM5.4736 -1.2031 L3.8486 -1.2031 L3.8486 4.4688 L2.8643 4.4688 L2.8643 -1.2031 L1.7236 -1.2031 L1.7236 -1.6406 L2.8643 -1.9844 L2.8643 -2.3438 Q2.8643 -4.7188 4.9424 -4.7188 Q5.4424 -4.7188 6.1299 -4.5156 L5.8799 -3.7344 Q5.3174 -3.9062 4.9268 -3.9062 Q4.3643 -3.9062 4.1064 -3.5391 Q3.8486 -3.1719 3.8486 -2.375 L3.8486 -1.9531 L5.4736 -1.9531 L5.4736 -1.2031 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "uri": "substance/pt/7440360",
+    "rn": "7440-36-0",
+    "name": "Antimony",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"40\" width=\"19\" viewBox=\"0 0 19 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(9,8)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M-0.9336 2.1562 Q-0.9336 3.2812 -1.7539 3.9219 Q-2.5742 4.5625 -3.9805 4.5625 Q-5.5117 4.5625 -6.3242 4.1562 L-6.3242 3.2031 Q-5.793 3.4219 -5.1758 3.5547 Q-4.5586 3.6875 -3.9492 3.6875 Q-2.9492 3.6875 -2.4492 3.3047 Q-1.9492 2.9219 -1.9492 2.25 Q-1.9492 1.8125 -2.1289 1.5234 Q-2.3086 1.2344 -2.7227 0.9922 Q-3.1367 0.75 -3.9961 0.4531 Q-5.1836 0.0312 -5.6992 -0.5547 Q-6.2148 -1.1406 -6.2148 -2.0938 Q-6.2148 -3.0781 -5.4727 -3.6641 Q-4.7305 -4.25 -3.4961 -4.25 Q-2.2305 -4.25 -1.1523 -3.7812 L-1.4648 -2.9219 Q-2.5273 -3.3594 -3.5273 -3.3594 Q-4.3242 -3.3594 -4.7695 -3.0234 Q-5.2148 -2.6875 -5.2148 -2.0781 Q-5.2148 -1.6406 -5.0508 -1.3516 Q-4.8867 -1.0625 -4.4961 -0.8281 Q-4.1055 -0.5938 -3.293 -0.2969 Q-1.9492 0.1719 -1.4414 0.7266 Q-0.9336 1.2812 -0.9336 2.1562 ZM3.6523 -2.0938 Q4.918 -2.0938 5.6211 -1.2266 Q6.3242 -0.3594 6.3242 1.2188 Q6.3242 2.7969 5.6211 3.6797 Q4.918 4.5625 3.6523 4.5625 Q3.0273 4.5625 2.5117 4.3281 Q1.9961 4.0938 1.6367 3.6094 L1.5742 3.6094 L1.3711 4.4375 L0.668 4.4375 L0.668 -4.6875 L1.6367 -4.6875 L1.6367 -2.4688 Q1.6367 -1.7188 1.5898 -1.125 L1.6367 -1.125 Q2.3242 -2.0938 3.6523 -2.0938 ZM3.5117 -1.2812 Q2.5273 -1.2812 2.082 -0.7109 Q1.6367 -0.1406 1.6367 1.2188 Q1.6367 2.5781 2.0898 3.1562 Q2.543 3.7344 3.543 3.7344 Q4.4336 3.7344 4.8711 3.0859 Q5.3086 2.4375 5.3086 1.2031 Q5.3086 -0.0469 4.8711 -0.6641 Q4.4336 -1.2812 3.5117 -1.2812 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/Sb",
+    "inchiKey": "InChIKey=WATWJIUSRGPENY-UHFFFAOYSA-N",
+    "smile": "[Sb]",
+    "canonicalSmile": "[Sb]",
+    "molecularFormula": "Sb",
+    "molecularMass": "121.76",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "1635 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "630 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "6.684 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Antimony",
+        "C.I. 77050",
+        "Antimony black",
+        "Stibium",
+        "Antimony element",
+        "SBE 03PB",
+        "MeSH ID: D000965",
+        "SS-A 07",
+        "Metal-P"
+    ],
+    "replacedRns": [
+        "117011-47-9",
+        "73063-67-9"
+    ],
+    "hasMolfile": true
+}

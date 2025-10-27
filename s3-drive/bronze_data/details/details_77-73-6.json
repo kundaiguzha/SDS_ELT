@@ -1,0 +1,74 @@
+{
+    "uri": "substance/pt/77736",
+    "rn": "77-73-6",
+    "name": "Dicyclopentadiene",
+    "images": [
+        "<svg width=\"105\" viewBox=\"0 0 105 67\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"67\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"105\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"67\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"105\" viewBox=\"0 0 105 67\" style=\"fill:black;\" height=\"67\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(52,34)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"15\" y1=\"-15\" x2=\"2.817\" x1=\"2.817\" style=\"fill:none;\"/><line y2=\"-30\" y1=\"-15\" x2=\"-22.983\" x1=\"2.817\" style=\"fill:none;\"/><line y2=\"-24.27\" y1=\"-15\" x2=\"31.347\" x1=\"2.817\" style=\"fill:none;\"/><line y2=\"30\" y1=\"15\" x2=\"-22.983\" x1=\"2.817\" style=\"fill:none;\"/><line y2=\"24.27\" y1=\"15\" x2=\"31.347\" x1=\"2.817\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-30\" x2=\"-32.181\" x1=\"-22.983\" style=\"fill:none;\"/><line y2=\"-15\" y1=\"-30\" x2=\"-48.981\" x1=\"-22.983\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-24.27\" x2=\"48.981\" x1=\"31.347\" style=\"fill:none;\"/><line y2=\"0\" y1=\"30\" x2=\"-32.181\" x1=\"-22.983\" style=\"fill:none;\"/><line y2=\"15\" y1=\"30\" x2=\"-48.981\" x1=\"-22.983\" style=\"fill:none;\"/><line y2=\"0\" y1=\"24.27\" x2=\"48.981\" x1=\"31.347\" style=\"fill:none;\"/><line y2=\"-0.4225\" y1=\"20.5779\" x2=\"44.9617\" x1=\"29.7033\" style=\"fill:none;\"/><line y2=\"15\" y1=\"-15\" x2=\"-48.981\" x1=\"-48.981\" style=\"fill:none;\"/><line y2=\"12.9793\" y1=\"-12.9793\" x2=\"-45.481\" x1=\"-45.481\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-22.5507 -29.7487 L-22.983 -30 L-23.4161 -29.7501\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M30.8715 -24.1155 L31.347 -24.27 L31.6409 -23.8655\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-23.4161 29.7501 L-22.983 30 L-22.5507 29.7487\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M30.8715 24.1155 L31.347 24.27 L31.6409 23.8655\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-32.0344 -0.478 L-32.181 0 L-32.0344 0.478\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-48.5479 -15.2499 L-48.981 -15 L-48.981 -14.5\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M48.6871 -0.4045 L48.981 0 L48.6871 0.4045\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-48.5479 15.2499 L-48.981 15 L-48.981 14.5\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C10H12/c1-2-9-7-4-5-8(6-7)10(9)3-1/h1-2,4-5,7-10H,3,6H2",
+    "inchiKey": "InChIKey=HECLRDQVFMWTQS-UHFFFAOYSA-N",
+    "smile": "C12C(C3CC1C=C3)C=CC2",
+    "canonicalSmile": "C1=CC2C3C=CC(C3)C2C1",
+    "molecularFormula": "C<sub>10</sub>H<sub>12</sub>",
+    "molecularMass": "132.20",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "64-65 \u00b0C @ Press: 14 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "32 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.9302 g/cm\u00b3 @ Temp: 35 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "4,7-Methano-1<em>H</em>-indene, 3a,4,7,7a-tetrahydro-",
+        "4,7-Methanoindene, 3a,4,7,7a-tetrahydro-",
+        "3a,4,7,7a-Tetrahydro-4,7-methano-1<em>H</em>-indene",
+        "Bicyclopentadiene",
+        "Biscyclopentadiene",
+        "3a,4,7,7a-Tetrahydro-4,7-methanoindene",
+        "Dicyclopentadiene",
+        "Cyclopentadiene dimer",
+        "Tricyclo[5.2.1.0<sup>2,6</sup>]deca-3,8-diene",
+        "NSC 7352",
+        "DCPD 103",
+        "Tricyclo[4.3.1.0<sup>2,5</sup>]deca-3,7-diene",
+        "Prometa XP 100",
+        "Ultrene",
+        "Tricyclodecadiene",
+        "DCPD",
+        "Ultrene 99",
+        "Ultrene DCPD",
+        "Tricyclo[4.3.0.1<sup>2,5</sup>]deca-3,7-diene",
+        "3<em>a</em>,4,7,7<em>a</em>-Tetrahydro-4,7-methanoindene",
+        "Ultrene 97",
+        "Ultrene 99X",
+        "Ultrene 99-6",
+        "KDCPD 130",
+        "SL 6905",
+        "DCP"
+    ],
+    "replacedRns": [
+        "45737-84-6",
+        "54335-17-0",
+        "107760-16-7",
+        "275363-11-6",
+        "1910068-41-5"
+    ],
+    "hasMolfile": true
+}

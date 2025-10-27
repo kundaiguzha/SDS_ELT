@@ -1,0 +1,66 @@
+{
+    "uri": "substance/pt/76448",
+    "rn": "76-44-8",
+    "name": "Heptachlor",
+    "images": [
+        "<svg width=\"159\" viewBox=\"0 0 159 134\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"134\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"159\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"134\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"159\" viewBox=\"0 0 159 134\" style=\"fill:black;\" height=\"134\" class=\"cas-substance-single-component-image\"><svg><g><clipPath id=\"clipPath_d1c40a3ec7bc40dbbf5ff2eb349f1f991\" clipPathUnits=\"userSpaceOnUse\"><path d=\"M-19.3658 -16.084 L-12.1687 16.7026 L-18.0292 17.989 L-25.2263 -14.7976 L-19.3658 -16.084 ZM-43.4244 -37.0381 L-60.5477 -0.8885 L-7.4976 24.2401 L9.6257 -11.9095 L-43.4244 -37.0381 Z\"/></clipPath><g transform=\"translate(79,65)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"4.56\" y1=\"13.6755\" x2=\"-2.325\" x1=\"19.3401\" style=\"fill:none;\"/><line y2=\"-17.358\" y1=\"-39.9992\" x2=\"-48.597\" x1=\"-54.157\" style=\"fill:none;\"/><line y2=\"-17.358\" y1=\"-3.2572\" x2=\"-48.597\" x1=\"-65.8707\" style=\"fill:none;\"/><line y2=\"33.408\" y1=\"55.311\" x2=\"-0.318\" x1=\"8.1557\" style=\"fill:none;\"/><line y2=\"-25.314\" y1=\"-13.5613\" x2=\"45.858\" x1=\"66.2137\" style=\"fill:none;\"/><line y2=\"-11.778\" y1=\"-33.6902\" x2=\"-21.492\" x1=\"-29.103\" style=\"fill:none;\"/><line y2=\"13.683\" y1=\"23.5769\" x2=\"-15.903\" x1=\"-36.7886\" style=\"fill:none;\"/><line y2=\"-13.11\" y1=\"4.56\" x2=\"18.45\" x1=\"-2.325\" style=\"fill:none;\"/><line y2=\"-17.358\" y1=\"4.56\" x2=\"-48.597\" x1=\"-2.325\" style=\"fill:none; clip-path:url(#clipPath_d1c40a3ec7bc40dbbf5ff2eb349f1f991);\"/><line y2=\"33.408\" y1=\"4.56\" x2=\"-0.318\" x1=\"-2.325\" style=\"fill:none;\"/><line y2=\"-35.406\" y1=\"-13.11\" x2=\"-1.623\" x1=\"18.45\" style=\"fill:none;\"/><line y2=\"-25.314\" y1=\"-13.11\" x2=\"45.858\" x1=\"18.45\" style=\"fill:none;\"/><line y2=\"-11.778\" y1=\"-17.358\" x2=\"-21.492\" x1=\"-48.597\" style=\"fill:none;\"/><line y2=\"13.683\" y1=\"33.408\" x2=\"-15.903\" x1=\"-0.318\" style=\"fill:none;\"/><line y2=\"13.0987\" y1=\"24.3995\" x2=\"-11.904\" x1=\"-2.9751\" style=\"fill:none;\"/><line y2=\"-11.778\" y1=\"-35.406\" x2=\"-21.492\" x1=\"-1.623\" style=\"fill:none;\"/><line y2=\"-61.386\" y1=\"-35.406\" x2=\"13.377\" x1=\"-1.623\" style=\"fill:none;\"/><line y2=\"-55.149\" y1=\"-25.314\" x2=\"42.72\" x1=\"45.858\" style=\"fill:none;\"/><line y2=\"13.683\" y1=\"-11.778\" x2=\"-15.903\" x1=\"-21.492\" style=\"fill:none;\"/><line y2=\"-55.149\" y1=\"-61.386\" x2=\"42.72\" x1=\"13.377\" style=\"fill:none;\"/><line y2=\"-52.1456\" y1=\"-57.5424\" x2=\"40.0157\" x1=\"14.6259\" style=\"fill:none;\"/></g><g transform=\"translate(79,65)\" style=\"fill:rgb(0,138,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,138,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M25.0174 12.8346 Q23.6112 12.8346 22.7908 13.7721 Q21.9705 14.7096 21.9705 16.3503 Q21.9705 18.0221 22.7596 18.944 Q23.5487 19.8659 25.0018 19.8659 Q25.908 19.8659 27.0487 19.5378 L27.0487 20.4128 Q26.158 20.7565 24.8612 20.7565 Q22.9705 20.7565 21.9393 19.6003 Q20.908 18.444 20.908 16.3346 Q20.908 15.0065 21.4002 14.0143 Q21.8924 13.0221 22.8299 12.4831 Q23.7674 11.944 25.033 11.944 Q26.3768 11.944 27.3924 12.4284 L26.9705 13.2878 Q25.9862 12.8346 25.0174 12.8346 ZM29.744 20.6315 L28.7752 20.6315 L28.7752 11.5065 L29.744 11.5065 L29.744 20.6315 Z\"/><path style=\"stroke:none;\" d=\"M-56.0606 -49.8534 Q-57.4668 -49.8534 -58.2872 -48.9159 Q-59.1075 -47.9784 -59.1075 -46.3377 Q-59.1075 -44.6659 -58.3184 -43.744 Q-57.5293 -42.8221 -56.0762 -42.8221 Q-55.17 -42.8221 -54.0293 -43.1502 L-54.0293 -42.2752 Q-54.92 -41.9315 -56.2168 -41.9315 Q-58.1075 -41.9315 -59.1387 -43.0877 Q-60.17 -44.244 -60.17 -46.3534 Q-60.17 -47.6815 -59.6778 -48.6737 Q-59.1856 -49.6659 -58.2481 -50.2049 Q-57.3106 -50.744 -56.045 -50.744 Q-54.7012 -50.744 -53.6856 -50.2596 L-54.1075 -49.4002 Q-55.0918 -49.8534 -56.0606 -49.8534 ZM-51.334 -42.0565 L-52.3028 -42.0565 L-52.3028 -51.1815 L-51.334 -51.1815 L-51.334 -42.0565 Z\"/><path style=\"stroke:none;\" d=\"M-72.1466 -1.7454 Q-73.5528 -1.7454 -74.3732 -0.8079 Q-75.1935 0.1296 -75.1935 1.7703 Q-75.1935 3.4421 -74.4044 4.364 Q-73.6153 5.2859 -72.1622 5.2859 Q-71.256 5.2859 -70.1153 4.9578 L-70.1153 5.8328 Q-71.006 6.1765 -72.3028 6.1765 Q-74.1935 6.1765 -75.2247 5.0203 Q-76.256 3.864 -76.256 1.7546 Q-76.256 0.4265 -75.7638 -0.5657 Q-75.2716 -1.5579 -74.3341 -2.0969 Q-73.3966 -2.636 -72.131 -2.636 Q-70.7872 -2.636 -69.7716 -2.1516 L-70.1935 -1.2922 Q-71.1778 -1.7454 -72.1466 -1.7454 ZM-67.42 6.0515 L-68.3888 6.0515 L-68.3888 -3.0735 L-67.42 -3.0735 L-67.42 6.0515 Z\"/><path style=\"stroke:none;\" d=\"M10.1974 58.0266 Q8.7912 58.0266 7.9708 58.9641 Q7.1505 59.9016 7.1505 61.5423 Q7.1505 63.2141 7.9396 64.136 Q8.7287 65.0579 10.1818 65.0579 Q11.088 65.0579 12.2287 64.7298 L12.2287 65.6048 Q11.338 65.9485 10.0412 65.9485 Q8.1505 65.9485 7.1193 64.7923 Q6.088 63.636 6.088 61.5266 Q6.088 60.1985 6.5802 59.2063 Q7.0724 58.2141 8.0099 57.6751 Q8.9474 57.136 10.213 57.136 Q11.5568 57.136 12.5724 57.6204 L12.1505 58.4798 Q11.1662 58.0266 10.1974 58.0266 ZM14.924 65.8235 L13.9552 65.8235 L13.9552 56.6985 L14.924 56.6985 L14.924 65.8235 Z\"/><path style=\"stroke:none;\" d=\"M71.5294 -13.6734 Q70.1232 -13.6734 69.3028 -12.7359 Q68.4825 -11.7984 68.4825 -10.1578 Q68.4825 -8.4859 69.2716 -7.564 Q70.0607 -6.6421 71.5138 -6.6421 Q72.42 -6.6421 73.5607 -6.9703 L73.5607 -6.0953 Q72.67 -5.7515 71.3732 -5.7515 Q69.4825 -5.7515 68.4513 -6.9078 Q67.42 -8.064 67.42 -10.1734 Q67.42 -11.5015 67.9122 -12.4937 Q68.4044 -13.4859 69.3419 -14.0249 Q70.2794 -14.564 71.545 -14.564 Q72.8888 -14.564 73.9044 -14.0796 L73.4825 -13.2203 Q72.4982 -13.6734 71.5294 -13.6734 ZM76.256 -5.8765 L75.2872 -5.8765 L75.2872 -15.0015 L76.256 -15.0015 L76.256 -5.8765 Z\"/><path style=\"stroke:none;\" d=\"M-31.6436 -43.4754 Q-33.0498 -43.4754 -33.8702 -42.5379 Q-34.6905 -41.6004 -34.6905 -39.9598 Q-34.6905 -38.2879 -33.9014 -37.366 Q-33.1123 -36.4441 -31.6592 -36.4441 Q-30.753 -36.4441 -29.6123 -36.7723 L-29.6123 -35.8973 Q-30.503 -35.5535 -31.7998 -35.5535 Q-33.6905 -35.5535 -34.7217 -36.7098 Q-35.753 -37.866 -35.753 -39.9754 Q-35.753 -41.3035 -35.2608 -42.2957 Q-34.7686 -43.2879 -33.8311 -43.8269 Q-32.8936 -44.366 -31.628 -44.366 Q-30.2842 -44.366 -29.2686 -43.8816 L-29.6905 -43.0223 Q-30.6748 -43.4754 -31.6436 -43.4754 ZM-26.917 -35.6785 L-27.8858 -35.6785 L-27.8858 -44.8035 L-26.917 -44.8035 L-26.917 -35.6785 Z\"/><path style=\"stroke:none;\" d=\"M-43.3226 23.1666 Q-44.7288 23.1666 -45.5492 24.1041 Q-46.3695 25.0416 -46.3695 26.6822 Q-46.3695 28.3541 -45.5804 29.276 Q-44.7913 30.1979 -43.3382 30.1979 Q-42.432 30.1979 -41.2913 29.8697 L-41.2913 30.7447 Q-42.182 31.0885 -43.4788 31.0885 Q-45.3695 31.0885 -46.4007 29.9322 Q-47.432 28.776 -47.432 26.6666 Q-47.432 25.3385 -46.9398 24.3463 Q-46.4476 23.3541 -45.5101 22.8151 Q-44.5726 22.276 -43.307 22.276 Q-41.9632 22.276 -40.9476 22.7604 L-41.3695 23.6197 Q-42.3538 23.1666 -43.3226 23.1666 ZM-38.596 30.9635 L-39.5648 30.9635 L-39.5648 21.8385 L-38.596 21.8385 L-38.596 30.9635 Z\"/></g><g transform=\"translate(79,65)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-0.628 33.0157 L-0.318 33.408 L-0.1376 33.8743\"/><path style=\"fill:none;\" d=\"M-15.593 14.0753 L-15.903 13.683 L-16.0102 13.1946\"/><path style=\"fill:none;\" d=\"M13.127 -60.953 L13.377 -61.386 L13.8661 -61.282\"/><path style=\"fill:none;\" d=\"M42.7723 -54.6517 L42.72 -55.149 L42.2309 -55.253\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C10H5Cl7/c11-4-2-1-3-5(4)9(15)7(13)6(12)8(3,14)10(9,16)17/h1-5H",
+    "inchiKey": "InChIKey=FRCCEHPWNOQAEU-UHFFFAOYSA-N",
+    "smile": "ClC12C3C(C(Cl)(C1(Cl)Cl)C(Cl)=C2Cl)C=CC3Cl",
+    "canonicalSmile": "ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl",
+    "molecularFormula": "C<sub>10</sub>H<sub>5</sub>Cl<sub>7</sub>",
+    "molecularMass": "373.32",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "145 \u00b0C @ Press: 1.5 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "95-96 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.57 g/cm\u00b3 @ Temp: 9 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "4,7-Methano-1<em>H</em>-indene, 1,4,5,6,7,8,8-heptachloro-3a,4,7,7a-tetrahydro-",
+        "4,7-Methanoindene, 1,4,5,6,7,8,8-heptachloro-3a,4,7,7a-tetrahydro-",
+        "1,4,5,6,7,8,8-Heptachloro-3a,4,7,7a-tetrahydro-4,7-methano-1<em>H</em>-indene",
+        "E 3314",
+        "ENT 15,152",
+        "Heptachlor",
+        "1,4,5,6,7,8,8-Heptachloro-3a,4,7,7a-tetrahydro-4,7-methanoindene",
+        "1,4,5,6,7,10,10-Heptachloro-4,7,8,9-tetrahydro-4,7-methyleneindene",
+        "Velsicol 104",
+        "Agroceres",
+        "Heptachlorane",
+        "Rhodiachlor",
+        "3-Chlorochlordene",
+        "1,4,5,6,7,8,8-Heptachloro-3\u03b1,4,7,7\u03b1-tetrahydro-4,7-<em>endo</em>-methanoindene",
+        "Aahepta",
+        "GPKh",
+        "Hepta",
+        "Arbinex 30TN",
+        "Heptox",
+        "NSC 8930",
+        "MeSH ID: D006533"
+    ],
+    "replacedRns": [
+        "23720-59-4",
+        "37229-06-4"
+    ],
+    "hasMolfile": true
+}

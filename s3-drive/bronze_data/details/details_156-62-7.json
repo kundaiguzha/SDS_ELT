@@ -1,0 +1,57 @@
+{
+    "uri": "substance/pt/156627",
+    "rn": "156-62-7",
+    "name": "Calcium cyanamide",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 31\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"31\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"31\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"7\" width=\"85\" viewBox=\"0 0 85 16\" style=\"fill:black;\" height=\"16\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(49,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"-24.6484\" x1=\"0\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"24.6484\" x1=\"0\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"24.6484\" x1=\"0\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"24.6484\" x1=\"-0\" style=\"fill:none;\"/></g><g transform=\"translate(49,7)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-26.6484 4.1562 L-27.7891 4.1562 L-32.4766 -3.0312 L-32.5234 -3.0312 Q-32.4297 -1.7656 -32.4297 -0.7188 L-32.4297 4.1562 L-33.3516 4.1562 L-33.3516 -4.4062 L-32.2266 -4.4062 L-27.5547 2.75 L-27.5078 2.75 Q-27.5078 2.5938 -27.5547 1.7344 Q-27.6016 0.875 -27.5859 0.5 L-27.5859 -4.4062 L-26.6484 -4.4062 L-26.6484 4.1562 Z\"/><path style=\"stroke:none;\" d=\"M-39.1016 4.1562 L-40.1016 4.1562 L-40.1016 0.125 L-44.6172 0.125 L-44.6172 4.1562 L-45.6172 4.1562 L-45.6172 -4.4062 L-44.6172 -4.4062 L-44.6172 -0.7656 L-40.1016 -0.7656 L-40.1016 -4.4062 L-39.1016 -4.4062 L-39.1016 4.1562 Z\"/><path style=\"stroke:none;\" d=\"M-34.3516 5.9656 L-38.1016 5.9656 L-38.1016 5.4031 L-36.6016 3.8875 Q-35.9141 3.2 -35.6953 2.9031 Q-35.4766 2.6062 -35.3672 2.325 Q-35.2578 2.0437 -35.2578 1.7156 Q-35.2578 1.2625 -35.5312 0.9969 Q-35.8047 0.7312 -36.3047 0.7312 Q-36.6484 0.7312 -36.9688 0.8484 Q-37.2891 0.9656 -37.6797 1.2625 L-38.0234 0.825 Q-37.2422 0.1687 -36.3047 0.1687 Q-35.5078 0.1687 -35.0469 0.5828 Q-34.5859 0.9969 -34.5859 1.6844 Q-34.5859 2.2312 -34.8906 2.7625 Q-35.1953 3.2937 -36.0391 4.1062 L-37.2891 5.325 L-37.2891 5.3562 L-34.3516 5.3562 L-34.3516 5.9656 Z\"/><path style=\"stroke:none;\" d=\"M33.3516 4.1562 L32.2109 4.1562 L27.5234 -3.0312 L27.4766 -3.0312 Q27.5703 -1.7656 27.5703 -0.7188 L27.5703 4.1562 L26.6484 4.1562 L26.6484 -4.4062 L27.7734 -4.4062 L32.4453 2.75 L32.4922 2.75 Q32.4922 2.5938 32.4453 1.7344 Q32.3984 0.875 32.4141 0.5 L32.4141 -4.4062 L33.3516 -4.4062 L33.3516 4.1562 Z\"/></g></g></svg></svg><svg y=\"16\" x=\"42\" class=\"cas-substance-saf\"><svg y=\"5\" x=\"0\" width=\"4\" style=\"fill:black;\" height=\"4\" class=\"cas-substance-saf-dot\"><circle stroke=\"none\" r=\"2\" fill=\"black\" cy=\"2\" cx=\"2\"/></svg><svg y=\"0\" x=\"8\" width=\"19\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-saf-image\"><svg><g><g transform=\"translate(9,7)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M-2.1602 -3.5781 Q-3.5664 -3.5781 -4.3867 -2.6406 Q-5.207 -1.7031 -5.207 -0.0625 Q-5.207 1.6094 -4.418 2.5312 Q-3.6289 3.4531 -2.1758 3.4531 Q-1.2695 3.4531 -0.1289 3.125 L-0.1289 4 Q-1.0195 4.3438 -2.3164 4.3438 Q-4.207 4.3438 -5.2383 3.1875 Q-6.2695 2.0312 -6.2695 -0.0781 Q-6.2695 -1.4062 -5.7773 -2.3984 Q-5.2852 -3.3906 -4.3477 -3.9297 Q-3.4102 -4.4688 -2.1445 -4.4688 Q-0.8008 -4.4688 0.2148 -3.9844 L-0.207 -3.125 Q-1.1914 -3.5781 -2.1602 -3.5781 ZM5.5508 4.2188 L5.3477 3.2969 L5.3008 3.2969 Q4.832 3.9062 4.3555 4.125 Q3.8789 4.3438 3.1602 4.3438 Q2.207 4.3438 1.6602 3.8438 Q1.1133 3.3438 1.1133 2.4375 Q1.1133 0.5 4.2227 0.4062 L5.3164 0.375 L5.3164 -0.0312 Q5.3164 -0.7812 4.9961 -1.1406 Q4.6758 -1.5 3.957 -1.5 Q3.1445 -1.5 2.1445 -1.0156 L1.832 -1.7656 Q2.3164 -2.0156 2.8789 -2.1641 Q3.4414 -2.3125 4.0195 -2.3125 Q5.1602 -2.3125 5.7148 -1.8047 Q6.2695 -1.2969 6.2695 -0.1719 L6.2695 4.2188 L5.5508 4.2188 ZM3.3477 3.5312 Q4.2539 3.5312 4.7773 3.0312 Q5.3008 2.5312 5.3008 1.6406 L5.3008 1.0625 L4.3164 1.0938 Q3.1602 1.1406 2.6523 1.4609 Q2.1445 1.7812 2.1445 2.4531 Q2.1445 2.9844 2.457 3.2578 Q2.7695 3.5312 3.3477 3.5312 Z\"/></g></g></svg></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/CH2N2.Ca/c2-1-3;/h2H2;",
+    "inchiKey": "InChIKey=LHQWDZSUXOBDOJ-UHFFFAOYSA-N",
+    "smile": "C(N)#N.[Ca]",
+    "canonicalSmile": "[Ca].N#CN",
+    "molecularFormula": "CH<sub>2</sub>N<sub>2</sub>.Ca",
+    "molecularMass": "82.12",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "1340 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "2.29 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Cyanamide, calcium salt (1:1)",
+        "Calcium cyanamide",
+        "Calcium carbimide",
+        "Cyanamid",
+        "Lime nitrogen",
+        "Nitrogen lime",
+        "Nitrolim",
+        "Nitrolime",
+        "CCC",
+        "Alzodef",
+        "Cy-L 500",
+        "Calcium cyanamide (CaCN<sub>2</sub>)",
+        "Perlka",
+        "Cyanoiminocalcium"
+    ],
+    "replacedRns": [
+        "1015936-91-0",
+        "1202864-94-5",
+        "1203558-43-3",
+        "1215336-73-4",
+        "2195408-26-3"
+    ],
+    "hasMolfile": true
+}

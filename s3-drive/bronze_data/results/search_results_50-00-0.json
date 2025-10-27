@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "50-00-0",
+            "name": "Formaldehyde",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"30\" width=\"40\" viewBox=\"0 0 40 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(18,9)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"9.0625\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"9.0625\" x1=\"-15\" style=\"fill:none;\"/></g><g transform=\"translate(18,7.25)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M18.9375 -0.0703 Q18.9375 1.9922 17.8984 3.1719 Q16.8594 4.3516 15.0156 4.3516 Q13.125 4.3516 12.0938 3.1875 Q11.0625 2.0234 11.0625 -0.0859 Q11.0625 -2.1797 12.0938 -3.3281 Q13.125 -4.4766 15.0156 -4.4766 Q16.875 -4.4766 17.9062 -3.3047 Q18.9375 -2.1328 18.9375 -0.0703 ZM12.1094 -0.0703 Q12.1094 1.6641 12.8516 2.5703 Q13.5938 3.4766 15.0156 3.4766 Q16.4375 3.4766 17.1641 2.5781 Q17.8906 1.6797 17.8906 -0.0703 Q17.8906 -1.8047 17.1641 -2.6953 Q16.4375 -3.5859 15.0156 -3.5859 Q13.5938 -3.5859 12.8516 -2.6875 Q12.1094 -1.7891 12.1094 -0.0703 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

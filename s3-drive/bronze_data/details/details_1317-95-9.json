@@ -1,0 +1,22 @@
+{
+    "uri": "substance/pt/1317959",
+    "rn": "1317-95-9",
+    "name": "Tripoli",
+    "images": [],
+    "inchi": "",
+    "inchiKey": "",
+    "smile": "",
+    "canonicalSmile": "",
+    "molecularFormula": "Unspecified",
+    "molecularMass": "",
+    "experimentalProperties": [],
+    "propertyCitations": [],
+    "synonyms": [
+        "Tripoli",
+        "Sedimentary rocks, tripoli"
+    ],
+    "replacedRns": [
+        "12421-13-5"
+    ],
+    "hasMolfile": false
+}

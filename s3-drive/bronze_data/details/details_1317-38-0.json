@@ -1,0 +1,79 @@
+{
+    "uri": "substance/pt/1317380",
+    "rn": "1317-38-0",
+    "name": "Copper oxide (CuO)",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"26\" width=\"47\" viewBox=\"0 0 47 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(25,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"1.75\" y1=\"1.75\" x2=\"9.0625\" x1=\"-6.418\" style=\"fill:none;\"/><line y2=\"-1.75\" y1=\"-1.75\" x2=\"9.0625\" x1=\"-6.418\" style=\"fill:none;\"/><path style=\"stroke-linecap:square; stroke:none;\" d=\"M-17.4727 -3.5781 Q-18.8789 -3.5781 -19.6992 -2.6406 Q-20.5195 -1.7031 -20.5195 -0.0625 Q-20.5195 1.6094 -19.7305 2.5312 Q-18.9414 3.4531 -17.4883 3.4531 Q-16.582 3.4531 -15.4414 3.125 L-15.4414 4 Q-16.332 4.3438 -17.6289 4.3438 Q-19.5195 4.3438 -20.5508 3.1875 Q-21.582 2.0312 -21.582 -0.0781 Q-21.582 -1.4062 -21.0898 -2.3984 Q-20.5977 -3.3906 -19.6602 -3.9297 Q-18.7227 -4.4688 -17.457 -4.4688 Q-16.1133 -4.4688 -15.0977 -3.9844 L-15.5195 -3.125 Q-16.5039 -3.5781 -17.4727 -3.5781 ZM-12.793 -2.2031 L-12.793 1.9688 Q-12.793 2.75 -12.4414 3.1328 Q-12.0898 3.5156 -11.3242 3.5156 Q-10.3086 3.5156 -9.8477 2.9688 Q-9.3867 2.4219 -9.3867 1.1719 L-9.3867 -2.2031 L-8.418 -2.2031 L-8.418 4.2188 L-9.2148 4.2188 L-9.3555 3.3594 L-9.4023 3.3594 Q-9.6992 3.8281 -10.2305 4.0859 Q-10.7617 4.3438 -11.4492 4.3438 Q-12.6211 4.3438 -13.1992 3.7812 Q-13.7773 3.2188 -13.7773 2 L-13.7773 -2.2031 L-12.793 -2.2031 Z\"/></g><g transform=\"translate(25,7)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M18.9375 -0.0703 Q18.9375 1.9922 17.8984 3.1719 Q16.8594 4.3516 15.0156 4.3516 Q13.125 4.3516 12.0938 3.1875 Q11.0625 2.0234 11.0625 -0.0859 Q11.0625 -2.1797 12.0938 -3.3281 Q13.125 -4.4766 15.0156 -4.4766 Q16.875 -4.4766 17.9062 -3.3047 Q18.9375 -2.1328 18.9375 -0.0703 ZM12.1094 -0.0703 Q12.1094 1.6641 12.8516 2.5703 Q13.5938 3.4766 15.0156 3.4766 Q16.4375 3.4766 17.1641 2.5781 Q17.8906 1.6797 17.8906 -0.0703 Q17.8906 -1.8047 17.1641 -2.6953 Q16.4375 -3.5859 15.0156 -3.5859 Q13.5938 -3.5859 12.8516 -2.6875 Q12.1094 -1.7891 12.1094 -0.0703 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/Cu.O",
+    "inchiKey": "InChIKey=QPLDLSVMHZLSFG-UHFFFAOYSA-N",
+    "smile": "[Cu]=O",
+    "canonicalSmile": "O=[Cu]",
+    "molecularFormula": "CuO",
+    "molecularMass": "79.55",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "1326 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "6.315 g/cm\u00b3 @ Temp: 14 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Copper oxide (CuO)",
+        "C.I. 77403",
+        "Black copper oxide",
+        "C.I. Pigment Black 15",
+        "Copper Brown",
+        "Cupric oxide",
+        "Banacobru OL",
+        "Copper(II) oxide",
+        "Copper monoxide",
+        "Copper(2+) oxide",
+        "Copper monooxide",
+        "Copper(II) oxide (CuO)",
+        "Copper monoxide (CuO)",
+        "Copper oxide",
+        "Copporal",
+        "Copacaps",
+        "Coopers Permatrace Copper",
+        "NSC 83537",
+        "N 120",
+        "N 120 (oxide)",
+        "ET",
+        "Nanotek CuO",
+        "NanoActive CuO",
+        "BYK-LP x 20704",
+        "N 520",
+        "NanoArc U 1102DBE",
+        "Copinox Lamb",
+        "Nanotek CuO-C",
+        "YC",
+        "JCPDS 44-0706",
+        "NB 2",
+        "NB 2 (oxide)",
+        "FCO 500",
+        "ZG 3",
+        "DXN-KD 20",
+        "SC 428",
+        "Nanoox-CuO 0022",
+        "WSD-T 201",
+        "Metalon ICI 021",
+        "DXN-CU 05"
+    ],
+    "replacedRns": [
+        "185461-92-1"
+    ],
+    "hasMolfile": true
+}

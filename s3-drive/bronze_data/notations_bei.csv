@@ -1,0 +1,8 @@
+"Notation","Full Name","Description"
+"CARC","Carcinogenicity","Denotes carcinogenicity which is based on GHS categorisation including category 1A and 1B"
+"DSEN","Dermal Sensitisation","Potential to produce dermal sensitisation"
+"E","Particulate Matter Exception","The value is for particulate matter containing no asbestos and ≤ 1% crystalline silica"
+"B","Background","The determinant may be present in biological specimens collected from subjects who have not been occupationally exposed, at a concentration which could affect interpretation of the results. Such background concentrations are incorporated in the BEI value"
+"Nq","Non-quantitative","Biological monitoring should be considered for this compound based on the review; however, a specific BEI could not be determined due to insufficient data"
+"Ns","Non-specific","The determinant is non-specific, since it is also observed after exposure to other chemicals"
+"Sq","Semi-quantitative","Semi-quantitative biological monitoring notation"

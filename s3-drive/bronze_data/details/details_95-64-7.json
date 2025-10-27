@@ -1,0 +1,54 @@
+{
+    "uri": "substance/pt/95647",
+    "rn": "95-64-7",
+    "name": "3,4-Dimethylaniline",
+    "images": [
+        "<svg width=\"142\" viewBox=\"0 0 142 85\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"85\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"142\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"85\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"142\" viewBox=\"0 0 142 85\" style=\"fill:black;\" height=\"85\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(63,42)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"12.99\" y1=\"38.97\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"-12.99\" x2=\"-30\" x1=\"-60\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"-12.99\" x2=\"30\" x1=\"54.6484\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"12.99\" x2=\"-30\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-12.9901\" y1=\"9.49\" x2=\"-25.9585\" x1=\"-12.9793\" style=\"fill:none;\"/><line y2=\"12.99\" y1=\"12.99\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-12.99\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-12.99\" y1=\"12.99\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-12.9901\" y1=\"9.49\" x2=\"25.9585\" x1=\"12.9793\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-38.97\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-35.47\" y1=\"-35.47\" x2=\"12.9793\" x1=\"-12.9793\" style=\"fill:none;\"/><line y2=\"-38.97\" y1=\"-12.99\" x2=\"15\" x1=\"30\" style=\"fill:none;\"/></g><g transform=\"translate(63,42)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M63.3516 -8.8337 L62.2109 -8.8337 L57.5234 -16.0212 L57.4766 -16.0212 Q57.5703 -14.7556 57.5703 -13.7087 L57.5703 -8.8337 L56.6484 -8.8337 L56.6484 -17.3962 L57.7734 -17.3962 L62.4453 -10.24 L62.4922 -10.24 Q62.4922 -10.3962 62.4453 -11.2556 Q62.3984 -12.115 62.4141 -12.49 L62.4141 -17.3962 L63.3516 -17.3962 L63.3516 -8.8337 Z\"/><path style=\"stroke:none;\" d=\"M70.8672 -8.8337 L69.8672 -8.8337 L69.8672 -12.865 L65.3516 -12.865 L65.3516 -8.8337 L64.3516 -8.8337 L64.3516 -17.3962 L65.3516 -17.3962 L65.3516 -13.7556 L69.8672 -13.7556 L69.8672 -17.3962 L70.8672 -17.3962 L70.8672 -8.8337 Z\"/><path style=\"stroke:none;\" d=\"M75.6172 -7.0244 L71.8672 -7.0244 L71.8672 -7.5869 L73.3672 -9.1025 Q74.0547 -9.79 74.2734 -10.0869 Q74.4922 -10.3837 74.6016 -10.665 Q74.7109 -10.9462 74.7109 -11.2744 Q74.7109 -11.7275 74.4375 -11.9931 Q74.1641 -12.2587 73.6641 -12.2587 Q73.3203 -12.2587 73 -12.1416 Q72.6797 -12.0244 72.2891 -11.7275 L71.9453 -12.165 Q72.7266 -12.8212 73.6641 -12.8212 Q74.4609 -12.8212 74.9219 -12.4072 Q75.3828 -11.9931 75.3828 -11.3056 Q75.3828 -10.7587 75.0781 -10.2275 Q74.7734 -9.6962 73.9297 -8.8837 L72.6797 -7.665 L72.6797 -7.6337 L75.6172 -7.6337 L75.6172 -7.0244 Z\"/></g><g transform=\"translate(63,42)\" style=\"stroke-linecap:butt; font-size:8.4px; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M-15.25 12.557 L-15 12.99 L-15.25 13.423\"/><path style=\"fill:none;\" d=\"M-29.75 -12.557 L-30 -12.99 L-30.5 -12.99\"/><path style=\"fill:none;\" d=\"M14.5 12.99 L15 12.99 L15.25 12.557\"/><path style=\"fill:none;\" d=\"M-15.25 -38.537 L-15 -38.97 L-14.5 -38.97\"/><path style=\"fill:none;\" d=\"M29.75 -12.557 L30 -12.99 L30.5 -12.99\"/><path style=\"fill:none;\" d=\"M14.5 -38.97 L15 -38.97 L15.25 -38.537\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C8H11N/c1-6-3-4-8(9)5-7(6)2/h3-5H,9H2,1-2H3",
+    "inchiKey": "InChIKey=DOLQYFPDPKPQSS-UHFFFAOYSA-N",
+    "smile": "CC1=C(C)C=CC(N)=C1",
+    "canonicalSmile": "NC1=CC=C(C(=C1)C)C",
+    "molecularFormula": "C<sub>8</sub>H<sub>11</sub>N",
+    "molecularMass": "121.18",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "228 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "51 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.076 g/cm\u00b3 @ Temp: 18 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Benzenamine, 3,4-dimethyl-",
+        "3,4-Xylidine",
+        "3,4-Dimethylbenzenamine",
+        "3,4-Dimethylaniline",
+        "4-Amino-1,2-dimethylbenzene",
+        "3,4-Dimethylaminobenzene",
+        "1-Amino-3,4-dimethylbenzene",
+        "4-Amino-<em>o</em>-xylene",
+        "3,4-Xylylamine",
+        "3,4-Dimethylphenylamine",
+        "NSC 41800",
+        "NSC 7099"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

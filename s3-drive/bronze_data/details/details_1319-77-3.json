@@ -1,0 +1,55 @@
+{
+    "uri": "substance/pt/1319773",
+    "rn": "1319-77-3",
+    "name": "Cresol",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 149\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"149\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"149\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"9\" width=\"82\" viewBox=\"0 0 82 149\" style=\"fill:black;\" height=\"149\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(46,67)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><path style=\"fill:none;\" d=\"M-27.4581 8.8078 L-29.1718 8.8078 L-29.1718 37.3703 L-27.4581 37.3703\"/><path style=\"fill:none;\" d=\"M24.9962 8.8078 L26.71 8.8078 L26.71 37.3703 L24.9962 37.3703\"/><path style=\"stroke:none;\" d=\"M-34.6718 27.2453 L-35.625 27.2453 L-35.625 21.1359 Q-35.625 20.3703 -35.5781 19.6984 Q-35.6875 19.8234 -35.8437 19.9562 Q-36 20.089 -37.2343 21.1046 L-37.75 20.4328 L-35.4843 18.6828 L-34.6718 18.6828 L-34.6718 27.2453 Z\"/><path style=\"fill:none;\" d=\"M-33.1691 49.1774 L-34.8988 49.1774 L-34.8988 78.0056 L-33.1691 78.0056\"/><path style=\"fill:none;\" d=\"M30.7064 49.1774 L32.4361 49.1774 L32.4361 78.0056 L30.7064 78.0056\"/><path style=\"stroke:none;\" d=\"M-40.3988 67.7477 L-41.352 67.7477 L-41.352 61.6384 Q-41.352 60.8727 -41.3051 60.2009 Q-41.4145 60.3259 -41.5707 60.4587 Q-41.727 60.5915 -42.9613 61.6071 L-43.477 60.9352 L-41.2113 59.1852 L-40.3988 59.1852 L-40.3988 67.7477 Z\"/><line y2=\"23.214\" y1=\"23.214\" x2=\"16.71\" x1=\"-5.4082\" style=\"fill:none;\"/><line y2=\"63.654\" y1=\"63.654\" x2=\"5.0455\" x1=\"-11.1352\" style=\"fill:none;\"/><line y2=\"-11.694\" y1=\"-37.674\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-63.654\" y1=\"-37.674\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-60.154\" y1=\"-37.674\" x2=\"-12.9793\" x1=\"-25.9585\" style=\"fill:none;\"/><line y2=\"-11.694\" y1=\"-11.694\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-15.194\" y1=\"-15.194\" x2=\"12.9793\" x1=\"-12.9793\" style=\"fill:none;\"/><line y2=\"-63.654\" y1=\"-63.654\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-37.674\" y1=\"-11.694\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-37.674\" y1=\"-63.654\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-37.674\" y1=\"-60.154\" x2=\"25.9585\" x1=\"12.9793\" style=\"fill:none;\"/><path style=\"stroke:none;\" d=\"M-12.3281 23.0109 Q-12.3281 25.1203 -13.4765 26.2453 Q-14.625 27.3703 -16.7968 27.3703 L-19.1718 27.3703 L-19.1718 18.8078 L-16.5468 18.8078 Q-14.5468 18.8078 -13.4375 19.9093 Q-12.3281 21.0109 -12.3281 23.0109 ZM-13.375 23.0421 Q-13.375 21.3703 -14.2187 20.5187 Q-15.0625 19.6671 -16.7187 19.6671 L-18.1718 19.6671 L-18.1718 26.5109 L-16.9531 26.5109 Q-15.1718 26.5109 -14.2734 25.6359 Q-13.375 24.7609 -13.375 23.0421 ZM-7.4082 27.3703 L-8.3613 27.3703 L-8.3613 21.2609 Q-8.3613 20.4953 -8.3144 19.8234 Q-8.4238 19.9484 -8.58 20.0812 Q-8.7363 20.214 -9.9707 21.2296 L-10.4863 20.5578 L-8.2207 18.8078 L-7.4082 18.8078 L-7.4082 27.3703 Z\"/><path style=\"stroke:none;\" d=\"M-18.0551 63.4509 Q-18.0551 65.5602 -19.2035 66.6852 Q-20.352 67.8102 -22.5238 67.8102 L-24.8988 67.8102 L-24.8988 59.2477 L-22.2738 59.2477 Q-20.2738 59.2477 -19.1645 60.3493 Q-18.0551 61.4509 -18.0551 63.4509 ZM-19.102 63.4821 Q-19.102 61.8102 -19.9457 60.9587 Q-20.7895 60.1071 -22.4457 60.1071 L-23.8988 60.1071 L-23.8988 66.9509 L-22.6801 66.9509 Q-20.8988 66.9509 -20.0004 66.0759 Q-19.102 65.2009 -19.102 63.4821 ZM-13.1352 67.8102 L-14.0883 67.8102 L-14.0883 61.7009 Q-14.0883 60.9352 -14.0414 60.2634 Q-14.1508 60.3884 -14.307 60.5212 Q-14.4633 60.654 -15.6977 61.6696 L-16.2133 60.9977 L-13.9477 59.2477 L-13.1352 59.2477 L-13.1352 67.8102 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M14.9205 63.5837 Q14.9205 65.6462 13.8814 66.8259 Q12.8424 68.0056 10.9986 68.0056 Q9.108 68.0056 8.0768 66.8415 Q7.0455 65.6774 7.0455 63.5681 Q7.0455 61.4743 8.0768 60.3259 Q9.108 59.1774 10.9986 59.1774 Q12.858 59.1774 13.8893 60.3493 Q14.9205 61.5212 14.9205 63.5837 ZM8.0924 63.5837 Q8.0924 65.3181 8.8346 66.2243 Q9.5768 67.1306 10.9986 67.1306 Q12.4205 67.1306 13.1471 66.2321 Q13.8736 65.3337 13.8736 63.5837 Q13.8736 61.8493 13.1471 60.9587 Q12.4205 60.0681 10.9986 60.0681 Q9.5768 60.0681 8.8346 60.9665 Q8.0924 61.8649 8.0924 63.5837 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M22.4361 67.8806 L21.4361 67.8806 L21.4361 63.8493 L16.9205 63.8493 L16.9205 67.8806 L15.9205 67.8806 L15.9205 59.3181 L16.9205 59.3181 L16.9205 62.9587 L21.4361 62.9587 L21.4361 59.3181 L22.4361 59.3181 L22.4361 67.8806 Z\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-29.75 -37.241 L-30 -37.674 L-29.75 -38.107\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -12.127 L-15 -11.694 L-14.5 -11.694\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -63.221 L-15 -63.654 L-14.5 -63.654\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 -11.694 L15 -11.694 L15.25 -12.127\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 -63.654 L15 -63.654 L15.25 -63.221\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M29.75 -37.241 L30 -37.674 L29.75 -38.107\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "",
+    "inchiKey": "",
+    "smile": "",
+    "canonicalSmile": "",
+    "molecularFormula": "C<sub>7</sub>H<sub>8</sub>O",
+    "molecularMass": "",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "191-203 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.030-1.038 g/cm\u00b3 @ Temp: 25 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Phenol, methyl-",
+        "Cresol",
+        "Methylphenol",
+        "<em>ar</em>-Toluenol",
+        "Cresylic acid",
+        "Tricresol",
+        "Tekresol",
+        "Bacillol",
+        "Hydroxytoluene",
+        "Cresylol",
+        "Cresols"
+    ],
+    "replacedRns": [
+        "116804-25-2",
+        "8003-33-6",
+        "8006-62-0",
+        "8026-94-6",
+        "8027-16-5",
+        "52037-47-5"
+    ],
+    "hasMolfile": false
+}

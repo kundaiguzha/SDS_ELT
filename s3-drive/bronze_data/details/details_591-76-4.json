@@ -1,0 +1,45 @@
+{
+    "uri": "substance/pt/591764",
+    "rn": "591-76-4",
+    "name": "2-Methylhexane",
+    "images": [
+        "<svg width=\"136\" viewBox=\"0 0 136 52\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"52\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"136\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"52\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"136\" viewBox=\"0 0 136 52\" style=\"fill:black;\" height=\"52\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(68,26)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-7.5\" y1=\"-22.5\" x2=\"-38.97\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"-64.953\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"22.5\" y1=\"-7.5\" x2=\"-38.97\" x1=\"-38.97\" style=\"fill:none;\"/><line y2=\"-22.5\" y1=\"-7.5\" x2=\"38.97\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"64.953\" x1=\"38.97\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-13.423 -22.25 L-12.99 -22.5 L-12.557 -22.25\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 -7.75 L12.99 -7.5 L13.423 -7.75\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M38.537 -22.25 L38.97 -22.5 L39.403 -22.25\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C7H16/c1-4-5-6-7(2)3/h7H,4-6H2,1-3H3",
+    "inchiKey": "InChIKey=GXDHCNNESPLIKD-UHFFFAOYSA-N",
+    "smile": "C(C(C)C)CCC",
+    "canonicalSmile": "CCCCC(C)C",
+    "molecularFormula": "C<sub>7</sub>H<sub>16</sub>",
+    "molecularMass": "100.20",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "90 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-118 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.68 g/cm\u00b3",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Hexane, 2-methyl-",
+        "2-Methylhexane",
+        "NSC 24840"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

@@ -1,0 +1,73 @@
+{
+    "uri": "substance/pt/79107",
+    "rn": "79-10-7",
+    "name": "Acrylic acid",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 60\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"60\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"60\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"6\" width=\"88\" viewBox=\"0 0 88 60\" style=\"fill:black;\" height=\"60\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(46,30)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-22.5\" y1=\"-7.5\" x2=\"12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"16.0234\" y1=\"-7.5\" x2=\"-12.99\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-20.8369\" y1=\"-8.5104\" x2=\"-32.5896\" x1=\"-11.24\" style=\"fill:none;\"/><line y2=\"-17.8059\" y1=\"-5.4793\" x2=\"-34.3397\" x1=\"-12.99\" style=\"fill:none;\"/><line y2=\"-7.5\" y1=\"-22.5\" x2=\"38.97\" x1=\"12.99\" style=\"fill:none;\"/><line y2=\"-4.4689\" y1=\"-18.4585\" x2=\"37.22\" x1=\"12.9899\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-12.557 -7.75 L-12.99 -7.5 L-12.99 -7\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M12.557 -22.25 L12.99 -22.5 L13.423 -22.25\"/></g><g transform=\"translate(46,30)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M-9.0525 22.4297 Q-9.0525 24.4922 -10.0916 25.6719 Q-11.1306 26.8516 -12.9744 26.8516 Q-14.865 26.8516 -15.8962 25.6875 Q-16.9275 24.5234 -16.9275 22.4141 Q-16.9275 20.3203 -15.8962 19.1719 Q-14.865 18.0234 -12.9744 18.0234 Q-11.115 18.0234 -10.0837 19.1953 Q-9.0525 20.3672 -9.0525 22.4297 ZM-15.8806 22.4297 Q-15.8806 24.1641 -15.1384 25.0703 Q-14.3962 25.9766 -12.9744 25.9766 Q-11.5525 25.9766 -10.8259 25.0781 Q-10.0994 24.1797 -10.0994 22.4297 Q-10.0994 20.6953 -10.8259 19.8047 Q-11.5525 18.9141 -12.9744 18.9141 Q-14.3962 18.9141 -15.1384 19.8125 Q-15.8806 20.7109 -15.8806 22.4297 Z\"/><path style=\"stroke:none;\" d=\"M-1.5369 26.7266 L-2.5369 26.7266 L-2.5369 22.6953 L-7.0525 22.6953 L-7.0525 26.7266 L-8.0525 26.7266 L-8.0525 18.1641 L-7.0525 18.1641 L-7.0525 21.8047 L-2.5369 21.8047 L-2.5369 18.1641 L-1.5369 18.1641 L-1.5369 26.7266 Z\"/><path style=\"stroke:none;\" d=\"M-35.0325 -22.5703 Q-35.0325 -20.5078 -36.0716 -19.3281 Q-37.1106 -18.1484 -38.9544 -18.1484 Q-40.845 -18.1484 -41.8763 -19.3125 Q-42.9075 -20.4766 -42.9075 -22.5859 Q-42.9075 -24.6797 -41.8763 -25.8281 Q-40.845 -26.9766 -38.9544 -26.9766 Q-37.095 -26.9766 -36.0638 -25.8047 Q-35.0325 -24.6328 -35.0325 -22.5703 ZM-41.8606 -22.5703 Q-41.8606 -20.8359 -41.1184 -19.9297 Q-40.3763 -19.0234 -38.9544 -19.0234 Q-37.5325 -19.0234 -36.8059 -19.9219 Q-36.0794 -20.8203 -36.0794 -22.5703 Q-36.0794 -24.3047 -36.8059 -25.1953 Q-37.5325 -26.0859 -38.9544 -26.0859 Q-40.3763 -26.0859 -41.1184 -25.1875 Q-41.8606 -24.2891 -41.8606 -22.5703 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C3H4O2/c1-2-3(4)5/h2H,1H2,(H,4,5)",
+    "inchiKey": "InChIKey=NIXOWILDQLNWCW-UHFFFAOYSA-N",
+    "smile": "C(C=C)(O)=O",
+    "canonicalSmile": "O=C(O)C=C",
+    "molecularFormula": "C<sub>3</sub>H<sub>4</sub>O<sub>2</sub>",
+    "molecularMass": "72.06",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "141 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "12.3 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.0511 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "2-Propenoic acid",
+        "Acrylic acid",
+        "Acroleic acid",
+        "Ethylenecarboxylic acid",
+        "Vinylformic acid",
+        "Propenoic acid",
+        "NSC 4765",
+        "LX 300",
+        "LX 300 (crosslinking agent)",
+        "B 60-1",
+        "HF 3050",
+        "Liroudan FR-RV",
+        "Relugan FR-RV",
+        "RA 238",
+        "TM 1202",
+        "Acrylic Acid Glacial",
+        "BF 9011",
+        "YLH 023",
+        "2-Propenoic acid, polymer with graphene, graft"
+    ],
+    "replacedRns": [
+        "55927-87-2",
+        "166941-59-9",
+        "211862-52-1",
+        "1265528-53-7",
+        "1453489-99-0",
+        "1644624-02-1",
+        "1703019-10-6",
+        "1873349-31-5",
+        "2015239-27-5",
+        "2133361-51-8",
+        "2949426-46-2"
+    ],
+    "hasMolfile": true
+}

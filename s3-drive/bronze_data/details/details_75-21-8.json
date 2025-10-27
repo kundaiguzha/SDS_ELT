@@ -1,0 +1,71 @@
+{
+    "uri": "substance/pt/75218",
+    "rn": "75-21-8",
+    "name": "Ethylene oxide",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 37\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"37\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"37\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"31\" width=\"38\" viewBox=\"0 0 38 37\" style=\"fill:black;\" height=\"37\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(19,16)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-12.99\" y1=\"-12.99\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"7.2624\" y1=\"-12.99\" x2=\"-3.3069\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"7.2683\" y1=\"-12.99\" x2=\"3.3035\" x1=\"15\" style=\"fill:none;\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-14.5 -12.99 L-15 -12.99 L-14.75 -12.557\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 -12.99 L15 -12.99 L14.75 -12.557\"/></g><g transform=\"translate(19,16)\" style=\"stroke-linecap:butt; fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"stroke:none;\" d=\"M3.9375 12.9197 Q3.9375 14.9822 2.8984 16.1619 Q1.8594 17.3416 0.0156 17.3416 Q-1.875 17.3416 -2.9062 16.1775 Q-3.9375 15.0134 -3.9375 12.9041 Q-3.9375 10.8103 -2.9062 9.6619 Q-1.875 8.5134 0.0156 8.5134 Q1.875 8.5134 2.9062 9.6853 Q3.9375 10.8572 3.9375 12.9197 ZM-2.8906 12.9197 Q-2.8906 14.6541 -2.1484 15.5603 Q-1.4062 16.4666 0.0156 16.4666 Q1.4375 16.4666 2.1641 15.5681 Q2.8906 14.6697 2.8906 12.9197 Q2.8906 11.1853 2.1641 10.2947 Q1.4375 9.4041 0.0156 9.4041 Q-1.4062 9.4041 -2.1484 10.3025 Q-2.8906 11.2009 -2.8906 12.9197 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H4O/c1-2-3-1/h1-2H2",
+    "inchiKey": "InChIKey=IAYPIBMASNFSPL-UHFFFAOYSA-N",
+    "smile": "C1CO1",
+    "canonicalSmile": "O1CC1",
+    "molecularFormula": "C<sub>2</sub>H<sub>4</sub>O",
+    "molecularMass": "44.05",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "10.7 \u00b0C @ Press: 760 Torr",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-111 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "0.882 g/cm\u00b3 @ Temp: 10 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Oxirane",
+        "Ethylene oxide",
+        "Ethyleneoxy",
+        "Dihydrooxirene",
+        "Dimethylene oxide",
+        "1,2-Epoxyethane",
+        "ETO",
+        "Oxacyclopropane",
+        "Oxane",
+        "Oxidoethane",
+        "Oxirene, dihydro-",
+        "T-Gas",
+        "Oxyfume 12",
+        "Oxyfume",
+        "Epoxyethane",
+        "Ethene oxide",
+        "Ciba-Geigy 9138",
+        "12/88",
+        "Mirror Ox",
+        "Oxyfume 2002",
+        "E 105779",
+        "MeSH ID: D005027"
+    ],
+    "replacedRns": [
+        "99932-75-9",
+        "142175-32-4",
+        "19034-08-3",
+        "37341-05-2",
+        "436859-78-8",
+        "184288-32-2"
+    ],
+    "hasMolfile": true
+}

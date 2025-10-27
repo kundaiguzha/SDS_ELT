@@ -1,0 +1,62 @@
+{
+    "uri": "substance/pt/7440473",
+    "rn": "7440-47-3",
+    "name": "Chromium",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"41\" width=\"18\" viewBox=\"0 0 18 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(9,7)\" style=\"text-rendering:geometricPrecision; font-family:'Open Sans'; color-interpolation:linearRGB; color-rendering:optimizeQuality; image-rendering:optimizeQuality;\"><path style=\"stroke:none;\" d=\"M-1.6758 -3.5781 Q-3.082 -3.5781 -3.9023 -2.6406 Q-4.7227 -1.7031 -4.7227 -0.0625 Q-4.7227 1.6094 -3.9336 2.5312 Q-3.1445 3.4531 -1.6914 3.4531 Q-0.7852 3.4531 0.3555 3.125 L0.3555 4 Q-0.5352 4.3438 -1.832 4.3438 Q-3.7227 4.3438 -4.7539 3.1875 Q-5.7852 2.0312 -5.7852 -0.0781 Q-5.7852 -1.4062 -5.293 -2.3984 Q-4.8008 -3.3906 -3.8633 -3.9297 Q-2.9258 -4.4688 -1.6602 -4.4688 Q-0.3164 -4.4688 0.6992 -3.9844 L0.2773 -3.125 Q-0.707 -3.5781 -1.6758 -3.5781 ZM5.0195 -2.3281 Q5.4414 -2.3281 5.7852 -2.25 L5.6445 -1.3438 Q5.2539 -1.4375 4.9414 -1.4375 Q4.1602 -1.4375 3.6055 -0.8047 Q3.0508 -0.1719 3.0508 0.7656 L3.0508 4.2188 L2.082 4.2188 L2.082 -2.2031 L2.8789 -2.2031 L3.0039 -1.0156 L3.0508 -1.0156 Q3.3945 -1.6406 3.9023 -1.9844 Q4.4102 -2.3281 5.0195 -2.3281 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/Cr",
+    "inchiKey": "InChIKey=VYZAMTAEIAYCRO-UHFFFAOYSA-N",
+    "smile": "[Cr]",
+    "canonicalSmile": "[Cr]",
+    "molecularFormula": "Cr",
+    "molecularMass": "52.00",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "2642 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "1900 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "7.14 g/cm\u00b3",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Chromium",
+        "Chrome",
+        "Chromium element",
+        "Alpaste RRA 030",
+        "Alpaste RRA 050",
+        "Sun Ti-Cr",
+        "BioChrome",
+        "BioChrome (feed additive)",
+        "Dinakrome",
+        "SunshineBabe D 9",
+        "Lanxess BF",
+        "MeSH ID: D002857"
+    ],
+    "replacedRns": [
+        "188785-87-7",
+        "195161-82-1"
+    ],
+    "hasMolfile": true
+}

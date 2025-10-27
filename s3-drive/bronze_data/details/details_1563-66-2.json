@@ -1,0 +1,73 @@
+{
+    "uri": "substance/pt/1563662",
+    "rn": "1563-66-2",
+    "name": "Carbofuran",
+    "images": [
+        "<svg width=\"203\" viewBox=\"0 0 203 124\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"124\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"203\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"124\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"203\" viewBox=\"0 0 203 124\" style=\"fill:black;\" height=\"124\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(102,69)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-25.98\" y1=\"-25.98\" x2=\"53.412\" x1=\"29.3495\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-20.332\" x2=\"8.412\" x1=\"20.151\" style=\"fill:none;\"/><line y2=\"-46.0747\" y1=\"-25.98\" x2=\"65.0127\" x1=\"53.412\" style=\"fill:none;\"/><line y2=\"-4.8526\" y1=\"-25.98\" x2=\"63.5895\" x1=\"51.3913\" style=\"fill:none;\"/><line y2=\"-6.6026\" y1=\"-27.7301\" x2=\"66.6206\" x1=\"54.4223\" style=\"fill:none;\"/><line y2=\"-51.963\" y1=\"-51.963\" x2=\"98.412\" x1=\"73.7636\" style=\"fill:none;\"/><line y2=\"-10.092\" y1=\"-3.855\" x2=\"-69.069\" x1=\"-98.412\" style=\"fill:none;\"/><line y2=\"-10.092\" y1=\"-38.625\" x2=\"-69.069\" x1=\"-78.339\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"-36.588\" x1=\"-21.588\" style=\"fill:none;\"/><line y2=\"0\" y1=\"0\" x2=\"8.412\" x1=\"-21.588\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"6.3913\" x1=\"-19.5673\" style=\"fill:none;\"/><line y2=\"-17.611\" y1=\"0\" x2=\"-37.4453\" x1=\"-21.588\" style=\"fill:none;\"/><line y2=\"19.743\" y1=\"25.98\" x2=\"-65.931\" x1=\"-36.588\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"25.98\" x2=\"-21.588\" x1=\"-36.588\" style=\"fill:none;\"/><line y2=\"48.4631\" y1=\"25.9802\" x2=\"-19.5671\" x1=\"-32.5465\" style=\"fill:none;\"/><line y2=\"25.98\" y1=\"0\" x2=\"23.412\" x1=\"8.412\" style=\"fill:none;\"/><line y2=\"-10.092\" y1=\"-19.7268\" x2=\"-69.069\" x1=\"-47.4256\" style=\"fill:none;\"/><line y2=\"-10.092\" y1=\"19.743\" x2=\"-69.069\" x1=\"-65.931\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"51.963\" x2=\"8.412\" x1=\"-21.588\" style=\"fill:none;\"/><line y2=\"51.963\" y1=\"25.98\" x2=\"8.412\" x1=\"23.412\" style=\"fill:none;\"/><line y2=\"48.4631\" y1=\"25.9802\" x2=\"6.3911\" x1=\"19.3705\" style=\"fill:none;\"/></g><g transform=\"translate(102,69)\" style=\"fill:rgb(230,0,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(230,0,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M27.3495 -26.0503 Q27.3495 -23.9878 26.3104 -22.8081 Q25.2714 -21.6284 23.4276 -21.6284 Q21.537 -21.6284 20.5057 -22.7925 Q19.4745 -23.9566 19.4745 -26.0659 Q19.4745 -28.1597 20.5057 -29.3081 Q21.537 -30.4566 23.4276 -30.4566 Q25.287 -30.4566 26.3182 -29.2847 Q27.3495 -28.1128 27.3495 -26.0503 ZM20.5214 -26.0503 Q20.5214 -24.3159 21.2636 -23.4097 Q22.0057 -22.5034 23.4276 -22.5034 Q24.8495 -22.5034 25.5761 -23.4019 Q26.3026 -24.3003 26.3026 -26.0503 Q26.3026 -27.7847 25.5761 -28.6753 Q24.8495 -29.5659 23.4276 -29.5659 Q22.0057 -29.5659 21.2636 -28.6675 Q20.5214 -27.7691 20.5214 -26.0503 Z\"/></g><g transform=\"translate(102,69)\" style=\"stroke-linecap:butt; text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; color-interpolation:linearRGB; stroke-miterlimit:5;\"><path style=\"fill:none;\" d=\"M52.912 -25.98 L53.412 -25.98 L53.662 -26.413\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M71.7636 -47.8068 L70.6229 -47.8068 L65.9354 -54.9943 L65.8886 -54.9943 Q65.9823 -53.7286 65.9823 -52.6818 L65.9823 -47.8068 L65.0604 -47.8068 L65.0604 -56.3693 L66.1854 -56.3693 L70.8573 -49.213 L70.9042 -49.213 Q70.9042 -49.3693 70.8573 -50.2286 Q70.8104 -51.088 70.8261 -51.463 L70.8261 -56.3693 L71.7636 -56.3693 L71.7636 -47.8068 Z\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M71.6698 -57.3693 L70.6698 -57.3693 L70.6698 -61.4005 L66.1542 -61.4005 L66.1542 -57.3693 L65.1542 -57.3693 L65.1542 -65.9317 L66.1542 -65.9317 L66.1542 -62.2911 L70.6698 -62.2911 L70.6698 -65.9317 L71.6698 -65.9317 L71.6698 -57.3693 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M72.3495 -0.0703 Q72.3495 1.9922 71.3104 3.1719 Q70.2714 4.3516 68.4276 4.3516 Q66.537 4.3516 65.5058 3.1875 Q64.4745 2.0234 64.4745 -0.0859 Q64.4745 -2.1797 65.5058 -3.3281 Q66.537 -4.4766 68.4276 -4.4766 Q70.287 -4.4766 71.3183 -3.3047 Q72.3495 -2.1328 72.3495 -0.0703 ZM65.5214 -0.0703 Q65.5214 1.6641 66.2636 2.5703 Q67.0058 3.4766 68.4276 3.4766 Q69.8495 3.4766 70.5761 2.5781 Q71.3026 1.6797 71.3026 -0.0703 Q71.3026 -1.8047 70.5761 -2.6953 Q69.8495 -3.5859 68.4276 -3.5859 Q67.0058 -3.5859 66.2636 -2.6875 Q65.5214 -1.7891 65.5214 -0.0703 Z\"/><path style=\"fill:none;\" d=\"M-21.088 0 L-21.588 0 L-21.838 0.433\"/><path style=\"fill:none;\" d=\"M-36.338 26.413 L-36.588 25.98 L-36.338 25.547\"/><path style=\"fill:none;\" d=\"M7.912 -0 L8.412 0 L8.662 -0.433\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M-37.7235 -22.3633 Q-37.7235 -20.3008 -38.7626 -19.1211 Q-39.8016 -17.9414 -41.6454 -17.9414 Q-43.536 -17.9414 -44.5672 -19.1055 Q-45.5985 -20.2696 -45.5985 -22.3789 Q-45.5985 -24.4727 -44.5672 -25.6211 Q-43.536 -26.7696 -41.6454 -26.7696 Q-39.786 -26.7696 -38.7547 -25.5977 Q-37.7235 -24.4258 -37.7235 -22.3633 ZM-44.5516 -22.3633 Q-44.5516 -20.6289 -43.8094 -19.7227 Q-43.0672 -18.8164 -41.6454 -18.8164 Q-40.2235 -18.8164 -39.4969 -19.7149 Q-38.7704 -20.6133 -38.7704 -22.3633 Q-38.7704 -24.0977 -39.4969 -24.9883 Q-40.2235 -25.8789 -41.6454 -25.8789 Q-43.0672 -25.8789 -43.8094 -24.9805 Q-44.5516 -24.0821 -44.5516 -22.3633 Z\"/><path style=\"fill:none;\" d=\"M-65.4419 19.847 L-65.931 19.743 L-65.9833 19.2457\"/><path style=\"fill:none;\" d=\"M-21.838 51.53 L-21.588 51.963 L-21.088 51.963\"/><path style=\"fill:none;\" d=\"M23.162 25.547 L23.412 25.98 L23.162 26.413\"/><path style=\"fill:none;\" d=\"M7.912 51.963 L8.412 51.963 L8.662 51.53\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C12H15NO3/c1-12(2)7-8-5-4-6-9(10(8)16-12)15-11(14)13-3/h4-6H,7H2,1-3H3,(H,13,14)",
+    "inchiKey": "InChIKey=DUEPRVBVGDRKAG-UHFFFAOYSA-N",
+    "smile": "O(C(NC)=O)C1=C2C(CC(C)(C)O2)=CC=C1",
+    "canonicalSmile": "O=C(OC1=CC=CC2=C1OC(C)(C)C2)NC",
+    "molecularFormula": "C<sub>12</sub>H<sub>15</sub>NO<sub>3</sub>",
+    "molecularMass": "221.25",
+    "experimentalProperties": [
+        {
+            "name": "Melting Point",
+            "property": "151 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Density",
+            "property": "1.180 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "7-Benzofuranol, 2,3-dihydro-2,2-dimethyl-, 7-(<em>N</em>-methylcarbamate)",
+        "Carbamic acid, methyl-, 2,3-dihydro-2,2-dimethyl-7-benzofuranyl ester",
+        "7-Benzofuranol, 2,3-dihydro-2,2-dimethyl-, methylcarbamate",
+        "NIA 10242",
+        "2,3-Dihydro-2,2-dimethyl-7-benzofuranyl methylcarbamate",
+        "Furadan",
+        "Niagara 10242",
+        "Carbofuran",
+        "2,3-Dihydro-2,2-dimethyl-7-benzofuranyl <em>N</em>-methylcarbamate",
+        "BAY 70143",
+        "OMS 864",
+        "2,2-Dimethyl-2,3-dihydro-7-benzofuranyl <em>N</em>-methylcarbamate",
+        "Curaterr",
+        "2,2-Dimethyl-7-coumaranyl <em>N</em>-methylcarbamate",
+        "Furadan 3G",
+        "Chinufur",
+        "Furadan 75WP",
+        "Furadan 4F",
+        "Furadan SP 50",
+        "Yaltox",
+        "Diafuran",
+        "Diafuran 5G",
+        "Curaterr 5",
+        "Terafuran",
+        "Sunfuran",
+        "Adifur",
+        "NSC 167822",
+        "Furadan 350S",
+        "Furadan F",
+        "Furadan G",
+        "Brifer",
+        "2,3-Dihydro-2,2-dimethyl-7-benzofuranol methylcarbamate",
+        "Furadan 350SC",
+        "2,2-Dimethyl-2,3-dihydro-1-benzofuran-7-yl methylcarbamate",
+        "396carbofuran",
+        "MeSH ID: D002235"
+    ],
+    "replacedRns": [],
+    "hasMolfile": true
+}

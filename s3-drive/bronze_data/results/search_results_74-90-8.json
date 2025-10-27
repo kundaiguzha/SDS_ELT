@@ -1,0 +1,12 @@
+{
+    "count": 1,
+    "results": [
+        {
+            "rn": "74-90-8",
+            "name": "Hydrogen cyanide",
+            "images": [
+                "<svg width=\"100\" viewBox=\"0 0 100 15\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"15\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"15\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"30\" width=\"39\" viewBox=\"0 0 39 15\" style=\"fill:black;\" height=\"15\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(18,7)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"0\" y1=\"0\" x2=\"9.6484\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-3.5\" y1=\"-3.5\" x2=\"9.6484\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"3.5\" y1=\"3.5\" x2=\"9.6484\" x1=\"-15\" style=\"fill:none;\"/></g><g transform=\"translate(18,7)\" style=\"fill:rgb(0,5,255); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(0,5,255); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M18.3516 4.1562 L17.2109 4.1562 L12.5234 -3.0312 L12.4766 -3.0312 Q12.5703 -1.7656 12.5703 -0.7188 L12.5703 4.1562 L11.6484 4.1562 L11.6484 -4.4062 L12.7734 -4.4062 L17.4453 2.75 L17.4922 2.75 Q17.4922 2.5938 17.4453 1.7344 Q17.3984 0.875 17.4141 0.5 L17.4141 -4.4062 L18.3516 -4.4062 L18.3516 4.1562 Z\"/></g></g></svg></svg></svg></svg>"
+            ]
+        }
+    ]
+}

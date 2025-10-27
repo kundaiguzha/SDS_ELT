@@ -1,0 +1,56 @@
+{
+    "uri": "substance/pt/77781",
+    "rn": "77-78-1",
+    "name": "Dimethyl sulfate",
+    "images": [
+        "<svg width=\"103\" viewBox=\"0 0 103 67\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"67\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"103\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"67\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"103\" viewBox=\"0 0 103 67\" style=\"fill:black;\" height=\"67\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(51,33)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><line y2=\"-11.8112\" y1=\"-2.3781\" x2=\"16.977\" x1=\"0.6389\" style=\"fill:none;\"/><line y2=\"-20.3443\" y1=\"-5.399\" x2=\"-15.2261\" x1=\"-6.5972\" style=\"fill:none;\"/><line y2=\"21.1274\" y1=\"6.1686\" x2=\"6.6975\" x1=\"-1.9392\" style=\"fill:none;\"/><line y2=\"19.3774\" y1=\"4.4185\" x2=\"9.7286\" x1=\"1.0919\" style=\"fill:none;\"/><line y2=\"10.2586\" y1=\"1.0259\" x2=\"-24.7502\" x1=\"-8.7572\" style=\"fill:none;\"/><line y2=\"13.2898\" y1=\"4.057\" x2=\"-23.0003\" x1=\"-7.0073\" style=\"fill:none;\"/><line y2=\"0\" y1=\"-11.8214\" x2=\"48.48\" x1=\"28.0054\" style=\"fill:none;\"/><line y2=\"-25.98\" y1=\"-25.98\" x2=\"-48.48\" x1=\"-24.4175\" style=\"fill:none;\"/></g><g transform=\"translate(51,33)\" style=\"fill:rgb(148,108,0); text-rendering:geometricPrecision; color-rendering:optimizeQuality; image-rendering:optimizeQuality; font-family:'Open Sans'; stroke:rgb(148,108,0); color-interpolation:linearRGB;\"><path style=\"stroke:none;\" d=\"M-0.7847 1.9375 Q-0.7847 3.0625 -1.605 3.7031 Q-2.4253 4.3438 -3.8316 4.3438 Q-5.3628 4.3438 -6.1753 3.9375 L-6.1753 2.9844 Q-5.6441 3.2031 -5.0269 3.3359 Q-4.4097 3.4688 -3.8003 3.4688 Q-2.8003 3.4688 -2.3003 3.0859 Q-1.8003 2.7031 -1.8003 2.0312 Q-1.8003 1.5938 -1.98 1.3047 Q-2.1597 1.0156 -2.5738 0.7734 Q-2.9878 0.5312 -3.8472 0.2344 Q-5.0347 -0.1875 -5.5503 -0.7734 Q-6.0659 -1.3594 -6.0659 -2.3125 Q-6.0659 -3.2969 -5.3238 -3.8828 Q-4.5816 -4.4688 -3.3472 -4.4688 Q-2.0816 -4.4688 -1.0034 -4 L-1.3159 -3.1406 Q-2.3784 -3.5781 -3.3784 -3.5781 Q-4.1753 -3.5781 -4.6206 -3.2422 Q-5.0659 -2.9062 -5.0659 -2.2969 Q-5.0659 -1.8594 -4.9019 -1.5703 Q-4.7378 -1.2812 -4.3472 -1.0469 Q-3.9566 -0.8125 -3.1441 -0.5156 Q-1.8003 -0.0469 -1.2925 0.5078 Q-0.7847 1.0625 -0.7847 1.9375 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M26.4375 -15.0703 Q26.4375 -13.0078 25.3984 -11.8281 Q24.3594 -10.6484 22.5156 -10.6484 Q20.625 -10.6484 19.5938 -11.8125 Q18.5625 -12.9766 18.5625 -15.0859 Q18.5625 -17.1797 19.5938 -18.3281 Q20.625 -19.4766 22.5156 -19.4766 Q24.375 -19.4766 25.4062 -18.3047 Q26.4375 -17.1328 26.4375 -15.0703 ZM19.6094 -15.0703 Q19.6094 -13.3359 20.3516 -12.4297 Q21.0938 -11.5234 22.5156 -11.5234 Q23.9375 -11.5234 24.6641 -12.4219 Q25.3906 -13.3203 25.3906 -15.0703 Q25.3906 -16.8047 24.6641 -17.6953 Q23.9375 -18.5859 22.5156 -18.5859 Q21.0938 -18.5859 20.3516 -17.6875 Q19.6094 -16.7891 19.6094 -15.0703 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M-14.5425 -26.0503 Q-14.5425 -23.9878 -15.5816 -22.8081 Q-16.6206 -21.6284 -18.4644 -21.6284 Q-20.355 -21.6284 -21.3862 -22.7925 Q-22.4175 -23.9566 -22.4175 -26.0659 Q-22.4175 -28.1597 -21.3862 -29.3081 Q-20.355 -30.4566 -18.4644 -30.4566 Q-16.605 -30.4566 -15.5737 -29.2847 Q-14.5425 -28.1128 -14.5425 -26.0503 ZM-21.3706 -26.0503 Q-21.3706 -24.3159 -20.6284 -23.4097 Q-19.8862 -22.5034 -18.4644 -22.5034 Q-17.0425 -22.5034 -16.3159 -23.4019 Q-15.5894 -24.3003 -15.5894 -26.0503 Q-15.5894 -27.7847 -16.3159 -28.6753 Q-17.0425 -29.5659 -18.4644 -29.5659 Q-19.8862 -29.5659 -20.6284 -28.6675 Q-21.3706 -27.7691 -21.3706 -26.0503 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M15.4575 25.9097 Q15.4575 27.9722 14.4184 29.1519 Q13.3794 30.3316 11.5356 30.3316 Q9.645 30.3316 8.6138 29.1675 Q7.5825 28.0034 7.5825 25.8941 Q7.5825 23.8003 8.6138 22.6519 Q9.645 21.5034 11.5356 21.5034 Q13.395 21.5034 14.4263 22.6753 Q15.4575 23.8472 15.4575 25.9097 ZM8.6294 25.9097 Q8.6294 27.6441 9.3716 28.5503 Q10.1138 29.4566 11.5356 29.4566 Q12.9575 29.4566 13.6841 28.5581 Q14.4106 27.6597 14.4106 25.9097 Q14.4106 24.1753 13.6841 23.2847 Q12.9575 22.3941 11.5356 22.3941 Q10.1138 22.3941 9.3716 23.2925 Q8.6294 24.1909 8.6294 25.9097 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M-25.5255 14.9297 Q-25.5255 16.9922 -26.5646 18.1719 Q-27.6036 19.3516 -29.4474 19.3516 Q-31.338 19.3516 -32.3693 18.1875 Q-33.4005 17.0234 -33.4005 14.9141 Q-33.4005 12.8203 -32.3693 11.6719 Q-31.338 10.5234 -29.4474 10.5234 Q-27.588 10.5234 -26.5568 11.6953 Q-25.5255 12.8672 -25.5255 14.9297 ZM-32.3536 14.9297 Q-32.3536 16.6641 -31.6114 17.5703 Q-30.8693 18.4766 -29.4474 18.4766 Q-28.0255 18.4766 -27.2989 17.5781 Q-26.5724 16.6797 -26.5724 14.9297 Q-26.5724 13.1953 -27.2989 12.3047 Q-28.0255 11.4141 -29.4474 11.4141 Q-30.8693 11.4141 -31.6114 12.3125 Q-32.3536 13.2109 -32.3536 14.9297 Z\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "InChI=1S/C2H6O4S/c1-5-7(3,4)6-2/h1-2H3",
+    "inchiKey": "InChIKey=VAYGXNSJCAHWJZ-UHFFFAOYSA-N",
+    "smile": "S(OC)(OC)(=O)=O",
+    "canonicalSmile": "O=S(=O)(OC)OC",
+    "molecularFormula": "C<sub>2</sub>H<sub>6</sub>O<sub>4</sub>S",
+    "molecularMass": "126.13",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "188.4 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "-27 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "1.3322 g/cm\u00b3 @ Temp: 20 \u00b0C",
+            "sourceNumber": 2
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "document/pt/document/35274909",
+            "sourceNumber": 1,
+            "source": "Zenkevich, I. G.; Journal of Analytical Chemistry, (2010), 65(3), 267-275, CAplus"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        }
+    ],
+    "synonyms": [
+        "Sulfuric acid, dimethyl ester",
+        "Dimethyl sulfate",
+        "Methyl sulfate",
+        "Dimethyl sulphate",
+        "NSC 56194"
+    ],
+    "replacedRns": [
+        "98478-67-2",
+        "139443-72-4",
+        "62086-97-9"
+    ],
+    "hasMolfile": true
+}

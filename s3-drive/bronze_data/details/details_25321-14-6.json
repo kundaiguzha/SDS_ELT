@@ -1,0 +1,56 @@
+{
+    "uri": "substance/pt/25321146",
+    "rn": "25321-14-6",
+    "name": "Dinitrotoluene",
+    "images": [
+        "<svg width=\"100\" viewBox=\"0 0 100 192\" style=\"fill-opacity:1; color-rendering:auto; color-interpolation:auto; text-rendering:auto; stroke:black; stroke-linecap:square; stroke-miterlimit:10; shape-rendering:auto; stroke-opacity:1; fill:black; stroke-dasharray:none; font-weight:normal; stroke-width:1; font-family:'Open Sans'; font-style:normal; stroke-linejoin:miter; font-size:12; stroke-dashoffset:0; image-rendering:auto;\" height=\"192\" class=\"cas-substance-image\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"cas-substance-single-component\"><rect y=\"0\" x=\"0\" width=\"100\" stroke=\"none\" ry=\"7\" rx=\"7\" height=\"192\" fill=\"white\" class=\"cas-substance-group\"/><svg y=\"0\" x=\"0\" width=\"99\" viewBox=\"0 0 99 192\" style=\"fill:black;\" height=\"192\" class=\"cas-substance-single-component-image\"><svg><g><g transform=\"translate(56,89)\" style=\"text-rendering:geometricPrecision; color-rendering:optimizeQuality; color-interpolation:linearRGB; stroke-linecap:butt; image-rendering:optimizeQuality;\"><path style=\"fill:none;\" d=\"M-37.6901 -12.8866 L-42.1198 -12.8866 L-42.1198 60.9416 L-37.6901 60.9416\"/><path style=\"fill:none;\" d=\"M35.2298 -12.8866 L39.6595 -12.8866 L39.6595 60.9416 L35.2298 60.9416\"/><path style=\"stroke:none;\" d=\"M-47.6198 28.2463 L-53.2448 28.2463 L-53.2448 27.4025 L-50.9948 25.1369 Q-49.9636 24.09 -49.6355 23.6447 Q-49.3073 23.1994 -49.1433 22.7775 Q-48.9792 22.3556 -48.9792 21.8713 Q-48.9792 21.1838 -49.3933 20.7853 Q-49.8073 20.3869 -50.5573 20.3869 Q-51.0886 20.3869 -51.5651 20.5666 Q-52.0417 20.7463 -52.6198 21.1994 L-53.1355 20.5431 Q-51.9636 19.5588 -50.5573 19.5588 Q-49.3542 19.5588 -48.6667 20.1759 Q-47.9792 20.7931 -47.9792 21.84 Q-47.9792 22.6525 -48.4401 23.4494 Q-48.9011 24.2463 -50.1511 25.465 L-52.0261 27.2931 L-52.0261 27.34 L-47.6198 27.34 L-47.6198 28.2463 Z\"/><path style=\"fill:none;\" d=\"M-27.4581 70.9408 L-29.1718 70.9408 L-29.1718 99.5033 L-27.4581 99.5033\"/><path style=\"fill:none;\" d=\"M24.9962 70.9408 L26.71 70.9408 L26.71 99.5033 L24.9962 99.5033\"/><path style=\"stroke:none;\" d=\"M-34.6718 89.3783 L-35.625 89.3783 L-35.625 83.2689 Q-35.625 82.5033 -35.5781 81.8314 Q-35.6875 81.9564 -35.8437 82.0892 Q-36 82.222 -37.2343 83.2376 L-37.75 82.5658 L-35.4843 80.8158 L-34.6718 80.8158 L-34.6718 89.3783 Z\"/><line y2=\"5.986\" y1=\"13.6549\" x2=\"-18.6241\" x1=\"-5.3416\" style=\"fill:none;\"/><line y2=\"6.2944\" y1=\"15.1704\" x2=\"21.074\" x1=\"5.7006\" style=\"fill:none;\"/><line y2=\"3.2633\" y1=\"12.1394\" x2=\"19.3239\" x1=\"3.9506\" style=\"fill:none;\"/><line y2=\"40.1134\" y1=\"22.7463\" x2=\"-2.008\" x1=\"-2.008\" style=\"fill:none;\"/><line y2=\"40.1134\" y1=\"22.7463\" x2=\"1.492\" x1=\"1.492\" style=\"fill:none;\"/><line y2=\"85.347\" y1=\"85.347\" x2=\"16.71\" x1=\"-5.4082\" style=\"fill:none;\"/><line y2=\"-33.387\" y1=\"-59.367\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-85.347\" y1=\"-59.367\" x2=\"-15\" x1=\"-30\" style=\"fill:none;\"/><line y2=\"-81.847\" y1=\"-59.3669\" x2=\"-12.9793\" x1=\"-25.9585\" style=\"fill:none;\"/><line y2=\"-33.387\" y1=\"-33.387\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-36.887\" y1=\"-36.887\" x2=\"12.9793\" x1=\"-12.9793\" style=\"fill:none;\"/><line y2=\"-85.347\" y1=\"-85.347\" x2=\"15\" x1=\"-15\" style=\"fill:none;\"/><line y2=\"-59.367\" y1=\"-33.387\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-59.367\" y1=\"-85.347\" x2=\"30\" x1=\"15\" style=\"fill:none;\"/><line y2=\"-59.3669\" y1=\"-81.847\" x2=\"25.9585\" x1=\"12.9793\" style=\"fill:none;\"/><path style=\"fill:rgb(0,5,255); stroke:none;\" d=\"M3.0936 20.7463 L1.9529 20.7463 L-2.7346 13.5588 L-2.7814 13.5588 Q-2.6877 14.8244 -2.6877 15.8713 L-2.6877 20.7463 L-3.6096 20.7463 L-3.6096 12.1838 L-2.4846 12.1838 L2.1873 19.34 L2.2342 19.34 Q2.2342 19.1838 2.1873 18.3244 Q2.1404 17.465 2.1561 17.09 L2.1561 12.1838 L3.0936 12.1838 L3.0936 20.7463 Z\"/><path style=\"stroke:none;\" d=\"M-25.2761 1.3869 Q-25.2761 3.4963 -26.4245 4.6213 Q-27.573 5.7463 -29.7448 5.7463 L-32.1198 5.7463 L-32.1198 -2.8162 L-29.4948 -2.8162 Q-27.4948 -2.8162 -26.3855 -1.7147 Q-25.2761 -0.6131 -25.2761 1.3869 ZM-26.323 1.4181 Q-26.323 -0.2537 -27.1667 -1.1053 Q-28.0105 -1.9569 -29.6667 -1.9569 L-31.1198 -1.9569 L-31.1198 4.8869 L-29.9011 4.8869 Q-28.1198 4.8869 -27.2214 4.0119 Q-26.323 3.1369 -26.323 1.4181 ZM-20.3562 5.7463 L-21.3093 5.7463 L-21.3093 -0.3631 Q-21.3093 -1.1287 -21.2624 -1.8006 Q-21.3718 -1.6756 -21.528 -1.5428 Q-21.6843 -1.41 -22.9187 -0.3944 L-23.4343 -1.0662 L-21.1687 -2.8162 L-20.3562 -2.8162 L-20.3562 5.7463 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M29.6595 1.5197 Q29.6595 3.5822 28.6204 4.7619 Q27.5814 5.9416 25.7376 5.9416 Q23.847 5.9416 22.8158 4.7775 Q21.7845 3.6134 21.7845 1.5041 Q21.7845 -0.5897 22.8158 -1.7381 Q23.847 -2.8866 25.7376 -2.8866 Q27.597 -2.8866 28.6283 -1.7147 Q29.6595 -0.5428 29.6595 1.5197 ZM22.8314 1.5197 Q22.8314 3.2541 23.5736 4.1603 Q24.3158 5.0666 25.7376 5.0666 Q27.1595 5.0666 27.8861 4.1681 Q28.6126 3.2697 28.6126 1.5197 Q28.6126 -0.2147 27.8861 -1.1053 Q27.1595 -1.9959 25.7376 -1.9959 Q24.3158 -1.9959 23.5736 -1.0975 Q22.8314 -0.1991 22.8314 1.5197 Z\"/><path style=\"fill:rgb(230,0,0); stroke:none;\" d=\"M3.6795 46.5197 Q3.6795 48.5822 2.6404 49.7619 Q1.6014 50.9416 -0.2424 50.9416 Q-2.133 50.9416 -3.1642 49.7775 Q-4.1955 48.6134 -4.1955 46.5041 Q-4.1955 44.4103 -3.1642 43.2619 Q-2.133 42.1134 -0.2424 42.1134 Q1.617 42.1134 2.6483 43.2853 Q3.6795 44.4572 3.6795 46.5197 ZM-3.1486 46.5197 Q-3.1486 48.2541 -2.4064 49.1603 Q-1.6642 50.0666 -0.2424 50.0666 Q1.1795 50.0666 1.9061 49.1681 Q2.6326 48.2697 2.6326 46.5197 Q2.6326 44.7853 1.9061 43.8947 Q1.1795 43.0041 -0.2424 43.0041 Q-1.6642 43.0041 -2.4064 43.9025 Q-3.1486 44.8009 -3.1486 46.5197 Z\"/><path style=\"stroke:none;\" d=\"M-12.3281 85.1439 Q-12.3281 87.2533 -13.4765 88.3783 Q-14.625 89.5033 -16.7968 89.5033 L-19.1718 89.5033 L-19.1718 80.9408 L-16.5468 80.9408 Q-14.5468 80.9408 -13.4375 82.0423 Q-12.3281 83.1439 -12.3281 85.1439 ZM-13.375 85.1751 Q-13.375 83.5033 -14.2187 82.6517 Q-15.0625 81.8001 -16.7187 81.8001 L-18.1718 81.8001 L-18.1718 88.6439 L-16.9531 88.6439 Q-15.1718 88.6439 -14.2734 87.7689 Q-13.375 86.8939 -13.375 85.1751 ZM-7.4082 89.5033 L-8.3613 89.5033 L-8.3613 83.3939 Q-8.3613 82.6283 -8.3144 81.9564 Q-8.4238 82.0814 -8.58 82.2142 Q-8.7363 82.347 -9.9707 83.3626 L-10.4863 82.6908 L-8.2207 80.9408 L-7.4082 80.9408 L-7.4082 89.5033 Z\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-29.75 -58.934 L-30 -59.367 L-29.75 -59.8\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -33.82 L-15 -33.387 L-14.5 -33.387\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M-15.25 -84.914 L-15 -85.347 L-14.5 -85.347\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 -33.387 L15 -33.387 L15.25 -33.82\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M14.5 -85.347 L15 -85.347 L15.25 -84.914\"/><path style=\"fill:none; stroke-miterlimit:5;\" d=\"M29.75 -58.934 L30 -59.367 L29.75 -59.8\"/></g></g></svg></svg></svg></svg>"
+    ],
+    "inchi": "",
+    "inchiKey": "",
+    "smile": "",
+    "canonicalSmile": "",
+    "molecularFormula": "C<sub>7</sub>H<sub>6</sub>N<sub>2</sub>O<sub>4</sub>",
+    "molecularMass": "",
+    "experimentalProperties": [
+        {
+            "name": "Boiling Point",
+            "property": "250 \u00b0C",
+            "sourceNumber": 1
+        },
+        {
+            "name": "Melting Point",
+            "property": "54-93 \u00b0C",
+            "sourceNumber": 2
+        },
+        {
+            "name": "Density",
+            "property": "1.3208 g/cm\u00b3 @ Temp: 71 \u00b0C",
+            "sourceNumber": 1
+        }
+    ],
+    "propertyCitations": [
+        {
+            "docUri": "",
+            "sourceNumber": 1,
+            "source": "Hazardous Substances Data Bank data were obtained from the National Library of Medicine (US)"
+        },
+        {
+            "docUri": "",
+            "sourceNumber": 2,
+            "source": "International Chemical Safety Cards data were obtained from the National Institute for Occupational Safety and Health (US)"
+        }
+    ],
+    "synonyms": [
+        "Benzene, methyldinitro-",
+        "Toluene, <em>ar</em>,<em>ar</em>-dinitro-",
+        "Methyldinitrobenzene",
+        "Dinitrotoluene",
+        "Dinitrophenylmethane",
+        "DNT",
+        "Dinitrotoluol"
+    ],
+    "replacedRns": [
+        "29656-15-3"
+    ],
+    "hasMolfile": false
+}
